@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Martin's News Selection</title>
+<meta name="description" content="A daily selection of the news from the world, AI, Medellín, Colombia, Latin America and China, in English and Spanish.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Martin wants the dark look for every reader, whatever the device setting. */
+:root{color-scheme:dark;--bg:#10191e;--ink:#eef2f3;--soft:#a9b8be;--rule:#33434b;--red:#e3120b;--redtext:#ff6a61;--panel:#1b2a32}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Serif 4",Georgia,serif;overflow-x:clip}
+a{color:inherit}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.ui,nav,figcaption,footer,.src,select{font-family:Inter,system-ui,sans-serif}
+
+.mast{text-align:center;padding-top:4px}
+.lang{display:flex;justify-content:center;margin-bottom:16px}
+.lang button{font:500 14px Inter,system-ui,sans-serif;color:var(--soft);background:none;border:0;height:44px;padding:0 14px;cursor:pointer}
+.lang button+button{position:relative}.lang button+button::before{content:"";position:absolute;left:0;top:15px;height:14px;border-left:1px solid var(--rule)}
+.lang button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:6px}
+.logo{font:500 clamp(40px,12.4vw,54px)/1.12 "Space Grotesk",Inter,system-ui,sans-serif;letter-spacing:-.04em;width:max-content;text-align:left}
+.mast h1{margin:0 auto 24px}
+.logo b{position:relative;display:inline-block;font-weight:500;background:var(--red);color:#fff;padding:0 .16em}
+.logo b::before,.logo b::after{content:"";position:absolute;width:.32em;height:calc(100% + .24em);background:radial-gradient(circle .16em at 50% .16em,var(--ink) 97%,transparent) no-repeat,linear-gradient(var(--ink),var(--ink)) 50%/.08em 100% no-repeat}
+.logo b::before{left:-.16em;top:-.24em}
+.logo b::after{right:-.16em;top:0;transform:rotate(180deg)}
+.logo span{display:block;font-size:.78em;margin-top:.3em}
+.dateline{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--ink);border-bottom:3px double var(--ink);padding:4px 0;font-size:14px}
+#date{text-align:left}#date::first-letter{text-transform:uppercase}
+#date{display:block}
+select{flex:none;font-size:16px;height:44px;max-width:52vw;border:0;background:transparent;color:inherit;font-weight:500;text-align:right}
+select option{background:var(--bg);color:var(--ink)}
+.quote{margin:20px auto 0;max-width:640px;font-size:18px;line-height:1.45;font-style:italic}
+.quote cite{display:block;font:500 14px/1.4 Inter,sans-serif;color:var(--soft);margin-top:6px}
+
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--rule);margin-top:20px}
+nav div{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none}
+nav div::-webkit-scrollbar{display:none}
+nav a{flex:none;display:flex;align-items:center;min-height:46px;font-size:15px;font-weight:500;text-decoration:none}
+nav a:hover{color:var(--redtext)}
+
+.lead{padding:0 0 30px}
+.lead::before{content:"";display:block;width:52px;height:16px;background:var(--red);margin-bottom:16px}
+.lead h2{font-size:clamp(33px,6vw,56px);line-height:1.06;font-weight:700;margin:0 0 14px;max-width:26ch;text-wrap:balance}
+.lead p{font-size:19px;line-height:1.5;max-width:62ch;margin:0;color:var(--soft)}
+
+section{border-top:1px solid var(--rule);padding:0 0 34px}
+figure{margin:0 -18px}
+figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--panel)}
+figcaption{font-size:13px;line-height:1.4;color:var(--soft);padding:7px 18px 0}
+section>h2{font-size:31px;line-height:1.1;font-weight:700;margin:20px 0 4px;color:var(--redtext)}
+article{padding:18px 0 20px;border-top:1px solid var(--rule)}
+section>h2+.stories article:first-child{border-top:0;padding-top:10px}
+h3{font-size:23px;line-height:1.2;font-weight:700;margin:0 0 8px;text-wrap:balance}
+article p{margin:0;max-width:66ch}
+.src{font-size:14px;margin-top:8px!important;color:var(--soft)}
+.src a{display:inline-block;padding:6px 0;color:var(--redtext);font-weight:500;text-underline-offset:3px}
+aside{background:var(--panel);padding:20px 18px;margin:8px -18px 0}
+aside h3{font-size:21px}
+aside p{margin:0;max-width:68ch}
+footer{background:#080d10;color:#e8e8e8;font-size:16px;line-height:1.55;padding:26px 0 40px}
+footer p{max-width:72ch;margin:0 0 10px;font-size:13px;font-style:italic;color:var(--soft)}
+.msg{padding:40px 0;font-size:19px}
+
+footer .logo{font-size:22px;margin:30px auto 0;color:var(--ink)}
+@media(min-width:760px){
+ footer p{margin-inline:auto;text-align:center}
+ .mast h1{font-size:64px;margin-block:12px 32px}.mast h1 span{display:inline;font-size:1em}
+ figure{margin:0}figure img{aspect-ratio:21/9}.graphic img{aspect-ratio:16/9;max-width:820px}figcaption{padding-inline:0}
+ aside{margin-inline:0;padding:24px}
+ .stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+ .stories article:nth-child(2){border-top:0;padding-top:10px}
+ .stories article:last-child:nth-child(odd){grid-column:1/-1}
+}
+@media(min-width:1000px){.stories:has(>:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px}.stories:has(>:nth-child(3):last-child) article{border-top:0;padding-top:10px;grid-column:auto!important}nav div{justify-content:space-between}}
+@media print{nav,select{display:none}}
+</style>
+</head>
+<body>
+<header class="wrap mast">
+ <div class="lang ui" role="group" aria-label="Language / Idioma"><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="es" lang="es">Español</button></div>
+ <h1 class="logo">The <b>Martin’s</b> <span>News Selection</span></h1>
+ <div class="dateline ui"><span id="date"></span><select id="archive" aria-label="Choose an edition"></select></div>
+ <blockquote class="quote" id="quote"></blockquote>
+</header>
+<nav aria-label="Sections"><div class="wrap" id="nav"></div></nav>
+<main class="wrap" id="main"><p class="msg">Loading the edition… / Cargando la edición…</p></main>
+<footer><div class="wrap">
+<div>
+ <p id="note1">The Martin's News Selection is a personal daily briefing on the latest news. Waking up to a cup of coffee and a clear picture of the past 24 hours is a great way to start the day. Made possible by Claude, an AI created by Anthropic.</p>
+ <p id="note2">Summaries are written by AI and may contain errors; every story links to its source.</p>
+</div>
+<div class="logo" aria-hidden="true">The <b>Martin’s</b> <span>News Selection</span></div>
+</div></footer>
+<script>
+{
+const $=id=>document.getElementById(id);
+// All edition text goes in as text nodes, never as markup.
+const el=(tag,props={},...kids)=>{const e=document.createElement(tag);Object.assign(e,props);e.append(...kids.filter(k=>k!=null));return e};
+const safe=u=>/^https?:\/\//.test(u)?u:'#';
+const link=(href,text)=>el('a',{href:safe(href),target:'_blank',rel:'noopener',textContent:text});
+const UI={
+ en:{locale:'en-GB',photo:' Photo: ',data:' Source: ',source:'Source: ',latest:'Latest edition',pick:'Choose an edition',sections:'Sections',
+  fail:'This edition could not be loaded. Check your connection and reload the page.',
+  note1:"The Martin's News Selection is a personal daily briefing on the latest news. Waking up to a cup of coffee and a clear picture of the past 24 hours is a great way to start the day. Made possible by Claude, an AI created by Anthropic.",
+  note2:"Summaries are written by AI and may contain errors; every story links to its source."},
+ es:{locale:'es-CO',photo:' Foto: ',data:' Fuente: ',source:'Fuente: ',latest:'Última edición',pick:'Elegir una edición',sections:'Secciones',
+  fail:'No se pudo cargar esta edición. Revisa tu conexión y recarga la página.',
+  note1:"The Martin's News Selection es un resumen diario y personal de las últimas noticias. Despertar con una taza de café y una idea clara de lo que pasó en las últimas 24 horas es una gran manera de empezar el día. Hecho posible por Claude, una IA creada por Anthropic.",
+  note2:'Los resúmenes están escritos por IA y pueden contener errores; cada noticia enlaza a su fuente.'}};
+// English unless the reader chose Spanish before on this device.
+let lang='en';try{if(localStorage.getItem('lang')==='es')lang='es'}catch{}
+const t=k=>UI[lang][k];
+const longDate=d=>new Date(d+'T12:00:00').toLocaleDateString(t('locale'),lang==='es'?{weekday:'long',day:'numeric',month:'long'}:{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const shortDate=d=>new Date(d+'T12:00:00').toLocaleDateString(t('locale'),{day:'numeric',month:'short',year:'numeric'});
+const isDate=s=>/^\d{4}-\d{2}-\d{2}$/.test(s);
+let list=[],shown='';
+
+const story=s=>el('article',{},el('h3',{textContent:s.headline}),el('p',{textContent:s.body}),
+  el('p',{className:'src'},t('source'),...s.sources.flatMap((x,i)=>i?[' · ',link(x.url,x.name)]:[link(x.url,x.name)])));
+
+const section=s=>{
+  const im=s.image,out=el('section',{id:s.id});
+  if(im)out.append(el('figure',{className:im.kind||'photo'},el('img',{src:im.src,alt:im.alt,loading:'lazy',width:1200,height:675}),
+    el('figcaption',{},im.caption+(im.kind==='graphic'?t('data'):t('photo')),link(im.page,im.author),im.licence?', '+im.licence:'')));
+  out.append(el('h2',{textContent:s.title}),el('div',{className:'stories'},...s.stories.map(story)));
+  if(s.concept)out.append(el('aside',{},el('h3',{textContent:s.concept.title}),el('p',{textContent:s.concept.body}),
+    el('p',{className:'src'},t('source'),link(s.concept.source.url,s.concept.source.name))));
+  return out;
+};
+
+async function show(d,keepScroll){
+  try{
+    let r=await fetch('editions/'+d+(lang==='es'?'.es':'')+'.json');
+    if(!r.ok&&lang==='es')r=await fetch('editions/'+d+'.json');
+    if(!r.ok)throw 0;
+    const e=await r.json();shown=d;
+    $('date').textContent=longDate(d);$('archive').value=d;
+    $('quote').replaceChildren('“'+e.quote.text+'”',el('cite',{textContent:e.quote.who+', '+e.quote.where}));
+    $('nav').replaceChildren(...e.sections.map(s=>el('a',{href:'#'+s.id,textContent:s.nav})));
+    $('main').replaceChildren(el('div',{className:'lead'},el('h2',{textContent:e.headline}),el('p',{textContent:e.summary})),...e.sections.map(section));
+    $('main').firstChild.style.paddingTop='26px';
+    if(!keepScroll)scrollTo(0,0);
+  }catch{$('main').replaceChildren(el('p',{className:'msg',textContent:t('fail')}))}
+}
+
+function chrome(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
+  $('note1').textContent=t('note1');$('note2').textContent=t('note2');
+  $('archive').setAttribute('aria-label',t('pick'));$('nav').parentNode.setAttribute('aria-label',t('sections'));
+  $('archive').replaceChildren(...list.map((d,i)=>el('option',{value:d,textContent:i?shortDate(d):t('latest')})));
+}
+document.querySelector('.lang').addEventListener('click',e=>{
+  const l=e.target.dataset.lang;if(!l||l===lang)return;
+  lang=l;try{localStorage.setItem('lang',l)}catch{}
+  chrome();if(shown)show(shown,true);
+});
+
+async function start(){
+  try{list=(await(await fetch('editions/index.json',{cache:'no-cache'})).json()).filter(isDate).sort().reverse()}catch{}
+  chrome();
+  if(!list.length)return show('none');
+  const h=location.hash.slice(1);
+  await show(list.includes(h)?h:list[0],true);
+  if(h&&!isDate(h))document.getElementById(h)?.scrollIntoView();
+}
+$('archive').addEventListener('change',e=>{location.hash=e.target.value});
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(isDate(h)&&h!==shown&&list.includes(h))show(h)});
+start();
+}
+</script>
+</body>
+</html>

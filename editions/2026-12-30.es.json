@@ -1,0 +1,422 @@
+{
+ "date": "2026-12-30",
+ "headline": "Cuba rompe con Washington mientras Kiev y Moscú preparan un canje de prisioneros",
+ "summary": "Un ataque estadounidense contra La Habana divide al Consejo de Seguridad de la ONU. Rusia y Ucrania se acercan a una tregua de Año Nuevo en medio de los bombardeos. En Colombia, el Gobierno se propone reducir el Estado, y a Medellín le piden ahorrar agua.",
+ "quote": {
+  "text": "Ahora bien, esto no es el fin. Ni siquiera es el principio del fin. Pero es, quizás, el fin del principio.",
+  "who": "Winston Churchill",
+  "where": "Mansion House, Londres, 10 de noviembre de 1942"
+ },
+ "sections": [
+  {
+   "id": "world",
+   "nav": "Mundo",
+   "title": "Mundo",
+   "stories": [
+    {
+     "headline": "Un ataque a La Habana divide al Consejo de Seguridad",
+     "body": "El Consejo de Seguridad de la ONU se reunió de urgencia el martes, un día después de que fuerzas estadounidenses atacaran un depósito de drones en Cuba. António Guterres, el secretario general, calificó el ataque de violación del derecho internacional; China, Rusia y Francia coincidieron, y el Reino Unido dijo no haber visto pruebas que lo justificaran. El embajador estadounidense, Mike Waltz, sostuvo que respondía a una posible amenaza contra el transporte marítimo. Colombia respaldó a Washington. Cuba niega tener armas ofensivas, rompió relaciones con Estados Unidos y afirma que sus fuerzas están en alerta máxima.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+      },
+      {
+       "name": "AP, en WHAV",
+       "url": "https://whav.net/2026/12/30/dec-30-national-world-news-summary/"
+      }
+     ]
+    },
+    {
+     "headline": "Primero los misiles, luego los prisioneros",
+     "body": "Rusia y Ucrania tenían previsto comenzar el miércoles un canje de 1.400 prisioneros de guerra, 700 de cada lado, a lo largo de dos días. Con él, el total del mes superaría los 3.400 y se completaría el mayor intercambio de una guerra que se acerca a los cinco años. Después debería empezar una tregua de Año Nuevo, y hay otra pausa prevista para la Navidad ortodoxa, del 6 al 8 de enero. La víspera ha sido violenta: los ataques rusos de la noche dejaron sin luz ni agua a zonas de Kiev y Odesa. Cada parte acusa a la otra de violar el alto el fuego de Navidad.",
+     "sources": [
+      {
+       "name": "ABC News (Australia)",
+       "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+      },
+      {
+       "name": "AP, en WHAV",
+       "url": "https://whav.net/2026/12/30/dec-30-national-world-news-summary/"
+      }
+     ]
+    },
+    {
+     "headline": "La guerra de Yemen llega a los puertos del mar Rojo",
+     "body": "Los hutíes dijeron haber atacado cuatro objetivos en Arabia Saudita, entre ellos depósitos de energía en Najrán y Jazán y una estación de bombeo de Aramco al este de Yanbu. Pidieron a los barcos abandonar siete puertos sauditas del mar Rojo, incluido el de Yeda. Riad no confirmó los ataques de inmediato. La coalición que lidera Arabia Saudita afirmó que sus aviones destruyeron talleres hutíes de misiles y drones. El miércoles, una agencia marítima británica informó que un proyectil desconocido alcanzó un buque petrolero en la refinería de Jazán; la tripulación está a salvo.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "photo",
+    "src": "img/un-security-council.jpg",
+    "alt": "Sala vacía del Consejo de Seguridad de la ONU, con su mesa en herradura y su mural",
+    "caption": "La sala del Consejo de Seguridad de la ONU en Nueva York.",
+    "author": "MusikAnimal",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Security_Council_in_New_York_City.JPG"
+   }
+  },
+  {
+   "id": "ai",
+   "nav": "IA",
+   "title": "Inteligencia artificial",
+   "stories": [
+    {
+     "headline": "El Congreso llama a los jefes de la IA",
+     "body": "Los máximos directivos de las principales empresas estadounidenses de IA declararán ante el Comité de Energía y Comercio de la Cámara de Representantes el 9 de febrero. En la lista están Dario Amodei, de Anthropic; Sundar Pichai, de Google; Mark Zuckerberg, de Meta; Sam Altman, de OpenAI, y Elon Musk, de SpaceX. Frank Pallone, el demócrata que presidirá el comité cuando su partido asuma el control del Congreso el 3 de enero, dice que los legisladores deben fijar reglas para esta tecnología. El acuerdo que las empresas firmaron en septiembre con el presidente Donald Trump se basa sobre todo en medidas voluntarias.",
+     "sources": [
+      {
+       "name": "AP, en KPRC",
+       "url": "https://www.click2houston.com/news/politics/2026/12/29/leaders-of-top-ai-companies-are-set-to-testify-before-congress-in-february-as-security-fears-grow/"
+      }
+     ]
+    },
+    {
+     "headline": "Un robo navideño en Google",
+     "body": "Google informó que un intruso copió código de versiones de dos de sus modelos, Gemini 4 Hydrogen y Gemini 4 Carbon, el 24 y el 25 de diciembre. El atacante aprovechó una vulnerabilidad relacionada con la credencial de un empleado para entrar en un entorno de pruebas separado, alojado en la nube. La empresa asegura que ya bloqueó el acceso y que colabora con las autoridades. No ha encontrado señales de manipulación, de ayuda interna ni de acceso a datos de clientes, y nada indica que se llegara a modelos aún no publicados. No ha señalado a ningún sospechoso.",
+     "sources": [
+      {
+       "name": "Google",
+       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      }
+     ]
+    },
+    {
+     "headline": "Investigadores declaran contra sus antiguos laboratorios",
+     "body": "Varios estados de Estados Unidos hicieron públicas las declaraciones juradas de siete investigadores que trabajan o trabajaron en OpenAI, Anthropic y otras empresas de IA. Alegan que las compañías omitieron revisiones de seguridad y suavizaron compromisos para lanzar productos. Los documentos apoyan una demanda de Rhode Island, Kentucky, Nuevo Hampshire y Nuevo México, que busca frenar los modelos más avanzados hasta que su seguridad se demuestre de forma independiente. OpenAI y Anthropic rechazan las acusaciones; Meta no quiso comentar. Reuters señaló que no pudo verificar los relatos por su cuenta.",
+     "sources": [
+      {
+       "name": "Reuters, en Claims Journal",
+       "url": "https://www.claimsjournal.com/news/national/2026/12/29/342039.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic retira una revisión oculta en los computadores de sus usuarios",
+     "body": "Anthropic desactivó una prueba antifraude que funcionó dentro de su aplicación de escritorio Claude entre el 15 y el 27 de diciembre. Llegó a menos del 10% de las cuentas individuales y recogió identificadores de los equipos, datos del hardware y ajustes de seguridad, con el fin de detectar cuentas falsas creadas en masa. La empresa dice que no leyó conversaciones ni documentos y que está borrando los datos, salvo los que la ley obligue a conservar. Reconoció que el código era más amplio de lo necesario y prometió más transparencia.",
+     "sources": [
+      {
+       "name": "Anthropic",
+       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      },
+      {
+       "name": "AI Weekly",
+       "url": "https://aiweekly.co/ai-news-today/edition/2026-12-29"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "photo",
+    "src": "img/server-room.jpg",
+    "alt": "Pasillo largo y oscuro entre estantes de almacenamiento de datos",
+    "caption": "Estantes de almacenamiento en el centro de cómputo del CERN, cerca de Ginebra.",
+    "author": "SimonWaldherr",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CERN_Computer_Center_03.jpg"
+   }
+  },
+  {
+   "id": "medellin",
+   "nav": "Medellín",
+   "title": "Medellín",
+   "stories": [
+    {
+     "headline": "Se ahorra agua, pero no la suficiente",
+     "body": "Los hogares de Medellín y del Valle de Aburrá no están cumpliendo las metas de ahorro fijadas por EPM. Entre octubre y diciembre faltaron en promedio entre 47 y 48 litros diarios por vivienda en los tres principales sistemas de abastecimiento. En los primeros nueve meses del año, los embalses recibieron el 47% del agua esperada. EPM advierte que podría haber racionamiento en el primer trimestre de 2027, pues se espera que El Niño llegue a su punto más alto en enero y febrero. Por ahora, el llamado a ahorrar es preventivo.",
+     "sources": [
+      {
+       "name": "El Colombiano",
+       "url": "https://www.elcolombiano.com/medellin/medellin-valle-aburra-metas-de-ahorro-agua-racionamiento-epm-AG45344554"
+      }
+     ]
+    },
+    {
+     "headline": "Las vías ya matan más que los homicidios",
+     "body": "Medellín cerraría el año con unos 250 homicidios, la cifra más baja en medio siglo. Hasta el 28 de diciembre iban 247; en 1991, el peor año, fueron 6.809. Analistas citados por El Colombiano atribuyen la caída, entre otras causas, a pactos de no agresión entre grupos criminales. Las muertes en el tránsito van en sentido contrario: suman 326, de las cuales 181 fueron en moto, el número más alto registrado. La ciudad tiene hoy cerca de 1,2 millones de motos, frente a 710.000 hace diez años.",
+     "sources": [
+      {
+       "name": "El Colombiano",
+       "url": "https://www.elcolombiano.com/medellin/por-primera-vez-en-50-anos-medellin-tendra-menos-de-300-homicidios-GA45324345"
+      }
+     ]
+    },
+    {
+     "headline": "Veintisiete ascensores para la línea más antigua del metro",
+     "body": "El Metro de Medellín retomará las obras para hacer accesibles diez estaciones de la línea A, con 27 ascensores nuevos. Entre ellas están Bello, Hospital, Industriales, Aguacatala, Envigado e Itagüí. El contrato va hasta el último trimestre de 2027, pero cada ascensor debería entrar en servicio apenas termine la obra de su estación. El proyecto venía retrasado desde la pandemia, primero por falta de recursos y después por problemas con el contratista anterior. Buena parte de la línea A se construyó hace más de 30 años, antes de las normas actuales de accesibilidad.",
+     "sources": [
+      {
+       "name": "El Colombiano",
+       "url": "https://www.elcolombiano.com/medellin/ascensores-metro-de-medellin-accesibilidad-GG45343041"
+      }
+     ]
+    },
+    {
+     "headline": "El Metro de la 80 pasa de la mitad",
+     "body": "El tren ligero de la avenida 80 supera el 55% de ejecución y va según el cronograma, dice la Alcaldía, con más del 97% de los predios adquiridos. La subestación eléctrica está terminada y empezó la obra de San Germán, que será la primera estación subterránea de un sistema férreo en Colombia. La deuda del Gobierno nacional con el proyecto era de $665.000 millones en noviembre, frente a unos $839.000 millones en julio; la Alcaldía asegura que la financiación ya está garantizada. Las pruebas comenzarían en 2030.",
+     "sources": [
+      {
+       "name": "El Colombiano",
+       "url": "https://www.elcolombiano.com/medellin/metro-de-la-80-avance-y-lo-que-falta-FK45291172"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "photo",
+    "src": "img/medellin-centre.jpg",
+    "alt": "Vista aérea del centro de Medellín con las montañas al fondo",
+    "caption": "El centro de Medellín desde el aire.",
+    "author": "Juan Gómez",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centro_de_Medell%C3%ADn_en_dron_04.jpg"
+   }
+  },
+  {
+   "id": "colombia",
+   "nav": "Colombia",
+   "title": "Colombia",
+   "stories": [
+    {
+     "headline": "Una economía que gasta más rápido de lo que produce",
+     "body": "El Banco de la República calcula que la economía crecerá 2% en 2026, menos que el 2,6% del año pasado. La demanda aumentó más que la producción, lo que elevó las importaciones y los precios: la inflación llegó a 6,6% en noviembre y la tasa de interés está en 12,5%. El centro de estudios Anif prevé para 2027 un crecimiento menor, de 1,6%, y un desempleo de 9,4%. El salario mínimo subirá 10,1%, a $1.927.746 mensuales, o $2.222.000 con el auxilio de transporte.",
+     "sources": [
+      {
+       "name": "La República: Banco de la República",
+       "url": "https://www.larepublica.co/economia/banco-de-la-republica-proyecta-que-crecimiento-economico-sera-de-2-en-2026-4556076"
+      },
+      {
+       "name": "La República: Anif",
+       "url": "https://www.larepublica.co/economia/economia-creceria-1-6-y-desempleo-subiria-a-9-4-en-2027-segun-cifras-de-anif-4555378"
+      }
+     ]
+    },
+    {
+     "headline": "Embalses al 70%, y bajando",
+     "body": "Los embalses del país terminarán el año cerca del 70%, pero los expertos advierten que eso no garantiza la energía de 2027. El nivel cayó de 73,4% a 71,5% en una sola semana por falta de lluvias y está en 70,79%. Los aportes de los ríos rondan el 40% del promedio para esta época. Las hidroeléctricas representan cerca del 59% de la capacidad de generación. Sandra Fonseca, consultora del sector, dice que un fenómeno de El Niño prolongado podría obligar a racionar varias horas al día, a menos que baje la demanda o aumente la generación térmica.",
+     "sources": [
+      {
+       "name": "La República: perspectivas",
+       "url": "https://www.larepublica.co/economia/embalses-cerraran-el-ano-en-70-creciendo-la-atencion-por-el-abastecimiento-de-energia-4556146"
+      },
+      {
+       "name": "La República: nivel semanal",
+       "url": "https://www.larepublica.co/economia/el-nivel-de-los-embalses-cayo-de-73-4-a-71-5-en-una-semana-por-falta-de-lluvias-4555458"
+      }
+     ]
+    },
+    {
+     "headline": "El Pacífico se come la costa de Nariño",
+     "body": "El consejo de gestión del riesgo de Nariño dio su aval para declarar la calamidad pública en cuatro municipios del Pacífico, donde la erosión y las inundaciones destruyeron 27 viviendas. Casi 200 más están en riesgo directo y hay más de 1.000 personas afectadas, según cifras preliminares de la Gobernación. La Unidad Nacional para la Gestión del Riesgo enviará un equipo técnico a Tumaco. Su director, David Santiago Tamayo, dijo que se trata de un problema de larga data que exige soluciones de fondo; una opción en estudio es reubicar familias.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/economia/ungrd-anuncio-calamidad-publica-en-narino-por-erosion-costera-e-inundaciones-4555779"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-30-colombia-es.jpg",
+    "alt": "Mapa de Colombia que señala Tumaco: 27 viviendas destruidas y casi 200 en riesgo directo",
+    "caption": "Tumaco, en la costa pacífica de Nariño, adonde viajará un equipo técnico.",
+    "author": "La República",
+    "licence": "",
+    "page": "https://www.larepublica.co/economia/ungrd-anuncio-calamidad-publica-en-narino-por-erosion-costera-e-inundaciones-4555779"
+   }
+  },
+  {
+   "id": "politics",
+   "nav": "Política",
+   "title": "Política colombiana",
+   "stories": [
+    {
+     "headline": "De la Espriella se propone reducir el Estado",
+     "body": "El presidente Abelardo de la Espriella se reunió con su ministro de Hacienda, Miguel Gómez, para planear un recorte del 40% en el costo de la burocracia estatal. El plan contempla fusionar ministerios, suprimir entidades y revisar contratos de prestación de servicios. La Ley de Rescate Económico, sancionada el 24 de diciembre, le da seis meses para reorganizar los ministerios por decreto. También exige que el gasto en esos contratos baje 50% en 2027. Una comisión de cuatro congresistas y cuatro funcionarios vigilará los decretos. El Gobierno aún no publica la lista de entidades afectadas.",
+     "sources": [
+      {
+       "name": "La República: el plan",
+       "url": "https://www.larepublica.co/economia/de-la-espriella-y-minhacienda-avanzan-en-estrategia-para-reducir-el-tamano-del-estado-4555973"
+      },
+      {
+       "name": "La República: contratos",
+       "url": "https://www.larepublica.co/economia/recortando-50-del-gasto-la-ley-de-rescate-eliminaria-cerca-de-57-000-contratos-en-2027-4556132"
+      },
+      {
+       "name": "La Libertad",
+       "url": "https://diariolalibertad.com/2026/12/25/de-la-espriella-sanciona-la-ley-de-rescate-economico-nuevos-impuestos-recortes-y-facultades-para-reorganizar-el-estado/"
+      }
+     ]
+    },
+    {
+     "headline": "La bancada mayoritaria, pero no la dueña",
+     "body": "Nicolás Barguil, el conservador que preside la Cámara de Representantes, le dijo a El Espectador que la oposición es “la bancada mayoritaria”, pero que sus miembros no son “los dueños del Congreso”. Negó que la Cámara se haya limitado a acoger el texto del Senado en la ley de ajuste fiscal y aseguró que el debate duró más de 48 horas. Describió como muy buena su relación con el presidente, aunque dijo que su partido no tiene un acuerdo político tradicional con el Gobierno. El Plan Nacional de Desarrollo será el proyecto central de 2027.",
+     "sources": [
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/presidente-de-la-camara-nicolas-barguil-mando-un-mensaje-a-la-bancada-del-pacto-historico-tambien-hablo-de-de-la-espriella-y-lo-que-se-viene-para-2027/"
+      }
+     ]
+    },
+    {
+     "headline": "El Pacto Histórico escribe sus propias reglas",
+     "body": "El Pacto Histórico, principal partido de oposición, liderado por el expresidente Gustavo Petro, celebrará su primer congreso nacional del 9 al 11 de abril. Allí definirá sus estatutos y su rumbo para las elecciones territoriales de 2027. Los afiliados elegirán 3.576 delegados el 14 de marzo, y podrá participar cualquier colombiano mayor de 14 años que se afilie. Petro rechazó una propuesta de la senadora Carolina Corcho para organizar el partido por tendencias internas. Las listas se pueden inscribir hasta el 30 de enero.",
+     "sources": [
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/pacto-historico-prepara-primer-congreso-nacional-de-cara-a-las-elecciones-2027/"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-30-politics-es.jpg",
+    "alt": "Gráfico de barras: 120.000 contratos de servicios en 2018 y 177.000 en 2025",
+    "caption": "Contratos de prestación de servicios del nivel nacional, que el Gobierno quiere recortar.",
+    "author": "Ministerio de Hacienda, en La República",
+    "licence": "",
+    "page": "https://www.larepublica.co/economia/recortando-50-del-gasto-la-ley-de-rescate-eliminaria-cerca-de-57-000-contratos-en-2027-4556132"
+   }
+  },
+  {
+   "id": "latam",
+   "nav": "Latinoamérica",
+   "title": "Latinoamérica",
+   "stories": [
+    {
+     "headline": "La región: cena en Mar-a-Lago",
+     "body": "Donald Trump recibió el martes en Florida al Escudo de las Américas, una alianza de seguridad de gobiernos afines. Asistieron los presidentes de Argentina, Bolivia, República Dominicana, El Salvador, Guyana y Panamá, además de la primera ministra de Trinidad y Tobago. Otros países, entre ellos Colombia, Ecuador, Perú y Chile, enviaron funcionarios. Trump dijo que el grupo mantendrá el comunismo fuera del hemisferio y que Estados Unidos va a “liberar a Cuba”. El presidente argentino, Javier Milei, le ofreció su “más ferviente apoyo”.",
+     "sources": [
+      {
+       "name": "TRT World",
+       "url": "https://www.trtworld.com/article/38e3fb992421"
+      },
+      {
+       "name": "Buenos Aires Times",
+       "url": "https://www.batimes.com.ar/news/argentina/milei-offers-most-fervent-support-for-trumps-actions-in-cuba.phtml"
+      }
+     ]
+    },
+    {
+     "headline": "Brasil: un cuarto mandato con viento en contra",
+     "body": "Luiz Inácio Lula da Silva, de 81 años, asumirá el 5 de enero un cuarto mandato sin precedentes que, según dice, será el último. Venció a Flávio Bolsonaro en la segunda vuelta de octubre, un resultado que Donald Trump llama “amañado” y no ha reconocido. La economía acaba de tener su primer trimestre de contracción desde 2021, y el nuevo Congreso está más a la derecha. La seguridad en Brasilia se reforzó después de que la policía dijera haber descubierto una célula sospechosa de planear ataques en torno a la posesión.",
+     "sources": [
+      {
+       "name": "AFP, en Free Malaysia Today",
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/trump-tensions-loom-large-as-brazil-s-lula-begins-fourth-term"
+      }
+     ]
+    },
+    {
+     "headline": "México: un árbitro en apuros antes de las elecciones",
+     "body": "México entra en 2027, año de elecciones federales, con su árbitro electoral debilitado. Un balance de La Jornada recuerda que Guadalupe Taddei renunció a la presidencia del Instituto Nacional Electoral tras la difusión de videos sobre presuntas negociaciones irregulares. La reforma electoral de la presidenta Claudia Sheinbaum fracasó cuando dos partidos aliados le negaron su apoyo, y tampoco prosperó un “plan B” más modesto. Las precampañas están por empezar y ya han sido asesinados seis aspirantes. En junio se renovará la Cámara de Diputados.",
+     "sources": [
+      {
+       "name": "La Jornada",
+       "url": "https://www.jornada.com.mx/2026/12/30/politica/013n1pol?partner=rss"
+      },
+      {
+       "name": "EFE, en Infobae",
+       "url": "https://www.infobae.com/america/agencias/2026/12/29/agenda-informativa-multisoporte-america-para-el-martes-29-de-diciembre-de-2026/"
+      }
+     ]
+    },
+    {
+     "headline": "Venezuela: la ruta del dinero de la comida",
+     "body": "La justicia estadounidense acusó al empresario venezolano Walid Badih El Hage de conspirar para lavar dinero. El martes compareció ante un tribunal en Miami. Según la acusación, ayudó a desviar cientos de millones de dólares de los CLAP, un programa estatal de alimentos, mediante sobornos para obtener contratos de importación. Alex Saab, aliado de Nicolás Maduro, se declaró culpable en el mismo caso en septiembre. Maduro está preso en Nueva York a la espera de juicio, y Delcy Rodríguez, quien fue su vicepresidenta, gobierna como presidenta interina.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-30-latam-es.jpg",
+    "alt": "Mapa: Argentina, Bolivia, República Dominicana, El Salvador, Guyana, Panamá y Trinidad y Tobago enviaron a su líder; otros siete países enviaron funcionarios",
+    "caption": "Asistencia a la reunión del Escudo de las Américas el 29 de diciembre.",
+    "author": "TRT World",
+    "licence": "",
+    "page": "https://www.trtworld.com/article/38e3fb992421"
+   }
+  },
+  {
+   "id": "china",
+   "nav": "China",
+   "title": "China",
+   "stories": [
+    {
+     "headline": "Pekín empieza a escribir una ley de IA",
+     "body": "El máximo órgano legislativo de China estudia la primera ley integral del país sobre inteligencia artificial. El borrador, de 81 artículos, llegó el 28 de diciembre al Comité Permanente de la Asamblea Popular Nacional, cuya sesión termina el 31. Crearía reglas por niveles, fijaría principios de ética y seguridad, y apoyaría la investigación y la industria. El texto completo no se ha publicado. En la misma sesión se revisan una ley financiera y cambios a las leyes del banco central y de supervisión bancaria.",
+     "sources": [
+      {
+       "name": "Diario del Pueblo (medio estatal)",
+       "url": "https://en.people.cn/n3/2026/1229/c90000-20533956.html"
+      },
+      {
+       "name": "Trend & Ticker, con datos de Xinhua",
+       "url": "https://trendandticker.com/news/technology/2026-12-28/china-draft-ai-law-81-articles-first-reading"
+      }
+     ]
+    },
+    {
+     "headline": "Un chip hecho en casa, justo a tiempo",
+     "body": "El fabricante chino Moore Threads presentó el martes un procesador para entrenar grandes modelos de IA, pocos días antes de que se endurezcan, el 1 de enero, los controles estadounidenses a las exportaciones. Afirma que triplica la potencia de cómputo de su antecesor, pero no dio fecha de producción. La ley estadounidense, aprobada por el Congreso el 21 de diciembre, vuelve permanentes los límites a la venta de chips avanzados a China. Pekín ha amenazado con “contramedidas firmes”. La empresa de IA DeepSeek dice que entrenó su último modelo con chips de Nvidia y de Huawei.",
+     "sources": [
+      {
+       "name": "Fortune",
+       "url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/"
+      }
+     ]
+    },
+    {
+     "headline": "Las fábricas venden afuera, pero no en casa",
+     "body": "La actividad manufacturera de China probablemente se contrajo en diciembre por tercer mes seguido, según una encuesta de Reuters entre economistas. Esperan un índice oficial de 49,5; por debajo de 50 hay contracción. Las exportaciones de semiconductores y otros bienes de alta tecnología van bien, pero los hogares gastan con cautela por la inseguridad laboral y la larga crisis inmobiliaria. Los bancos prestaron 11,6 billones de yuanes en 11 meses, frente a 15,4 billones un año antes. El Gobierno extendió hasta 2027 los subsidios al consumo. Los datos oficiales salen el jueves.",
+     "sources": [
+      {
+       "name": "Reuters, en Mix FM",
+       "url": "https://mymixfm.com/2026/12/29/chinas-factory-sector-expected-to-extend-declines-in-december-reuters-poll/"
+      }
+     ]
+    },
+    {
+     "headline": "Wang Yi regaña y tranquiliza",
+     "body": "El canciller chino aprovechó su discurso de fin de año, el martes, para condenar el “uso arbitrario de la fuerza” de Estados Unidos contra Cuba, y a la vez describió 2026 como un año “histórico” para la relación con Washington. Destacó las visitas y reuniones entre Xi Jinping y Donald Trump en apenas seis meses. La tregua comercial entre ambos países se extendió la semana pasada hasta julio. Wang dijo que Pekín hará frente a lo que llama provocaciones independentistas en Taiwán, que rechaza los reclamos de China, y que resolverá con diálogo sus diferencias comerciales con la Unión Europea.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties"
+      }
+     ]
+    }
+   ],
+   "concept": {
+    "title": "Cómo funciona China: el plan quinquenal",
+    "body": "China fija su rumbo económico en planes de cinco años. La dirigencia del partido acuerda la orientación, el Gobierno redacta el documento y la Asamblea Popular Nacional lo aprueba. El actual, el número 15, se aprobó el 12 de marzo de 2026 y va hasta 2030. Sus metas son de dos tipos. Las vinculantes, como elevar la energía no fósil del 20,8% al 25%, deben cumplirse. Las indicativas describen hacia dónde espera el Estado que vaya la economía. Este plan le apuesta a la tecnología: prevé que el gasto en investigación y desarrollo crezca 7,1% al año y que la economía digital llegue al 12,5% del PIB en 2030, desde el 10,2%.",
+    "source": {
+     "name": "Wikipedia: decimoquinto plan quinquenal (en inglés)",
+     "url": "https://en.wikipedia.org/wiki/Fifteenth_five-year_plan"
+    }
+   },
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-30-china-es.jpg",
+    "alt": "Gráfico de barras: 15,4 billones de yuanes en 2025 y 11,6 billones en 2026",
+    "caption": "Préstamos nuevos de los bancos chinos en los primeros 11 meses de cada año.",
+    "author": "Reuters, en Mix FM",
+    "licence": "",
+    "page": "https://mymixfm.com/2026/12/29/chinas-factory-sector-expected-to-extend-declines-in-december-reuters-poll/"
+   }
+  }
+ ]
+}
