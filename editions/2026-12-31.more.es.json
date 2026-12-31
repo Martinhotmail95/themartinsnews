@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-31",
+ "sections": [
+  {
+   "id": "business",
+   "nav": "Negocios",
+   "title": "Negocios",
+   "stories": [
+    {
+     "headline": "Dieciocho billones en cuidados intensivos",
+     "body": "En los primeros 11 meses del año, 781 empresas colombianas entraron en procesos de insolvencia, con deudas por 18,15 billones de pesos y 10.425 empleos directos, según la Supersociedades. El desenlace es casi un cara o sello: 384 intentan reorganizarse y 397 van a liquidación. Las que buscan salvarse cargan con dos tercios de la deuda y nueve de cada diez empleos. Servicios y comercio suman casi la mitad de los casos, y Bogotá, más de la mitad. Almacenes Flamingo logró en julio un acuerdo con sus acreedores para pagar en diez años.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/empresas/empresas-en-procesos-de-insolvencia-reportaron-deudas-por-18-15-billones-hasta-noviembre-4555936"
+      }
+     ]
+    },
+    {
+     "headline": "A Booking le piden revisar la lista de huéspedes",
+     "body": "La Superintendencia de Industria y Comercio encontró irregularidades en 12.559 anuncios de alojamiento en Booking, casi la mitad de los 27.294 que examinó. Cada anuncio debe tener un Registro Nacional de Turismo activo y que corresponda al lugar ofrecido. La plataforma tiene hasta el 31 de marzo para verificar y retirar los que incumplan, y debe impedir que se publiquen otros iguales. No puede cancelar reservas confirmadas: el viajero podrá mantener lo pactado, cambiar de alojamiento o recibir el reembolso total. La entidad aclaró que la orden es preventiva, no una sanción.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/empresas/sic-puso-la-lupa-sobre-booking-por-irregularidades-en-12-559-anuncios-de-alojamientos-4556206"
+      }
+     ]
+    },
+    {
+     "headline": "Una vía vendida, una deuda más corta",
+     "body": "Construcciones El Cóndor liberó 14.766 millones de pesos que estaban en un patrimonio autónomo desde que vendió su 48% de la concesión Pacífico Tres. Todo se irá al pago anticipado de un crédito puente que firmó en 2021 con Bancolombia y en el que Davivienda también es acreedor. Al cierre de septiembre, la constructora aún debía 68.398 millones de capital y 9.394 millones de intereses por ese préstamo. En el patrimonio quedan otros 35.942 millones, una parte retenida por reclamaciones pendientes y el resto para liberar en 2027 y 2028.",
+     "sources": [
+      {
+       "name": "Valora Analitik",
+       "url": "https://www.valoraanalitik.com/construcciones-el-condor-prepagara-deuda-tras-liberar-recursos-venta-pacifico-3/"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-business-es.jpg",
+    "alt": "Gráfico de barras: 12,12 billones de pesos en reorganización y 6,03 billones en liquidación",
+    "caption": "Deudas de las empresas que entraron en insolvencia en Colombia entre enero y noviembre de 2026.",
+    "author": "Supersociedades, via La República",
+    "licence": "",
+    "page": "https://www.larepublica.co/empresas/empresas-en-procesos-de-insolvencia-reportaron-deudas-por-18-15-billones-hasta-noviembre-4555936"
+   }
+  },
+  {
+   "id": "startups",
+   "nav": "Emprendimiento",
+   "title": "Emprendimiento",
+   "stories": [
+    {
+     "headline": "Medellín levanta más del doble",
+     "body": "Las startups de Medellín levantaron más de 340 millones de dólares en 2026, según Ruta N, el centro de innovación de la ciudad. Es 116% más que los 157 millones de 2025 y más de diez veces los 31 millones de 2024. La entidad dice que las 150 empresas de su programa Medellín Next aumentaron sus ventas 75% y crearon 1.400 empleos directos, y que 71% de ellas llegó a nuevos mercados. Además, caracterizó más de 750 startups en su programa de inteligencia artificial, StartIA. Las cifras son del balance anual de la propia entidad.",
+     "sources": [
+      {
+       "name": "Ecosistema Startup",
+       "url": "https://ecosistemastartup.com/startups-de-medellin-levantan-us340m-en-2026-2/"
+      }
+     ]
+    },
+    {
+     "headline": "Dos empresas se llevan la mayor parte del pastel fintech",
+     "body": "Las fintech colombianas levantaron al menos 173 millones de dólares en capital en 2026, según el conteo de ENTER.CO, y tres cuartas partes fueron para dos: Addi, con 85 millones, y Yuno, con 45 millones. La mitad de las nueve rondas con monto conocido fue de 9 millones o menos. Las nuevas líneas de crédito sumaron cerca de 290 millones, encabezadas por los 150 millones de Addi con J.P. Morgan y Fasanara. Mientras tanto, Bre-B, el sistema de pagos inmediatos, superó los 36 millones de usuarios en su primer año. No todas llegaron: Tropykus y LaProp cerraron.",
+     "sources": [
+      {
+       "name": "ENTER.CO",
+       "url": "https://www.enter.co/fintech/fintech-colombia-2026-balance/"
+      }
+     ]
+    },
+    {
+     "headline": "Una IA para vacas enfermas",
+     "body": "Peptidus Biotech, una startup brasileña, levantó 1,5 millones de dólares de capital semilla para diseñar medicamentos para animales con inteligencia artificial. Trabaja con péptidos, cadenas cortas de las piezas que forman las proteínas, y planea licenciarlos a empresas del sector. Su primer producto combate la mastitis, una infección de la ubre en las vacas lecheras; otro busca curar heridas. Participaron SP Ventures, The Ganesha Lab, Air Capital y Emerge. La ronda está por debajo de la media regional: la mediana del capital semilla en Latinoamérica en el último año fue de 3 millones.",
+     "sources": [
+      {
+       "name": "Descubre.vc",
+       "url": "https://www.descubre.vc/noticia/peptidus-capta-usd-1-5-millones-en-una-ronda-semilla-para-salud-animal-2026-12-29"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-startups-es.jpg",
+    "alt": "Gráfico de barras: 31 millones de dólares en 2024, 157 en 2025 y 340 en 2026",
+    "caption": "Capital levantado cada año por las startups de Medellín.",
+    "author": "Ruta N, via Ecosistema Startup",
+    "licence": "",
+    "page": "https://ecosistemastartup.com/startups-de-medellin-levantan-us340m-en-2026-2/"
+   }
+  },
+  {
+   "id": "energy",
+   "nav": "Energía",
+   "title": "Energías renovables",
+   "stories": [
+    {
+     "headline": "Noventa mil paneles en Valledupar",
+     "body": "Dos granjas solares cerca de Valledupar, en el Cesar, están en operación comercial desde el 13 de diciembre. Juntas suman 39,8 megavatios y unos 90.300 paneles, y producirían al año la energía que consumen cerca de 34.000 hogares. Son de C2 Energía, la plataforma de Celsia y Cubico, un inversionista internacional en renovables. En el pico de las obras trabajaron unas 600 personas, 80% de ellas de la zona. Una tercera granja está prevista para marzo, y con ella el complejo llegaría a 59,7 megavatios.",
+     "sources": [
+      {
+       "name": "Valora Analitik",
+       "url": "https://www.valoraanalitik.com/dos-megaproyectos-solares-entran-en-operacion-en-colombia-produciran-energia-para-34-000-hogares/"
+      }
+     ]
+    },
+    {
+     "headline": "Demasiado sol para tan pocos cables",
+     "body": "Brasil desperdició 22% de la energía solar y eólica que pudo haber producido entre enero y noviembre, según la firma Amatiri Energia. Es lo que el sector llama “curtailment”: el operador ordena bajar la generación cuando las líneas están llenas o hay poca demanda, y esa energía no se vende. República Dominicana perdió en promedio 14% diario en los primeros cuatro meses del año. Chile muestra una salida: con más de 5.000 megavatios de baterías en operación o en pruebas, el operador de su red calcula que las pérdidas de diciembre serán 77% menores que hace un año.",
+     "sources": [
+      {
+       "name": "Energía Estratégica",
+       "url": "https://www.energiaestrategica.com/es/notes/el-mapa-del-curtailment-en-latam-brasil-22-dominicana-14-y-chile-preve-77-menos-en-diciembre"
+      }
+     ]
+    },
+    {
+     "headline": "México redescubre el sol",
+     "body": "México sumará entre 2026 y 2031 casi el doble de capacidad renovable que en los seis años anteriores, proyecta la Agencia Internacional de Energía, y más de 90% de ese crecimiento será solar. Este año el país hizo su primera subasta competitiva desde 2017 y adjudicó 7 gigavatios, con lo que se volvió el segundo mercado del mundo en contratos solares de gran escala. Latinoamérica y el Caribe agregarían 165 gigavatios hacia 2031. Eso sí, las instalaciones anuales de la región bajarán después del pico de 2026 porque Brasil se frena; Colombia, Chile y México se mantienen estables.",
+     "sources": [
+      {
+       "name": "La Jornada",
+       "url": "https://www.jornada.com.mx/2026/12/28/economia/019n3eco?partner=rss"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-energy-es.jpg",
+    "alt": "Mapa de Colombia con Valledupar: 39,8 MW, energía para 34.000 hogares",
+    "caption": "Valledupar, en el Cesar, donde entraron en operación dos granjas solares.",
+    "author": "Valora Analitik",
+    "licence": "",
+    "page": "https://www.valoraanalitik.com/dos-megaproyectos-solares-entran-en-operacion-en-colombia-produciran-energia-para-34-000-hogares/"
+   }
+  },
+  {
+   "id": "health",
+   "nav": "Salud",
+   "title": "Salud y bienestar",
+   "stories": [
+    {
+     "headline": "El aceite de oliva funciona mejor con tenis",
+     "body": "Una dieta mediterránea con menos calorías, ejercicio moderado y acompañamiento profesional redujo 31% el riesgo de diabetes tipo 2, comparada con la dieta mediterránea sola. Es el resultado de un ensayo español de seis años con 4.746 personas de 55 a 75 años con sobrepeso u obesidad. En términos absolutos, el riesgo bajó de 12% a 9,5%, unos tres casos menos por cada 100 personas. Los participantes perdieron en promedio 3,3 kilos, frente a 0,6. Prevenir la diabetes era un objetivo secundario del estudio, y el cumplimiento de la dieta lo reportó cada persona.",
+     "sources": [
+      {
+       "name": "ScienceDaily",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Dieciséis multas para las EPS",
+     "body": "La Superintendencia de Salud impuso 16 multas a las EPS en 2026, por un total de 6.945 millones de pesos. La más alta, de 875 millones, fue para Aliansalud, por pasarse del límite legal de 10% en gastos administrativos. A Emssanar le cobraron 525 millones por no demostrar que cumplió una orden judicial. Nueva EPS recibió una de 367 millones por no garantizarle la atención de urgencias a una usuaria en Santa Marta. Las dos últimas están intervenidas por el Estado. Las decisiones son de primera instancia: las entidades todavía pueden presentar recursos.",
+     "sources": [
+      {
+       "name": "Infobae",
+       "url": "https://www.infobae.com/colombia/2026/12/29/superintendencia-de-salud-sanciono-a-16-eps-con-multas-por-6945-millones-estas-son-las-entidades-con-las-mayores-penalizaciones-en-2026/"
+      }
+     ]
+    },
+    {
+     "headline": "Estatinas antes de los 40",
+     "body": "Los adultos menores de 40 años con alto riesgo cardiovascular que tomaron estatinas de forma constante tuvieron menos eventos graves, como los infartos, en cinco años que personas parecidas que no las tomaron, según un estudio con 19.900 pacientes en Hong Kong. Las estatinas bajan el colesterol y suelen estudiarse en gente mayor. Quienes las usaron tuvieron un aumento leve de problemas musculares. Los investigadores usaron historias clínicas, no asignaron el tratamiento al azar, así que no pueden probar que las pastillas causaron el beneficio. Tomarlas o no es una decisión para hablar con el médico.",
+     "sources": [
+      {
+       "name": "ScienceDaily",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-health-es.jpg",
+    "alt": "Gráfico de barras: 12% solo con consejos de dieta y 9,5% con menos calorías, ejercicio y apoyo",
+    "caption": "Riesgo estimado de desarrollar diabetes tipo 2 en seis años, en el estudio PREDIMED-Plus.",
+    "author": "Universidad de Navarra, via ScienceDaily",
+    "licence": "",
+    "page": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm"
+   }
+  },
+  {
+   "id": "football",
+   "nav": "Fútbol",
+   "title": "Fútbol colombiano",
+   "stories": [
+    {
+     "headline": "El camino de regreso de América a la Libertadores",
+     "body": "América de Cali ya sabe cuándo empieza su regreso a la Copa Libertadores. En la segunda fase previa enfrentará a Coquimbo Unido, de Chile: la ida será el 17 de febrero como visitante y la vuelta, el 24 en el Pascual Guerrero, ambas a las 7:30 p. m., hora de Colombia. Si avanza, jugaría contra Everton de Viña del Mar o Santos por un cupo en la fase de grupos. El equipo perdió por penaltis la final de la Copa BetPlay 2026 y no tendrá al arquero Jean Fernandes, que se va al Necaxa de México.",
+     "sources": [
+      {
+       "name": "Win Sports",
+       "url": "https://www.winsports.co/futbol-internacional/noticias/america-de-cali-revela-fechas-para-su-regreso-a-la-libertadores-en-2027-488459"
+      }
+     ]
+    },
+    {
+     "headline": "El once más caro",
+     "body": "Juan Manuel Rengifo, delantero de Atlético Nacional, cierra 2026 como el jugador más valioso del once ideal de la liga colombiana, con un precio de mercado de 4,8 millones de dólares, según las cifras que recogió La República. Lo siguen su compañero Parra, defensa central, con 3,5 millones, y Emerson Batalla, extremo del Bucaramanga, con 3,2 millones. Nacional pone cuatro de los 11. Santa Fe, el campeón, no pone ninguno: su jugador más valioso, Franco Fagúndez, está en 1,6 millones. Los valores son estimaciones, no precios de traspaso.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/ocio/cual-es-el-11-titular-mas-valioso-de-la-liga-colombiana-tras-finalizar-todos-los-torneos-de-2026-4555341"
+      }
+     ]
+    },
+    {
+     "headline": "Pasto cambia casi todo",
+     "body": "El mercado de pases va rápido. Deportivo Pasto fichó a una docena de jugadores, entre ellos el delantero hondureño Anthony “Choco” Lozano y el arquero Gastón Guruceaga. Junior empezará 2027 con técnico nuevo, el uruguayo Jorge Bava, y al menos seis refuerzos, incluido el defensa costarricense Francisco Calvo. Santa Fe compró en definitiva a Franco Fagúndez y sumó por tres años al volante Rodrigo Saravia. Deportivo Cali contrató como entrenador a Nicolás Chiesa, que llega de Cúcuta. En los próximos días se esperan más anuncios.",
+     "sources": [
+      {
+       "name": "VAVEL Colombia",
+       "url": "https://www.vavel.com/colombia/futbol-colombiano/2026/12/30/1285607-mercado-de-fichajes-liga-betplay-2027-asi-se-arman-los-equipos.html"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-football-es.jpg",
+    "alt": "Gráfico de barras: Rengifo 4,8 millones de dólares, Parra 3,5 y Batalla 3,2",
+    "caption": "Los valores de mercado más altos de la liga colombiana al cierre de 2026.",
+    "author": "La República",
+    "licence": "",
+    "page": "https://www.larepublica.co/ocio/cual-es-el-11-titular-mas-valioso-de-la-liga-colombiana-tras-finalizar-todos-los-torneos-de-2026-4555341"
+   }
+  },
+  {
+   "id": "screen",
+   "nav": "Pantalla",
+   "title": "Cine y series",
+   "stories": [
+    {
+     "headline": "Harry Potter y el récord de audiencia",
+     "body": "La nueva serie de Harry Potter, de HBO, tuvo 46,8 millones de espectadores en el mundo en sus primeros tres días, según la cadena, un récord para uno de sus estrenos. La marca anterior, de 28,8 millones, era de “La casa del dragón”, en 2022. El segundo capítulo llegó a 43,1 millones. Los dos salieron el día de Navidad; los otros seis se emitirán cada domingo en la noche, hasta el 7 de febrero. La serie parte del primer libro de J. K. Rowling, publicado en 1997, y hay siete temporadas planeadas para la próxima década.",
+     "sources": [
+      {
+       "name": "Reuters, via La República",
+       "url": "https://www.larepublica.co/ocio/la-serie-de-harry-potter-alcanzo-46-8-millones-de-espectadores-en-hbo-en-tres-dias-4555706"
+      },
+      {
+       "name": "AFP, via Malay Mail",
+       "url": "https://www.malaymail.com/news/showbiz/2026/12/30/accio-viewers-hbos-harry-potter-smashes-streaming-records-with-468-million-viewers/248907"
+      }
+     ]
+    },
+    {
+     "headline": "El año de la araña",
+     "body": "“Spider-Man: Brand New Day” termina 2026 como la película más taquillera del año en Estados Unidos, con 968 millones de dólares allá y 2.540 millones en el mundo, según el conteo de Cord Cutters News. “Avengers: Doomsday”, que se estrenó apenas el 18 de diciembre, ya es segunda, con 1.540 millones en el mundo. Le sigue de cerca “La odisea”, de Christopher Nolan, que suma 1.810 millones a nivel global. Seis de las diez más vistas allá pasaron de los 1.000 millones en el mundo, entre ellas “Toy Story 5” y “Michael”. Las cifras todavía pueden cambiar, porque a algunas les quedan semanas en los cines.",
+     "sources": [
+      {
+       "name": "Cord Cutters News",
+       "url": "https://cordcuttersnews.com/the-10-highest-grossing-movies-of-2026-and-where-to-watch-them/"
+      }
+     ]
+    },
+    {
+     "headline": "Tareas de enero, desde el sofá",
+     "body": "El año empieza con una serie colombiana: “Cómo perderlo todo”, basada en la novela de Ricardo Silva Romero sobre un profesor al que una publicación en Facebook le desbarata la vida, llega a Netflix el 1 de enero. “The Pitt”, el drama de hospital de HBO Max, vuelve el 7, y la segunda temporada de “El problema de los tres cuerpos” se estrena en Netflix el 14. Ese mismo día llega a los cines del país “La bola negra”, película española nominada a los Globos de Oro. El 29, Prime Video estrena el final de “Betty, la fea”.",
+     "sources": [
+      {
+       "name": "El Colombiano",
+       "url": "https://www.elcolombiano.com/entretenimiento/television/estrenos-netflix-hbo-prime-apple-tv-peliculas-series-enero-2027-DF45375464"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-screen-es.jpg",
+    "alt": "Gráfico de barras: Spider-Man 2.540 millones de dólares, La odisea 1.810 y Avengers 1.540",
+    "caption": "Taquilla mundial de las tres películas más taquilleras de 2026 en Estados Unidos.",
+    "author": "Cord Cutters News",
+    "licence": "",
+    "page": "https://cordcuttersnews.com/the-10-highest-grossing-movies-of-2026-and-where-to-watch-them/"
+   }
+  }
+ ]
+}

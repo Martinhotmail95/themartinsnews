@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-31",
+ "sections": [
+  {
+   "id": "business",
+   "nav": "Business",
+   "title": "Business",
+   "stories": [
+    {
+     "headline": "Eighteen trillion pesos in intensive care",
+     "body": "In the first 11 months of the year 781 Colombian firms entered insolvency proceedings, with debts of 18.15trn pesos and 10,425 employees, according to the companies regulator. The outcome is almost a coin toss: 384 are trying to reorganise and 397 are being wound up. Those hoping to survive carry two-thirds of the debt and nine in ten of the jobs. Services and retail account for nearly half of all cases, and Bogotá for more than half. Flamingo, a department-store chain, agreed with creditors in July to pay over ten years.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/empresas/empresas-en-procesos-de-insolvencia-reportaron-deudas-por-18-15-billones-hasta-noviembre-4555936"
+      }
+     ]
+    },
+    {
+     "headline": "Booking is told to check the guest list",
+     "body": "Colombia's consumer watchdog found irregularities in 12,559 listings on Booking, almost half of the 27,294 it examined. Every listing must carry an active entry in the national tourism register that matches the property. The platform has until March 31st to verify them and remove those that break the rules, and must block new ones. It may not cancel confirmed bookings: travellers can keep the agreed terms, switch lodging or get a full refund. The regulator says the order is preventive, not a penalty.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/empresas/sic-puso-la-lupa-sobre-booking-por-irregularidades-en-12-559-anuncios-de-alojamientos-4556206"
+      }
+     ]
+    },
+    {
+     "headline": "A road sold, a debt trimmed",
+     "body": "Construcciones El Cóndor, a Colombian builder, has freed 14.8bn pesos that had been held in trust since it sold its 48% stake in the Pacífico 3 motorway concession. All of it will go to paying down early a bridge loan signed in 2021 with Bancolombia, in which Davivienda is also a creditor. At the end of September the firm still owed 68.4bn pesos of principal and 9.4bn of interest on it. Another 35.9bn remains in the trust, part of it set aside for pending claims.",
+     "sources": [
+      {
+       "name": "Valora Analitik",
+       "url": "https://www.valoraanalitik.com/construcciones-el-condor-prepagara-deuda-tras-liberar-recursos-venta-pacifico-3/"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-business.jpg",
+    "alt": "Bar chart: 12.12trn pesos in firms being reorganised, 6.03trn in firms being wound up",
+    "caption": "Debts of the firms that entered insolvency in Colombia from January to November 2026.",
+    "author": "Supersociedades, via La República",
+    "licence": "",
+    "page": "https://www.larepublica.co/empresas/empresas-en-procesos-de-insolvencia-reportaron-deudas-por-18-15-billones-hasta-noviembre-4555936"
+   }
+  },
+  {
+   "id": "startups",
+   "nav": "Startups",
+   "title": "Startups",
+   "stories": [
+    {
+     "headline": "Medellín more than doubles its money",
+     "body": "Startups in Medellín raised more than $340m in 2026, says Ruta N, the city's innovation agency. That is 116% more than the $157m of 2025, and over ten times the $31m of 2024. The agency says that 150 firms in its growth programme raised sales by 75% and created 1,400 direct jobs, and that 71% of them reached new markets. It has also mapped more than 750 startups that work with artificial intelligence. The figures are the agency's own annual tally.",
+     "sources": [
+      {
+       "name": "Ecosistema Startup",
+       "url": "https://ecosistemastartup.com/startups-de-medellin-levantan-us340m-en-2026-2/"
+      }
+     ]
+    },
+    {
+     "headline": "Two firms take most of the fintech pie",
+     "body": "Colombian fintechs raised at least $173m in equity in 2026, according to a count by ENTER.CO, and three-quarters of it went to just two: Addi, with $85m, and Yuno, with $45m. Half of the nine rounds with a published amount were of $9m or less. New credit lines added about $290m, led by Addi's $150m from J.P. Morgan and Fasanara. Meanwhile Bre-B, the central bank's instant-payment system, passed 36m users in its first year. Not everyone made it: Tropykus and LaProp closed.",
+     "sources": [
+      {
+       "name": "ENTER.CO",
+       "url": "https://www.enter.co/fintech/fintech-colombia-2026-balance/"
+      }
+     ]
+    },
+    {
+     "headline": "An AI for sick cows",
+     "body": "Peptidus Biotech, a Brazilian startup, has raised $1.5m in seed money to design medicines for animals with artificial intelligence. It works with peptides, small chains of the building blocks of proteins, and plans to license them to established companies. Its first product targets mastitis, an udder infection in dairy cows; another aims to heal wounds. SP Ventures, The Ganesha Lab, Air Capital and Emerge took part. The round is below the regional midpoint: the median seed round in Latin America over the past year was $3m.",
+     "sources": [
+      {
+       "name": "Descubre.vc",
+       "url": "https://www.descubre.vc/noticia/peptidus-capta-usd-1-5-millones-en-una-ronda-semilla-para-salud-animal-2026-12-29"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-startups.jpg",
+    "alt": "Bar chart: $31m in 2024, $157m in 2025, $340m in 2026",
+    "caption": "Money raised by Medellín's startups each year.",
+    "author": "Ruta N, via Ecosistema Startup",
+    "licence": "",
+    "page": "https://ecosistemastartup.com/startups-de-medellin-levantan-us340m-en-2026-2/"
+   }
+  },
+  {
+   "id": "energy",
+   "nav": "Energy",
+   "title": "Renewable energy",
+   "stories": [
+    {
+     "headline": "Ninety thousand panels in Valledupar",
+     "body": "Two new solar farms near Valledupar, in Colombia's Cesar department, have been selling power since December 13th. Together they have a capacity of 39.8MW and some 90,300 panels, and should produce enough for about 34,000 homes a year. They belong to C2 Energía, a venture of Celsia, a Colombian utility, and Cubico, an international investor. About 600 people worked on them at the peak, 80% of them locals. A third farm is due in March, which would take the complex to 59.7MW.",
+     "sources": [
+      {
+       "name": "Valora Analitik",
+       "url": "https://www.valoraanalitik.com/dos-megaproyectos-solares-entran-en-operacion-en-colombia-produciran-energia-para-34-000-hogares/"
+      }
+     ]
+    },
+    {
+     "headline": "Too much sun for the wires",
+     "body": "Brazil threw away 22% of the solar and wind power it could have produced between January and November, according to Amatiri Energia, a consultancy. The cause is curtailment: operators order plants to cut output when lines are full or demand is low, and the energy goes unsold. The Dominican Republic lost 14% a day on average in the first four months of the year. Chile points to a remedy. With more than 5,000MW of batteries working or in tests, its grid operator expects December's losses to be 77% lower than a year ago.",
+     "sources": [
+      {
+       "name": "Energía Estratégica",
+       "url": "https://www.energiaestrategica.com/es/notes/el-mapa-del-curtailment-en-latam-brasil-22-dominicana-14-y-chile-preve-77-menos-en-diciembre"
+      }
+     ]
+    },
+    {
+     "headline": "Mexico rediscovers the sun",
+     "body": "Mexico will add almost twice as much renewable capacity between 2026 and 2031 as in the previous six years, the International Energy Agency forecasts, with solar making up more than 90% of the growth. The country held its first competitive auction since 2017 this year and awarded 7GW, making it the world's second-biggest market for large solar contracts. Latin America and the Caribbean should add 165GW by 2031. Yet the region's yearly installations will fall from their 2026 peak as Brazil slows; Colombia, Chile and Mexico hold steady.",
+     "sources": [
+      {
+       "name": "La Jornada",
+       "url": "https://www.jornada.com.mx/2026/12/28/economia/019n3eco?partner=rss"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-energy.jpg",
+    "alt": "Map of Colombia marking Valledupar: 39.8 MW, power for 34,000 homes",
+    "caption": "Valledupar, in Cesar, where two solar farms have come into operation.",
+    "author": "Valora Analitik",
+    "licence": "",
+    "page": "https://www.valoraanalitik.com/dos-megaproyectos-solares-entran-en-operacion-en-colombia-produciran-energia-para-34-000-hogares/"
+   }
+  },
+  {
+   "id": "health",
+   "nav": "Health",
+   "title": "Health and wellbeing",
+   "stories": [
+    {
+     "headline": "Olive oil works better with walking shoes",
+     "body": "Eating a Mediterranean diet with fewer calories, exercising moderately and getting professional support cut the risk of type 2 diabetes by 31%, compared with a Mediterranean diet alone. That is the result of a six-year Spanish trial of 4,746 overweight people aged 55 to 75. In absolute terms, the risk fell from 12% to 9.5%, or about three fewer cases per 100 people. Participants lost 3.3kg on average, against 0.6kg. Preventing diabetes was a secondary goal of the study, and adherence to the diet was self-reported.",
+     "sources": [
+      {
+       "name": "ScienceDaily",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Sixteen fines for the health insurers",
+     "body": "Colombia's health regulator imposed 16 fines on health insurers, known as EPS, in 2026, worth 6.9bn pesos in all. The largest, of 875m, went to Aliansalud, for spending more than the legal limit of 10% on administration. Emssanar was fined 525m for not showing it had obeyed a court order. Nueva EPS must pay 367m for failing to guarantee emergency care to a patient in Santa Marta. Both have been under state control for some time. The decisions are not final: the insurers can appeal.",
+     "sources": [
+      {
+       "name": "Infobae",
+       "url": "https://www.infobae.com/colombia/2026/12/29/superintendencia-de-salud-sanciono-a-16-eps-con-multas-por-6945-millones-estas-son-las-entidades-con-las-mayores-penalizaciones-en-2026/"
+      }
+     ]
+    },
+    {
+     "headline": "Statins before 40",
+     "body": "Adults under 40 at high cardiovascular risk who took statins steadily had fewer major cardiovascular events, such as heart attacks, over five years than similar people who did not, according to a study of 19,900 patients in Hong Kong. Statins lower cholesterol and are usually studied in older people. Users had a modest increase in muscle problems. The researchers worked with health records, not by assigning treatment at random, so they cannot prove that the pills caused the benefit. Whether to take them is a question for a doctor.",
+     "sources": [
+      {
+       "name": "ScienceDaily",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-health.jpg",
+    "alt": "Bar chart: 12% with diet advice only, 9.5% with fewer calories, exercise and support",
+    "caption": "Estimated risk of developing type 2 diabetes in six years, in the PREDIMED-Plus trial.",
+    "author": "Universidad de Navarra, via ScienceDaily",
+    "licence": "",
+    "page": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm"
+   }
+  },
+  {
+   "id": "football",
+   "nav": "Football",
+   "title": "Colombian football",
+   "stories": [
+    {
+     "headline": "América's road back to the Libertadores",
+     "body": "América de Cali know when their return to the Copa Libertadores begins. They face Coquimbo Unido of Chile in the second preliminary round: away on February 17th and at home, in the Pascual Guerrero stadium, on February 24th, both at 7.30pm Colombian time. The winner would meet either Everton of Chile or Santos of Brazil for a place in the group stage. América lost the 2026 Colombian cup final on penalties, and will be without Jean Fernandes, their goalkeeper, who has left for Necaxa in Mexico.",
+     "sources": [
+      {
+       "name": "Win Sports",
+       "url": "https://www.winsports.co/futbol-internacional/noticias/america-de-cali-revela-fechas-para-su-regreso-a-la-libertadores-en-2027-488459"
+      }
+     ]
+    },
+    {
+     "headline": "The most expensive eleven",
+     "body": "Juan Manuel Rengifo, a forward at Atlético Nacional, ends 2026 as the most valuable player in the Colombian league's ideal line-up, with a market price of $4.8m, according to figures gathered by La República. Next come his team-mate Parra, a centre-back, at $3.5m, and Emerson Batalla, a winger at Bucaramanga, at $3.2m. Nacional supply four of the 11. Santa Fe, the champions, supply none: their most valuable player, Franco Fagúndez, is priced at $1.6m. Values are estimates, not transfer fees.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/ocio/cual-es-el-11-titular-mas-valioso-de-la-liga-colombiana-tras-finalizar-todos-los-torneos-de-2026-4555341"
+      }
+     ]
+    },
+    {
+     "headline": "Pasto change nearly everything",
+     "body": "The transfer market is moving fast. Deportivo Pasto have signed a dozen players, among them Anthony “Choco” Lozano, a Honduran striker, and Gastón Guruceaga, a goalkeeper. Junior will start 2027 with a new coach, Jorge Bava of Uruguay, and at least six signings, including Francisco Calvo, a Costa Rican defender. Santa Fe have bought Franco Fagúndez outright and added Rodrigo Saravia, a midfielder, for three years. Deportivo Cali have hired Nicolás Chiesa, who arrives from Cúcuta, as coach. More signings are expected in the coming days.",
+     "sources": [
+      {
+       "name": "VAVEL Colombia",
+       "url": "https://www.vavel.com/colombia/futbol-colombiano/2026/12/30/1285607-mercado-de-fichajes-liga-betplay-2027-asi-se-arman-los-equipos.html"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-football.jpg",
+    "alt": "Bar chart: Rengifo $4.8m, Parra $3.5m, Batalla $3.2m",
+    "caption": "The highest market values in the Colombian league at the end of 2026.",
+    "author": "La República",
+    "licence": "",
+    "page": "https://www.larepublica.co/ocio/cual-es-el-11-titular-mas-valioso-de-la-liga-colombiana-tras-finalizar-todos-los-torneos-de-2026-4555341"
+   }
+  },
+  {
+   "id": "screen",
+   "nav": "Screen",
+   "title": "Film and series",
+   "stories": [
+    {
+     "headline": "Harry Potter and the ratings record",
+     "body": "HBO's new Harry Potter series drew 46.8m viewers worldwide in its first three days, the network says, a record for one of its premieres. The previous mark, 28.8m, was set by “House of the Dragon” in 2022. The second episode reached 43.1m. Both came out on Christmas Day; the other six follow weekly, on Sunday nights, until February 7th. The series is based on J.K. Rowling's first book, published in 1997, and seven seasons are planned over the next decade.",
+     "sources": [
+      {
+       "name": "Reuters, via La República",
+       "url": "https://www.larepublica.co/ocio/la-serie-de-harry-potter-alcanzo-46-8-millones-de-espectadores-en-hbo-en-tres-dias-4555706"
+      },
+      {
+       "name": "AFP, via Malay Mail",
+       "url": "https://www.malaymail.com/news/showbiz/2026/12/30/accio-viewers-hbos-harry-potter-smashes-streaming-records-with-468-million-viewers/248907"
+      }
+     ]
+    },
+    {
+     "headline": "A year ruled by a spider",
+     "body": "“Spider-Man: Brand New Day” ends 2026 as the biggest film at the American box office, with $968m there and $2.54bn worldwide, according to a tally by Cord Cutters News. “Avengers: Doomsday”, released only on December 18th, is already second, with $1.54bn worldwide. Close behind at home, and ahead of it abroad, is Christopher Nolan's “The Odyssey”, with $1.81bn. Six of America's ten biggest hits passed $1bn worldwide, among them “Toy Story 5” and “Michael”. The totals may still change, since several of these titles have weeks left to run.",
+     "sources": [
+      {
+       "name": "Cord Cutters News",
+       "url": "https://cordcuttersnews.com/the-10-highest-grossing-movies-of-2026-and-where-to-watch-them/"
+      }
+     ]
+    },
+    {
+     "headline": "January's homework, from the sofa",
+     "body": "The new year opens with a Colombian series: “Cómo perderlo todo”, based on Ricardo Silva Romero's novel about a professor undone by a Facebook post, reaches Netflix on January 1st. “The Pitt”, HBO Max's hospital drama, returns on the 7th, and the second season of “3 Body Problem” arrives on Netflix on the 14th. That day “La bola negra”, a Spanish film nominated for the Golden Globes, opens in Colombian cinemas. On January 29th Prime Video releases the end of the new “Betty, la fea”.",
+     "sources": [
+      {
+       "name": "El Colombiano",
+       "url": "https://www.elcolombiano.com/entretenimiento/television/estrenos-netflix-hbo-prime-apple-tv-peliculas-series-enero-2027-DF45375464"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-screen.jpg",
+    "alt": "Bar chart: Spider-Man $2.54bn, The Odyssey $1.81bn, Avengers $1.54bn",
+    "caption": "Worldwide takings of the three biggest films at the American box office in 2026.",
+    "author": "Cord Cutters News",
+    "licence": "",
+    "page": "https://cordcuttersnews.com/the-10-highest-grossing-movies-of-2026-and-where-to-watch-them/"
+   }
+  }
+ ]
+}
