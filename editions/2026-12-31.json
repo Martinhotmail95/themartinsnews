@@ -1,0 +1,422 @@
+{
+ "date": "2026-12-31",
+ "headline": "Tankers burn in Hormuz as a truce begins in Ukraine",
+ "summary": "Donald Trump weighs new strikes on Iran and oil jumps by 4%. The UN's peacekeepers begin to leave Lebanon. Colombia stands alone beside Washington on Cuba, and Zurich comes to Medellín to learn how to build a city.",
+ "quote": {
+  "text": "The only limit to our realization of tomorrow will be our doubts of today. Let us move forward with strong and active faith.",
+  "who": "Franklin D. Roosevelt",
+  "where": "Address written for Jefferson Day, April 13, 1945; he died the day before"
+ },
+ "sections": [
+  {
+   "id": "world",
+   "nav": "World",
+   "title": "World",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-world.jpg",
+    "alt": "Map of the Gulf marking the Strait of Hormuz: 13 tanker fires in two nights, Brent at $87.70",
+    "caption": "The Strait of Hormuz, where Iran's navy says tankers hit mines.",
+    "author": "Bernama, via Free Malaysia Today",
+    "licence": "",
+    "page": "https://www.freemalaysiatoday.com/category/business/2026/12/31/oil-prices-surge-over-4-as-iran-reports-7-tanker-fires-us-weighs-fresh-strikes"
+   },
+   "stories": [
+    {
+     "headline": "Fire on the water, and in the oil price",
+     "body": "Iran's navy said seven tankers caught fire overnight after hitting mines in the Strait of Hormuz, bringing the total to 13 in two nights. Its army said the ships had entered a restricted zone without permission. Donald Trump met his security team at Mar-a-Lago to weigh a return to major military operations against Iran, Axios reported; he has not decided. Brent crude rose by about 4% on Thursday, to $87.70 a barrel, after three days of falls.",
+     "sources": [
+      {
+       "name": "Bernama, via Free Malaysia Today",
+       "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/oil-prices-surge-over-4-as-iran-reports-7-tanker-fires-us-weighs-fresh-strikes"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+      }
+     ]
+    },
+    {
+     "headline": "Forty-eight hours of quiet, on paper",
+     "body": "An American-brokered new-year truce between Russia and Ukraine took effect at 21:01 GMT on Wednesday and is due to last 48 hours. Ukraine's general staff says it covers all weapons, the whole country and the Black Sea. Each side freed 350 prisoners beforehand, and a second exchange was planned for Thursday. The hours before were deadly: Russian officials reported at least 15 killed in Kursk. The Kremlin says America is working towards peace talks in Abu Dhabi as early as January.",
+     "sources": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+      }
+     ]
+    },
+    {
+     "headline": "The blue helmets start packing",
+     "body": "The mandate of UNIFIL, the UN's peacekeeping force in Lebanon, ends on Thursday after 48 years and the loss of 346 peacekeepers. The troops have a year to leave, during which they may still clear mines and support the Lebanese army. No other international mission is planned to replace them. Israeli forces hold a strip of southern Lebanon about 10km deep. António Guterres, whose own term as UN secretary-general also ends on Thursday, called on Israel to withdraw and on armed groups to disarm.",
+     "sources": [
+      {
+       "name": "Arab News, via Eurasia Review",
+       "url": "https://www.eurasiareview.com/31122026-un-chief-calls-for-israeli-withdrawal-from-lebanon-as-48-year-peacekeeping-mandate-expires/"
+      }
+     ]
+    },
+    {
+     "headline": "Greece logs its children off",
+     "body": "From January 1st Greeks under 15 may not hold accounts on big social networks, among them Instagram, TikTok and Facebook. The law, passed in October, requires platforms to check ages and sets penalties for those that do not. The government says Meta and TikTok have promised to comply and aim to finish closing existing accounts by the end of February. Australia was the first to impose such a ban, in December 2025; Britain's begins in May. Critics say blanket bans are hard to enforce.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nav": "AI",
+   "title": "Artificial intelligence",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-ai.jpg",
+    "alt": "Bar chart: Broadcom credit to Oracle, $15.7bn; OpenAI's commitment to Oracle, $300bn",
+    "caption": "Oracle's credit from Broadcom beside what OpenAI has committed to spend with Oracle.",
+    "author": "SiliconANGLE",
+    "licence": "",
+    "page": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/"
+   },
+   "stories": [
+    {
+     "headline": "The chipmaker that lends you the money",
+     "body": "Oracle can borrow up to $15.7bn from Broadcom through March 2029 to buy data-centre equipment, according to a regulatory filing. The Information, a news site, reports that it may be used to buy Jalapeño, the AI chip that Broadcom helped OpenAI design; OpenAI would then rent the hardware from Oracle. The loan carries interest of 5.5% and the machines serve as collateral. Some of the money could thus return to Broadcom as sales. OpenAI has committed to spend $300bn on Oracle's cloud over five years.",
+     "sources": [
+      {
+       "name": "SiliconANGLE",
+       "url": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/"
+      }
+     ]
+    },
+    {
+     "headline": "Grok is said to have copied its homework",
+     "body": "SpaceX used the answers of Claude, Anthropic's chatbot, to train its own model, Grok, for more than a year, the New York Times reported, citing internal memos and more than a dozen current and former employees. Anthropic's terms forbid it. When Anthropic blocked access, engineers turned to personal accounts and intermediaries, the paper said. SpaceX later shut the projects down. The two firms are also partners: Anthropic expects to pay about $3bn a month to use Elon Musk's data centres.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+      }
+     ]
+    },
+    {
+     "headline": "A proof nobody has signed",
+     "body": "An anonymous author has published what may be a proof, produced with AI, of part of the Langlands programme, a web of ideas from the 1960s that links numbers with geometry and symmetry and is often called the grand unified theory of mathematics. The proof runs to about 18m lines of computer code. Andrew Sutherland, a mathematician at MIT, is checking it with the help of AI and had found no errors so far, but his review is not finished and the result remains unconfirmed.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+      }
+     ]
+    },
+    {
+     "headline": "Reading the heart between the lines",
+     "body": "Researchers led by Oxford University have trained an AI to spot inflamed arteries in simple heart scans that need no injected dye. They tested it on more than 19,000 patients in Britain, Europe, America and Australia, followed for about seven years. More than half of the serious cardiac events struck people whose scans showed little or no calcium, the usual warning sign. The tool predicts risk; whether acting on its score helps patients has yet to be shown. It is not in routine use.",
+     "sources": [
+      {
+       "name": "Resultsense, citing the Guardian",
+       "url": "https://www.resultsense.com/news/2026-12-30-oxford-ai-heart-inflammation-routine-scans/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medellin",
+   "nav": "Medellín",
+   "title": "Medellín",
+   "image": {
+    "kind": "photo",
+    "src": "img/medellin-centre.jpg",
+    "alt": "Aerial view of central Medellín with hills behind",
+    "caption": "The centre of Medellín from the air.",
+    "author": "Juan Gómez",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centro_de_Medell%C3%ADn_en_dron_04.jpg"
+   },
+   "stories": [
+    {
+     "headline": "Zurich goes to school in Medellín",
+     "body": "ETH Zurich, one of Europe's leading universities, has chosen Medellín's urban model as the main case study for a research group led by Hubert Klumpner. More than 40 of its students are working on projects around the city's green and blue corridors, the planted routes that follow streets and streams. The partner is the Universidad Pontificia Bolivariana, whose rector met his Swiss counterpart to deepen the relationship. Ideas under study include building more homes along the streams, gradually, while restoring their small basins.",
+     "sources": [
+      {
+       "name": "El Colombiano",
+       "url": "https://www.elcolombiano.com/medellin/eth-zurich-estudia-modelo-urbano-medellin-upb-HE45361226"
+      }
+     ]
+    },
+    {
+     "headline": "The city that sells out",
+     "body": "Big concerts are becoming an engine of tourism in Medellín. Entertainment contributes about 4.1trn pesos, roughly 4.5% of the city's GDP, and supports some 128,000 jobs, El Colombiano reports, drawing on a study by the city and EAFIT University. Bad Bunny's three nights in January left about 160bn pesos and brought in more than 100,000 visitors, 23% of them from abroad. The new DAVIarena already has Pitbull, Alejandro Sanz and Laura Pausini booked for early 2027.",
+     "sources": [
+      {
+       "name": "El Colombiano",
+       "url": "https://www.elcolombiano.com/cultura/musica/conciertos-medellin-impacto-economia-crecimiento-futuro-GB45331160"
+      }
+     ]
+    },
+    {
+     "headline": "Manga, first love and Dostoyevsky",
+     "body": "The book most borrowed from Medellín's public libraries in 2026 was “Death Note”, a Japanese manga. “Heartstopper”, a graphic novel about first love by Alice Oseman, came second, and Dostoyevsky's “White Nights”, published in 1848, third. The libraries held more than 17,000 activities this year with about 254,000 participants, from story hours to reading clubs; over 22,000 people attended workshops on AI and digital skills. The city is bidding to be World Book Capital, and the libraries stay open to holiday readers.",
+     "sources": [
+      {
+       "name": "El Colombiano",
+       "url": "https://www.elcolombiano.com/cultura/literatura/libros-mas-prestados-2026-bibliotecas-publicas-medellin-NG45347903"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "colombia",
+   "nav": "Colombia",
+   "title": "Colombia",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-colombia.jpg",
+    "alt": "Bar chart: 4% up to 3 minimum wages, 5.5% from 4 to 10, 6.5% from 20 to 25",
+    "caption": "What employees will pay towards health from January, by wages counted in minimum salaries.",
+    "author": "La República",
+    "licence": "",
+    "page": "https://www.larepublica.co/economia/asi-cambiaran-los-aportes-a-salud-de-empleados-e-independientes-con-la-nueva-reforma-4555438"
+   },
+   "stories": [
+    {
+     "headline": "Health gets dearer up the pay scale",
+     "body": "From January better-paid Colombians will hand over a bigger share of their wages for health care. Employees earning up to three minimum wages still pay 4%. Above that the rate climbs in steps: 5.5% for those on four to ten minimum wages, and 6.5% at the top. The self-employed will pay up to 14%, from 12.5% today. The change comes from the Economic Rescue Law, signed on December 24th. Part of the money may finance the subsidised system that covers poorer citizens.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/economia/asi-cambiaran-los-aportes-a-salud-de-empleados-e-independientes-con-la-nueva-reforma-4555438"
+      }
+     ]
+    },
+    {
+     "headline": "Ten minutes by air to the bus",
+     "body": "Bogotá has opened a second cable-car line. The TransMiCable of San Cristóbal, in the hills of the south-east, covers 2.87km between Altamira and the 20 de Julio station in about ten minutes; the same journey could take up to an hour by road. The city expects it to serve about 400,000 people. Riders can change to the TransMilenio bus network on the same ticket, without paying again. The aim is to bring one of the capital's steepest districts closer to jobs and services.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/economia/transmicable-de-san-cristobal-inicia-operaciones-y-conectara-a-400-000-habitantes-4555913"
+      }
+     ]
+    },
+    {
+     "headline": "A hundred years of paint and talcum",
+     "body": "Pasto expects about 250,000 visitors for the centenary of its Blacks and Whites' Carnival, from January 2nd to 6th. UNESCO has listed the festival as cultural heritage since 2009; it ends with the Great Parade of floats on January 6th. Avianca has added up to 22 flights from Bogotá, or 3,900 seats. Foreign visits to Nariño, the surrounding department, rose by 18.2% in the first nine months of 2026, to 13,730. Most came from neighbouring Ecuador, followed by Venezuela and Peru.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/ocio/el-carnaval-de-negros-y-blancos-espera-250-000-turistas-para-celebrar-su-centenario-4556004"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "nav": "Politics",
+   "title": "Colombian politics",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-politics.jpg",
+    "alt": "Bar chart: 88 polling stations in Valle del Cauca, 70 in the coffee region, 6 elsewhere",
+    "caption": "Polling stations that will move because of August's earthquake: 164 in all.",
+    "author": "El Espectador",
+    "licence": "",
+    "page": "https://www.elespectador.com/politica/registraduria-reubicara-164-puestos-de-votacion-para-las-elecciones-2027-por-que/"
+   },
+   "stories": [
+    {
+     "headline": "The regional green agencies face the axe",
+     "body": "The government wants to abolish the regional autonomous corporations, known as CARs, which manage the environment and issue licences across Colombia, and hand their work to the environment ministry. If the law does not allow it, they would be shrunk and merged. In a memo President Abelardo de la Espriella blamed them for patronage. The idea drew support beyond his camp: Juan Fernando Cristo, a minister under Gustavo Petro, called them political fiefs. It is unclear whether the special powers granted by Congress stretch that far.",
+     "sources": [
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/sectores-politicos-abren-debate-sobre-propuesta-del-gobierno-de-fusionar-o-eliminar-las-car/"
+      }
+     ]
+    },
+    {
+     "headline": "Article 7 heads for the judges",
+     "body": "Laura Daniela Beltrán, a congresswoman from Pacto Histórico, and Alejo Vergel, an activist, say they will ask the Constitutional Court to strike down Article 7 of the Economic Rescue Law. It gives the president six months of special powers to reorganise the state. They also want those powers suspended while the judges decide. Their argument is that the article breaches the separation of powers and is too imprecise. The government plans to cut the cost of the bureaucracy by 40%, and ministries have 15 days to submit proposals.",
+     "sources": [
+      {
+       "name": "Infobae",
+       "url": "https://www.infobae.com/colombia/2026/12/30/oposicion-anuncio-nueva-demanda-contra-la-ley-de-rescate-de-abelardo-de-la-espriella-buscan-tumbar-articulo-que-le-dio-facultades-al-presidente-para-recorte-de-cargos-publicos/"
+      }
+     ]
+    },
+    {
+     "headline": "At the UN, a party of one",
+     "body": "Of 31 countries that spoke at the Security Council's emergency meeting on Cuba, only Colombia backed America's strike without reservation, Bloomberg reported. President De la Espriella praised his ambassador, Mauricio Gaona, for his “firmness”. A directive signed on December 14th orders Colombia's UN envoys to follow the presidency's instructions on five subjects, Cuba among them. Miguel Díaz-Canel, Cuba's president, called the governments of Colombia and Argentina “lackeys” and praised two former Colombian presidents, Gustavo Petro and Ernesto Samper, for speaking up for Cuba.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/globoeconomia/ee-uu-enfrenta-amplio-rechazo-en-la-onu-por-cuba-y-solo-colombia-lo-respalda-sin-reservas-4556322"
+      },
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/presidente-respaldo-a-gaona-y-dijo-que-su-intervencion-tuvo-altura-y-contundencia/"
+      },
+      {
+       "name": "El Tiempo",
+       "url": "https://www.eltiempo.com/mundo/latinoamerica/miguel-diaz-canel-llama-lacayo-al-gobierno-colombiano-por-su-postura-de-apoyo-a-estados-unidos-frente-a-cuba-asi-respondio-colombia-3612764"
+      }
+     ]
+    },
+    {
+     "headline": "Half a million voters need new directions",
+     "body": "Colombia's election authority will move 164 polling stations damaged by the earthquake of August 10th, most of them in Valle del Cauca and the coffee region. About 500,000 people will vote somewhere new when the country picks mayors and governors on October 31st 2027. Hernán Penagos, who runs the authority, expects at least 130,000 candidates. He wants security forces at every polling station and warned that illegal armed groups may try to sway the vote. Party primaries are pencilled in for June 13th.",
+     "sources": [
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/registraduria-reubicara-164-puestos-de-votacion-para-las-elecciones-2027-por-que/"
+      },
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/asi-se-prepara-la-registraduria-para-las-elecciones-2027-seguridad-y-efectos-del-terremoto/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "latam",
+   "nav": "Latin America",
+   "title": "Latin America",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-latam.jpg",
+    "alt": "Map of Latin America marking Havana, Brasília, Santiago and Buenos Aires",
+    "caption": "The four countries in today's selection.",
+    "author": "The Martin's News Selection",
+    "licence": "",
+    "page": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request"
+   },
+   "stories": [
+    {
+     "headline": "Cuba: talks that only one side can hear",
+     "body": "Donald Trump says Marco Rubio, his secretary of state, is holding “extremely good talks” with Cuba after Monday's strike on a Havana shipyard. Cuba's foreign minister says there have been none. American press reports mention a brief call between Mr Rubio and a grandson of Raúl Castro. In a radio interview on Wednesday President Miguel Díaz-Canel said Cuba would never surrender but would talk as an equal. Rights groups have recorded at least seven arrests of opposition figures since the eve of the attack.",
+     "sources": [
+      {
+       "name": "Dawn, with AFP",
+       "url": "https://www.dawn.com/news/2054744/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes"
+      },
+      {
+       "name": "Unbiased Headlines",
+       "url": "https://unbiasedheadlines.com/article/daz-canel-says-cuba-will-not-surrender-two-days-after-us-strike-on-havana"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention"
+      }
+     ]
+    },
+    {
+     "headline": "Brazil: no discount for Bolsonaro",
+     "body": "Alexandre de Moraes, a Supreme Court judge, has refused to cut the 27-year sentence of Jair Bolsonaro, the former president convicted of trying to stay in power after losing the 2022 election. His lawyers had asked for 22 years under a new law that lets judges combine penalties for related crimes. The judge said he did not qualify, partly because he had led the attempt. The law has already shortened sentences for about a third of those convicted over the riot of January 2023. Mr Bolsonaro denies wrongdoing.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request"
+      }
+     ]
+    },
+    {
+     "headline": "Argentina: a passport with a price tag",
+     "body": "Foreigners can now seek Argentine citizenship by paying the treasury $500,000, or by putting $1m into seven-year government bonds that pay no interest. The rules took effect on Wednesday. Families get a discount: four people pay $165,000 each. Applicants must show legal residence, a clean record and the lawful origin of their money; crypto is not accepted. Payment does not guarantee approval, and the money is returned if the answer is no. In October the government had spoken of $350,000.",
+     "sources": [
+      {
+       "name": "Bloomberg Línea",
+       "url": "https://www.bloomberglinea.com/latinoamerica/argentina/ciudadania-argentina-por-inversion-milei-sube-el-aporte-a-us500000-y-fija-otra-opcion-de-us1-millon/"
+      }
+     ]
+    },
+    {
+     "headline": "Chile: a mine's leak unsettles Santiago",
+     "body": "Chile's mining minister, Daniel Mas, tried to calm fears after acidic water leaked from Los Bronces, Anglo American's copper mine near Santiago. He said the flow did not exceed one litre a second and that water in the affected basins remained safe for drinking and irrigation. The mine will stay shut until at least January 15th, and a first assessment of the Mapocho and Maipo rivers is due in late March. A bus was burned during protests on Monday, and about 250 people were evacuated from the tower where the firm has its offices.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/globoeconomia/chile-busca-calmar-la-inquietud-por-la-contaminacion-causada-por-anglo-american-4556154"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "nav": "China",
+   "title": "China",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-china.jpg",
+    "alt": "Bar chart: retail sales grew 0.4% in October and 0.5% in November",
+    "caption": "Growth in Chinese retail sales on a year earlier, in per cent.",
+    "author": "Reuters, via La República",
+    "licence": "",
+    "page": "https://www.larepublica.co/globoeconomia/china-renueva-programa-de-canje-de-bienes-de-consumo-excluye-moviles-y-autos-a-gasolina-4555861"
+   },
+   "stories": [
+    {
+     "headline": "One law to bind the banks",
+     "body": "China's legislature approved a Financial Law on Thursday, meant to be the foundation of all its rules on finance. It takes effect on April 1st 2027. Drafts reviewed this week obliged firms to offer customers only suitable products, banned misleading marketing and made institutions answer for the outside contractors they hire. A companion bill gives the central bank a clearer duty to watch for risks across the whole system. The law arrives as Beijing steps up its campaign against illegal financial activity, Reuters says.",
+     "sources": [
+      {
+       "name": "Xinhua",
+       "url": "https://english.news.cn/20261231/8951b9103f484717816411d0df8e188a/c.html"
+      },
+      {
+       "name": "Reuters, via Devdiscourse",
+       "url": "https://www.devdiscourse.com/article/international/4027410-chinas-top-legislature-approves-law-governing-financial-sector"
+      },
+      {
+       "name": "Edge Consultancy",
+       "url": "https://edgeconsultancykw.com/china-financial-law-central-bank-banking-supervision-bills/"
+      }
+     ]
+    },
+    {
+     "headline": "Subsidies for robots, not for phones",
+     "body": "China will keep paying people to replace old goods in 2027, but with a new list. Electric cars, cleaning robots and water-saving toilets are in; smartphones, fridges, televisions and small petrol cars are out. The scheme, begun in 2024, aims to revive weak household spending: retail sales grew by just 0.5% in the year to November. Factories fare little better. The official index of manufacturing activity edged up to 49.5 in December, a third month below the 50 mark that separates growth from contraction.",
+     "sources": [
+      {
+       "name": "Reuters, via La República",
+       "url": "https://www.larepublica.co/globoeconomia/china-renueva-programa-de-canje-de-bienes-de-consumo-excluye-moviles-y-autos-a-gasolina-4555861"
+      },
+      {
+       "name": "Reuters, via WKZO",
+       "url": "https://wkzo.com/2026/12/30/chinas-factory-sector-extends-contraction-in-december-pmi-shows/"
+      }
+     ]
+    },
+    {
+     "headline": "What the Pentagon sees from Havana",
+     "body": "The Pentagon's yearly report on China's armed forces says the country improved its ability to intercept signals at a site near Havana, about 143km from America, by May 2025. It also says China's largest space infrastructure outside its mainland is in Latin America and the Caribbean. The report, sent to Congress on Tuesday, notes Beijing's objections to Panama's exit from the Belt and Road Initiative. It adds that America's operation in Venezuela, which removed Nicolás Maduro in January, probably caught China off guard.",
+     "sources": [
+      {
+       "name": "Infobae",
+       "url": "https://www.infobae.com/estados-unidos/2026/12/30/cuba-una-pieza-sensible-del-avance-de-china-en-america-latina-que-dice-el-nuevo-informe-del-pentagono/"
+      }
+     ]
+    }
+   ],
+   "concept": {
+    "title": "How China works: the Standing Committee",
+    "body": "China's parliament, the National People's Congress, meets in full only once a year, in spring; the next session is expected to open on March 5th. The rest of the time its Standing Committee does the lawmaking. It gathers for a few days at a stretch: this week's session, from December 28th to 31st, had 13 bills on its agenda. A bill is normally read two or three times, months apart, and drafts may be opened to public comment. The most important, such as the reform of criminal procedure, go to the full Congress for the final vote. The list of bills shows where the state is heading: finance, artificial intelligence, price wars and child care were all on this one.",
+    "source": {
+     "name": "NPC Observer",
+     "url": "https://npcobserver.com/2026/12/23/china-npc-ai-criminal-procedure-finance-pricing-teaher-highway-law/"
+    }
+   }
+  }
+ ]
+}

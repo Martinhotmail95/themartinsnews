@@ -1,0 +1,422 @@
+{
+ "date": "2026-12-31",
+ "headline": "Arden petroleros en Ormuz mientras empieza una tregua en Ucrania",
+ "summary": "Donald Trump evalúa nuevos ataques contra Irán y el petróleo sube 4%. Los cascos azules empiezan a salir del Líbano. Colombia se queda sola al lado de Washington en el tema de Cuba, y Zúrich viene a Medellín a aprender cómo se hace una ciudad.",
+ "quote": {
+  "text": "El único límite para hacer realidad el mañana serán nuestras dudas de hoy. Avancemos con una fe fuerte y activa.",
+  "who": "Franklin D. Roosevelt",
+  "where": "Discurso escrito para el Día de Jefferson, 13 de abril de 1945; murió la víspera"
+ },
+ "sections": [
+  {
+   "id": "world",
+   "nav": "Mundo",
+   "title": "Mundo",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-world-es.jpg",
+    "alt": "Mapa del Golfo con el estrecho de Ormuz: 13 petroleros incendiados en dos noches y el Brent a 87,70 dólares",
+    "caption": "El estrecho de Ormuz, donde la marina iraní dice que los petroleros chocaron con minas.",
+    "author": "Bernama, via Free Malaysia Today",
+    "licence": "",
+    "page": "https://www.freemalaysiatoday.com/category/business/2026/12/31/oil-prices-surge-over-4-as-iran-reports-7-tanker-fires-us-weighs-fresh-strikes"
+   },
+   "stories": [
+    {
+     "headline": "Fuego en el agua y en el precio del petróleo",
+     "body": "La marina de Irán informó que siete petroleros se incendiaron durante la noche tras chocar con minas en el estrecho de Ormuz, con lo que ya son 13 en dos noches. Según su ejército, los barcos entraron sin permiso a una zona restringida. Donald Trump se reunió en Mar-a-Lago con su equipo de seguridad para evaluar si retoma las grandes operaciones militares contra Irán, reportó Axios; todavía no ha decidido. El Brent subió cerca de 4% el jueves, a 87,70 dólares por barril, después de tres días de caídas.",
+     "sources": [
+      {
+       "name": "Bernama, via Free Malaysia Today",
+       "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/oil-prices-surge-over-4-as-iran-reports-7-tanker-fires-us-weighs-fresh-strikes"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+      }
+     ]
+    },
+    {
+     "headline": "Cuarenta y ocho horas de calma, en el papel",
+     "body": "La tregua de Año Nuevo entre Rusia y Ucrania, mediada por Estados Unidos, entró en vigor el miércoles a las 4:01 p. m., hora de Colombia, y debe durar 48 horas. Según el Estado Mayor ucraniano, cubre todas las armas, todo el país y el mar Negro. Antes, cada bando liberó a 350 prisioneros, y para el jueves estaba previsto un segundo canje. Las horas previas fueron mortales: autoridades rusas reportaron al menos 15 muertos en Kursk. El Kremlin dice que Washington trabaja para que haya conversaciones de paz en Abu Dabi desde enero.",
+     "sources": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+      }
+     ]
+    },
+    {
+     "headline": "Los cascos azules empiezan a empacar",
+     "body": "El mandato de la Finul, la fuerza de paz de la ONU en el Líbano, termina este jueves después de 48 años y de la muerte de 346 de sus miembros. Las tropas tienen un año para irse, y en ese tiempo podrán seguir desminando y apoyando al ejército libanés. No hay prevista otra misión internacional que las reemplace. Israel ocupa una franja de unos 10 kilómetros en el sur del país. António Guterres, que también termina el jueves su periodo como secretario general, pidió que Israel se retire y que los grupos armados se desarmen.",
+     "sources": [
+      {
+       "name": "Arab News, via Eurasia Review",
+       "url": "https://www.eurasiareview.com/31122026-un-chief-calls-for-israeli-withdrawal-from-lebanon-as-48-year-peacekeeping-mandate-expires/"
+      }
+     ]
+    },
+    {
+     "headline": "Grecia desconecta a sus niños",
+     "body": "Desde el 1 de enero, los menores de 15 años no podrán tener cuenta en las grandes redes sociales en Grecia, entre ellas Instagram, TikTok y Facebook. La ley, aprobada en octubre, obliga a las plataformas a verificar la edad y fija sanciones para las que no cumplan. Según el gobierno, Meta y TikTok prometieron acatarla y esperan terminar de cerrar las cuentas existentes a finales de febrero. Australia fue el primer país con una prohibición así, en diciembre de 2025; la británica empieza en mayo. Sus críticos dicen que es difícil hacerlas cumplir.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nav": "IA",
+   "title": "Inteligencia artificial",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-ai-es.jpg",
+    "alt": "Gráfico de barras: crédito de Broadcom a Oracle, 15.700 millones de dólares; compromiso de OpenAI con Oracle, 300.000 millones",
+    "caption": "El crédito de Broadcom a Oracle, junto a lo que OpenAI se comprometió a gastar con Oracle.",
+    "author": "SiliconANGLE",
+    "licence": "",
+    "page": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/"
+   },
+   "stories": [
+    {
+     "headline": "El fabricante de chips que también presta la plata",
+     "body": "Oracle podrá pedirle prestados a Broadcom hasta 15.700 millones de dólares, hasta marzo de 2029, para comprar equipos de centros de datos, según un documento entregado al regulador. El medio The Information reporta que podría usarlos para comprar Jalapeño, el chip de IA que Broadcom ayudó a diseñar a OpenAI; luego OpenAI le alquilaría los equipos a Oracle. El préstamo tiene un interés de 5,5% y las máquinas son la garantía. Así, parte del dinero volvería a Broadcom como ventas. OpenAI se comprometió a gastar 300.000 millones en la nube de Oracle en cinco años.",
+     "sources": [
+      {
+       "name": "SiliconANGLE",
+       "url": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/"
+      }
+     ]
+    },
+    {
+     "headline": "Grok habría copiado la tarea",
+     "body": "SpaceX usó durante más de un año las respuestas de Claude, el asistente de Anthropic, para entrenar su propio modelo, Grok, según The New York Times, que cita memorandos internos y a más de una docena de empleados y exempleados. Las condiciones de Anthropic lo prohíben. Cuando esta bloqueó el acceso, los ingenieros recurrieron a cuentas personales y a intermediarios, dice el diario. SpaceX cerró después esos proyectos. Las dos empresas también son socias: Anthropic espera pagar unos 3.000 millones de dólares al mes por usar los centros de datos de Elon Musk.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+      }
+     ]
+    },
+    {
+     "headline": "Una demostración que nadie ha firmado",
+     "body": "Un autor anónimo publicó lo que podría ser la demostración, hecha con ayuda de IA, de una parte del programa de Langlands, un conjunto de ideas de los años sesenta que conecta los números con la geometría y la simetría, y al que suelen llamar la gran teoría unificada de las matemáticas. Ocupa unos 18 millones de líneas de código. Andrew Sutherland, matemático del MIT, la está revisando también con IA y hasta ahora no había encontrado errores, pero no ha terminado y el resultado sigue sin confirmarse.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+      }
+     ]
+    },
+    {
+     "headline": "Leer el corazón entre líneas",
+     "body": "Investigadores dirigidos por la Universidad de Oxford entrenaron una IA para detectar arterias inflamadas en tomografías sencillas del corazón, de las que no necesitan medio de contraste. La probaron con más de 19.000 pacientes del Reino Unido, Europa, Estados Unidos y Australia, seguidos durante unos siete años. Más de la mitad de los eventos graves les ocurrieron a personas con poco o nada de calcio en el examen, la señal de alerta habitual. La herramienta predice el riesgo; falta probar que actuar según su puntaje ayude a los pacientes. Aún no es de uso rutinario.",
+     "sources": [
+      {
+       "name": "Resultsense, citing the Guardian",
+       "url": "https://www.resultsense.com/news/2026-12-30-oxford-ai-heart-inflammation-routine-scans/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medellin",
+   "nav": "Medellín",
+   "title": "Medellín",
+   "image": {
+    "kind": "photo",
+    "src": "img/medellin-centre.jpg",
+    "alt": "Vista aérea del centro de Medellín con las montañas al fondo",
+    "caption": "El centro de Medellín desde el aire.",
+    "author": "Juan Gómez",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centro_de_Medell%C3%ADn_en_dron_04.jpg"
+   },
+   "stories": [
+    {
+     "headline": "Zúrich estudia a Medellín",
+     "body": "La ETH de Zúrich, una de las universidades más importantes de Europa, escogió el modelo urbano de Medellín como principal caso de estudio de un grupo de investigación que dirige Hubert Klumpner. Más de 40 de sus estudiantes trabajan en proyectos sobre los corredores verdes y azules, las rutas arborizadas que siguen calles y quebradas. La aliada es la Universidad Pontificia Bolivariana, cuyo rector se reunió con su par suizo para estrechar la relación. Entre las ideas está densificar poco a poco con vivienda los bordes de las quebradas y recuperar sus microcuencas.",
+     "sources": [
+      {
+       "name": "El Colombiano",
+       "url": "https://www.elcolombiano.com/medellin/eth-zurich-estudia-modelo-urbano-medellin-upb-HE45361226"
+      }
+     ]
+    },
+    {
+     "headline": "La ciudad que agota boletería",
+     "body": "Los grandes conciertos se están volviendo un motor del turismo en Medellín. El entretenimiento aporta cerca de 4,1 billones de pesos, alrededor de 4,5% del PIB de la ciudad, y sostiene unos 128.000 empleos, informa El Colombiano con datos de un estudio del Distrito y la Universidad EAFIT. Las tres noches de Bad Bunny en enero dejaron cerca de 160.000 millones de pesos y atrajeron a más de 100.000 visitantes, 23% de ellos extranjeros. El nuevo DAVIarena ya tiene en agenda a Pitbull, Alejandro Sanz y Laura Pausini para comienzos de 2027.",
+     "sources": [
+      {
+       "name": "El Colombiano",
+       "url": "https://www.elcolombiano.com/cultura/musica/conciertos-medellin-impacto-economia-crecimiento-futuro-GB45331160"
+      }
+     ]
+    },
+    {
+     "headline": "Manga, primer amor y Dostoievski",
+     "body": "El libro más prestado en las bibliotecas públicas de Medellín en 2026 fue “Death Note”, un manga japonés. El segundo fue “Heartstopper”, la novela gráfica de Alice Oseman sobre el primer amor, y el tercero, “Noches blancas”, que Dostoievski publicó en 1848. Este año las bibliotecas hicieron más de 17.000 actividades con cerca de 254.000 participaciones, desde la hora del cuento hasta los clubes de lectura; más de 22.000 personas pasaron por los laboratorios de IA y habilidades digitales. La ciudad aspira a ser Capital Mundial del Libro y la programación sigue en vacaciones.",
+     "sources": [
+      {
+       "name": "El Colombiano",
+       "url": "https://www.elcolombiano.com/cultura/literatura/libros-mas-prestados-2026-bibliotecas-publicas-medellin-NG45347903"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "colombia",
+   "nav": "Colombia",
+   "title": "Colombia",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-colombia-es.jpg",
+    "alt": "Gráfico de barras: 4% hasta 3 salarios mínimos, 5,5% entre 4 y 10, y 6,5% entre 20 y 25",
+    "caption": "Lo que aportarán los empleados a salud desde enero, según su ingreso en salarios mínimos.",
+    "author": "La República",
+    "licence": "",
+    "page": "https://www.larepublica.co/economia/asi-cambiaran-los-aportes-a-salud-de-empleados-e-independientes-con-la-nueva-reforma-4555438"
+   },
+   "stories": [
+    {
+     "headline": "La salud sube con el sueldo",
+     "body": "Desde enero, los colombianos con mejores ingresos aportarán una parte mayor de su sueldo a la salud. Los empleados que ganan hasta tres salarios mínimos seguirán pagando 4%. De ahí para arriba la tarifa sube por escalones: 5,5% para quienes ganan entre cuatro y diez mínimos, y 6,5% en el nivel más alto. Los independientes pagarán hasta 14%, desde el 12,5% actual. El cambio viene de la Ley de Rescate Económico, sancionada el 24 de diciembre. Una parte del recaudo podrá financiar el régimen subsidiado, que cubre a los ciudadanos más pobres.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/economia/asi-cambiaran-los-aportes-a-salud-de-empleados-e-independientes-con-la-nueva-reforma-4555438"
+      }
+     ]
+    },
+    {
+     "headline": "Diez minutos por el aire hasta el bus",
+     "body": "Bogotá estrenó otra línea de cable. El TransMiCable de San Cristóbal, en las lomas del suroriente, recorre 2,87 kilómetros entre Altamira y la estación 20 de Julio en unos diez minutos; por tierra, el mismo viaje podía tardar hasta una hora. La ciudad calcula que beneficiará a cerca de 400.000 personas. Los usuarios podrán pasar a TransMilenio con el mismo pasaje, sin pagar de nuevo. El objetivo es reducir los tiempos de viaje y mejorar la movilidad en esa zona de la capital.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/economia/transmicable-de-san-cristobal-inicia-operaciones-y-conectara-a-400-000-habitantes-4555913"
+      }
+     ]
+    },
+    {
+     "headline": "Cien años de pintura y talco",
+     "body": "Pasto espera cerca de 250.000 visitantes para el centenario de su Carnaval de Negros y Blancos, del 2 al 6 de enero. La Unesco lo reconoce como patrimonio cultural inmaterial desde 2009, y cierra el 6 de enero con el Desfile Magno. Avianca programó hasta 22 operaciones adicionales desde Bogotá, unas 3.900 sillas. Las visitas de extranjeros a Nariño subieron 18,2% en los primeros nueve meses de 2026, hasta 13.730. La mayoría llegó del vecino Ecuador, seguido por Venezuela y Perú.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/ocio/el-carnaval-de-negros-y-blancos-espera-250-000-turistas-para-celebrar-su-centenario-4556004"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "nav": "Política",
+   "title": "Política colombiana",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-politics-es.jpg",
+    "alt": "Gráfico de barras: 88 puestos en el Valle del Cauca, 70 en el Eje Cafetero y 6 en otras zonas",
+    "caption": "Puestos de votación que cambiarán de lugar por el terremoto de agosto: 164 en total.",
+    "author": "El Espectador",
+    "licence": "",
+    "page": "https://www.elespectador.com/politica/registraduria-reubicara-164-puestos-de-votacion-para-las-elecciones-2027-por-que/"
+   },
+   "stories": [
+    {
+     "headline": "Las CAR, en la mira",
+     "body": "El Gobierno quiere acabar las corporaciones autónomas regionales, las CAR, que administran el medioambiente y otorgan licencias en las regiones, y pasarles sus funciones al Ministerio de Ambiente. Si la ley no lo permite, las reduciría al mínimo y las fusionaría. En un memorando, el presidente Abelardo de la Espriella las vinculó con el clientelismo. La idea sumó apoyos fuera de su orilla: Juan Fernando Cristo, exministro de Gustavo Petro, las llamó “feudos clientelistas”. No está claro si las facultades extraordinarias que le dio el Congreso alcanzan para tanto.",
+     "sources": [
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/sectores-politicos-abren-debate-sobre-propuesta-del-gobierno-de-fusionar-o-eliminar-las-car/"
+      }
+     ]
+    },
+    {
+     "headline": "El artículo 7 va para la Corte",
+     "body": "Laura Daniela Beltrán, congresista del Pacto Histórico, y el activista Alejo Vergel anunciaron que le pedirán a la Corte Constitucional tumbar el artículo 7 de la Ley de Rescate Económico, que le da al presidente seis meses de facultades extraordinarias para reorganizar el Estado. También quieren que se suspendan mientras los magistrados deciden. Alegan que el artículo viola la separación de poderes y no es lo bastante preciso. El Gobierno busca reducir en 40% el costo de la burocracia, y los ministerios tienen 15 días para entregar sus propuestas.",
+     "sources": [
+      {
+       "name": "Infobae",
+       "url": "https://www.infobae.com/colombia/2026/12/30/oposicion-anuncio-nueva-demanda-contra-la-ley-de-rescate-de-abelardo-de-la-espriella-buscan-tumbar-articulo-que-le-dio-facultades-al-presidente-para-recorte-de-cargos-publicos/"
+      }
+     ]
+    },
+    {
+     "headline": "En la ONU, un partido de uno",
+     "body": "De los 31 países que hablaron en la reunión de emergencia del Consejo de Seguridad sobre Cuba, solo Colombia respaldó sin reservas el ataque estadounidense, reportó Bloomberg. El presidente De la Espriella elogió la “firmeza” de su embajador, Mauricio Gaona. Una directiva firmada el 14 de diciembre ordena que, en cinco temas, entre ellos Cuba, las posiciones del país ante la ONU sigan las instrucciones de la Presidencia. El mandatario cubano, Miguel Díaz-Canel, llamó “lacayos” a los gobiernos de Colombia y Argentina y elogió los pronunciamientos de los expresidentes Gustavo Petro y Ernesto Samper.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/globoeconomia/ee-uu-enfrenta-amplio-rechazo-en-la-onu-por-cuba-y-solo-colombia-lo-respalda-sin-reservas-4556322"
+      },
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/presidente-respaldo-a-gaona-y-dijo-que-su-intervencion-tuvo-altura-y-contundencia/"
+      },
+      {
+       "name": "El Tiempo",
+       "url": "https://www.eltiempo.com/mundo/latinoamerica/miguel-diaz-canel-llama-lacayo-al-gobierno-colombiano-por-su-postura-de-apoyo-a-estados-unidos-frente-a-cuba-asi-respondio-colombia-3612764"
+      }
+     ]
+    },
+    {
+     "headline": "Medio millón de votantes cambia de puesto",
+     "body": "La Registraduría reubicará 164 puestos de votación dañados por el terremoto del 10 de agosto, la mayoría en el Valle del Cauca y el Eje Cafetero. Cerca de 500.000 personas votarán en un lugar distinto el 31 de octubre de 2027, cuando el país elija alcaldes y gobernadores. El registrador, Hernán Penagos, espera al menos 130.000 candidatos. Quiere fuerza pública en todos los puestos y advirtió que los grupos armados ilegales podrían intentar influir en las elecciones. Las consultas de los partidos están previstas, de forma tentativa, para el 13 de junio.",
+     "sources": [
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/registraduria-reubicara-164-puestos-de-votacion-para-las-elecciones-2027-por-que/"
+      },
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/asi-se-prepara-la-registraduria-para-las-elecciones-2027-seguridad-y-efectos-del-terremoto/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "latam",
+   "nav": "Latinoamérica",
+   "title": "Latinoamérica",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-latam-es.jpg",
+    "alt": "Mapa de Latinoamérica con La Habana, Brasilia, Santiago y Buenos Aires",
+    "caption": "Los cuatro países de la selección de hoy.",
+    "author": "The Martin's News Selection",
+    "licence": "",
+    "page": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request"
+   },
+   "stories": [
+    {
+     "headline": "Cuba: conversaciones que solo oye una de las partes",
+     "body": "Donald Trump asegura que su secretario de Estado, Marco Rubio, sostiene conversaciones “extremadamente buenas” con Cuba tras el ataque del lunes a un astillero de La Habana. El canciller cubano dice que no ha habido ninguna. La prensa estadounidense habla de una llamada breve entre Rubio y un nieto de Raúl Castro. En una entrevista de radio, el miércoles, el presidente Miguel Díaz-Canel dijo que Cuba nunca se rendirá, pero que está dispuesta a dialogar entre iguales. Grupos de derechos humanos registran al menos siete detenciones de opositores desde la víspera del ataque.",
+     "sources": [
+      {
+       "name": "Dawn, with AFP",
+       "url": "https://www.dawn.com/news/2054744/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes"
+      },
+      {
+       "name": "Unbiased Headlines",
+       "url": "https://unbiasedheadlines.com/article/daz-canel-says-cuba-will-not-surrender-two-days-after-us-strike-on-havana"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention"
+      }
+     ]
+    },
+    {
+     "headline": "Brasil: sin rebaja para Bolsonaro",
+     "body": "Alexandre de Moraes, magistrado del Supremo Tribunal, negó la rebaja de la condena de 27 años de Jair Bolsonaro, el expresidente hallado culpable de intentar quedarse en el poder tras perder las elecciones de 2022. Su defensa pedía dejarla en 22 años con una nueva ley que permite unificar las penas de delitos relacionados. El juez concluyó que no cumplía los requisitos, en parte porque lideró el intento de golpe. La ley ya redujo las penas de cerca de un tercio de los condenados por los disturbios de enero de 2023. Bolsonaro niega los cargos.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request"
+      }
+     ]
+    },
+    {
+     "headline": "Argentina: un pasaporte con precio",
+     "body": "Los extranjeros ya pueden pedir la ciudadanía argentina si le aportan 500.000 dólares al Tesoro o si ponen un millón en bonos del Estado a siete años y sin intereses. Las reglas entraron en vigor el miércoles. Las familias tienen descuento: cuatro personas pagan 165.000 dólares cada una. Hay que acreditar residencia legal, antecedentes limpios y el origen lícito de los fondos, y no se aceptan criptoactivos. Pagar no garantiza la ciudadanía, y si la respuesta es no, el dinero se devuelve. En octubre el gobierno había hablado de 350.000 dólares.",
+     "sources": [
+      {
+       "name": "Bloomberg Línea",
+       "url": "https://www.bloomberglinea.com/latinoamerica/argentina/ciudadania-argentina-por-inversion-milei-sube-el-aporte-a-us500000-y-fija-otra-opcion-de-us1-millon/"
+      }
+     ]
+    },
+    {
+     "headline": "Chile: la fuga de una mina inquieta a Santiago",
+     "body": "El ministro de Minería de Chile, Daniel Mas, intentó calmar los temores por la fuga de aguas ácidas de Los Bronces, la mina de cobre de Anglo American cerca de Santiago. Dijo que el flujo no supera un litro por segundo y que el agua sigue siendo segura para el consumo y el riego. La mina seguirá suspendida hasta el 15 de enero, y a finales de marzo se conocerá una primera evaluación de los ríos Mapocho y Maipo. El lunes quemaron un bus durante las protestas, y unas 250 personas fueron evacuadas de la torre donde la empresa tiene sus oficinas.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/globoeconomia/chile-busca-calmar-la-inquietud-por-la-contaminacion-causada-por-anglo-american-4556154"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "nav": "China",
+   "title": "China",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2026-12-31-china-es.jpg",
+    "alt": "Gráfico de barras: las ventas minoristas crecieron 0,4% en octubre y 0,5% en noviembre",
+    "caption": "Crecimiento anual de las ventas minoristas en China, en porcentaje.",
+    "author": "Reuters, via La República",
+    "licence": "",
+    "page": "https://www.larepublica.co/globoeconomia/china-renueva-programa-de-canje-de-bienes-de-consumo-excluye-moviles-y-autos-a-gasolina-4555861"
+   },
+   "stories": [
+    {
+     "headline": "Una ley para amarrar a los bancos",
+     "body": "El Legislativo chino aprobó el jueves una Ley Financiera, pensada como la base de todas sus normas sobre el sector. Entra en vigor el 1 de abril de 2027. Los borradores revisados esta semana obligaban a las entidades a ofrecer solo productos adecuados para cada cliente, prohibían la publicidad engañosa y las hacían responsables de los terceros que contratan. Otro proyecto le da al banco central un mandato más claro para vigilar los riesgos de todo el sistema. La ley llega mientras Pekín endurece su campaña contra las actividades financieras ilegales, señala Reuters.",
+     "sources": [
+      {
+       "name": "Xinhua",
+       "url": "https://english.news.cn/20261231/8951b9103f484717816411d0df8e188a/c.html"
+      },
+      {
+       "name": "Reuters, via Devdiscourse",
+       "url": "https://www.devdiscourse.com/article/international/4027410-chinas-top-legislature-approves-law-governing-financial-sector"
+      },
+      {
+       "name": "Edge Consultancy",
+       "url": "https://edgeconsultancykw.com/china-financial-law-central-bank-banking-supervision-bills/"
+      }
+     ]
+    },
+    {
+     "headline": "Subsidios para robots, no para celulares",
+     "body": "China seguirá pagándole a la gente por cambiar sus bienes viejos en 2027, pero con una lista nueva. Entran los carros eléctricos, los robots de limpieza y los inodoros ahorradores; salen los celulares, las neveras, los televisores y los carros pequeños a gasolina. El programa, que empezó en 2024, busca reanimar el consumo: las ventas minoristas crecieron apenas 0,5% anual en noviembre. A las fábricas no les va mucho mejor. El índice oficial de actividad manufacturera subió a 49,5 en diciembre, su tercer mes por debajo de los 50 puntos que separan la expansión de la contracción.",
+     "sources": [
+      {
+       "name": "Reuters, via La República",
+       "url": "https://www.larepublica.co/globoeconomia/china-renueva-programa-de-canje-de-bienes-de-consumo-excluye-moviles-y-autos-a-gasolina-4555861"
+      },
+      {
+       "name": "Reuters, via WKZO",
+       "url": "https://wkzo.com/2026/12/30/chinas-factory-sector-extends-contraction-in-december-pmi-shows/"
+      }
+     ]
+    },
+    {
+     "headline": "Lo que el Pentágono ve desde La Habana",
+     "body": "El informe anual del Pentágono sobre las fuerzas armadas de China dice que, para mayo de 2025, ese país había mejorado su capacidad de interceptar señales en unas instalaciones cerca de La Habana, a unos 143 kilómetros de Estados Unidos. También afirma que su mayor infraestructura espacial fuera del territorio continental está en Latinoamérica y el Caribe. El documento, entregado el martes al Congreso, recoge las objeciones de Pekín a la salida de Panamá de la Franja y la Ruta. Agrega que la operación que sacó a Nicolás Maduro en enero probablemente tomó por sorpresa a China.",
+     "sources": [
+      {
+       "name": "Infobae",
+       "url": "https://www.infobae.com/estados-unidos/2026/12/30/cuba-una-pieza-sensible-del-avance-de-china-en-america-latina-que-dice-el-nuevo-informe-del-pentagono/"
+      }
+     ]
+    }
+   ],
+   "concept": {
+    "title": "Cómo funciona China: el Comité Permanente",
+    "body": "El parlamento chino, la Asamblea Popular Nacional, se reúne en pleno solo una vez al año, en primavera; se espera que la próxima sesión empiece el 5 de marzo. El resto del tiempo legisla su Comité Permanente, que sesiona por unos pocos días: la reunión de esta semana, del 28 al 31 de diciembre, tenía 13 proyectos en la agenda. Un proyecto suele leerse dos o tres veces, con meses de diferencia, y los borradores pueden abrirse a comentarios del público. Los más importantes, como la reforma del procedimiento penal, pasan al pleno para la votación final. La lista muestra hacia dónde va el Estado: en esta había finanzas, inteligencia artificial, guerras de precios y cuidado infantil.",
+    "source": {
+     "name": "NPC Observer",
+     "url": "https://npcobserver.com/2026/12/23/china-npc-ai-criminal-procedure-finance-pricing-teaher-highway-law/"
+    }
+   }
+  }
+ ]
+}
