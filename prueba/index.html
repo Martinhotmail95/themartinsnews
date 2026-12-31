@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Martin's News Selection</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Martin wants the dark look for every reader, whatever the device setting. */
+:root{color-scheme:dark;--bg:#10191e;--ink:#eef2f3;--soft:#a9b8be;--rule:#33434b;--red:#e3120b;--redtext:#ff6a61;--panel:#1b2a32}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Serif 4",Georgia,serif;overflow-x:clip}
+a{color:inherit}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.ui,nav,figcaption,footer,.src,select{font-family:Inter,system-ui,sans-serif}
+
+.mast{text-align:center;padding-top:4px}
+.lang{display:flex;justify-content:center;margin-bottom:16px}
+.lang button{font:500 14px Inter,system-ui,sans-serif;color:var(--soft);background:none;border:0;height:44px;padding:0 14px;cursor:pointer}
+.lang button+button{position:relative}.lang button+button::before{content:"";position:absolute;left:0;top:15px;height:14px;border-left:1px solid var(--rule)}
+.lang button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:6px}
+.logo{font:500 clamp(40px,12.4vw,54px)/1.12 "Space Grotesk",Inter,system-ui,sans-serif;letter-spacing:-.04em;width:max-content;text-align:left}
+.mast h1{margin:0 auto 24px}
+.logo b{position:relative;display:inline-block;font-weight:500;background:var(--red);color:#fff;padding:0 .16em}
+.logo b::before,.logo b::after{content:"";position:absolute;width:.32em;height:calc(100% + .24em);background:radial-gradient(circle .16em at 50% .16em,var(--ink) 97%,transparent) no-repeat,linear-gradient(var(--ink),var(--ink)) 50%/.08em 100% no-repeat}
+.logo b::before{left:-.16em;top:-.24em}
+.logo b::after{right:-.16em;top:0;transform:rotate(180deg)}
+.logo span{display:block;font-size:.78em;margin-top:.3em}
+.dateline{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--ink);border-bottom:3px double var(--ink);padding:4px 0;font-size:14px}
+#date{text-align:left}#date::first-letter{text-transform:uppercase}
+#date{display:block}
+select{flex:none;font-size:16px;height:44px;max-width:52vw;border:0;background:transparent;color:inherit;font-weight:500;text-align:right}
+select option{background:var(--bg);color:var(--ink)}
+.quote{margin:20px auto 0;max-width:640px;font-size:18px;line-height:1.45;font-style:italic}
+.quote cite{display:block;font:500 14px/1.4 Inter,sans-serif;color:var(--soft);margin-top:6px}
+
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--rule);margin-top:20px}
+nav div{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none}
+nav div::-webkit-scrollbar{display:none}
+nav a{flex:none;display:flex;align-items:center;min-height:46px;font-size:15px;font-weight:500;text-decoration:none}
+nav a:hover{color:var(--redtext)}
+
+.lead{padding:0 0 30px}
+.lead::before{content:"";display:block;width:52px;height:16px;background:var(--red);margin-bottom:16px}
+.lead h2{font-size:clamp(33px,6vw,56px);line-height:1.06;font-weight:700;margin:0 0 14px;max-width:26ch;text-wrap:balance}
+.lead p{font-size:19px;line-height:1.5;max-width:62ch;margin:0;color:var(--soft)}
+
+section{border-top:1px solid var(--rule);padding:0 0 34px}
+figure{margin:0 -18px}
+figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--panel)}
+figcaption{font-size:13px;line-height:1.4;color:var(--soft);padding:7px 18px 0}
+section>h2{font-size:31px;line-height:1.1;font-weight:700;margin:20px 0 4px;color:var(--redtext)}
+article{padding:18px 0 20px;border-top:1px solid var(--rule)}
+section>h2+.stories article:first-child{border-top:0;padding-top:10px}
+h3{font-size:23px;line-height:1.2;font-weight:700;margin:0 0 8px;text-wrap:balance}
+article p{margin:0;max-width:66ch}
+.src{font-size:14px;margin-top:8px!important;color:var(--soft)}
+.src a{display:inline-block;padding:6px 0;color:var(--redtext);font-weight:500;text-underline-offset:3px}
+aside{background:var(--panel);padding:20px 18px;margin:8px -18px 0}
+aside h3{font-size:21px}
+aside p{margin:0;max-width:68ch}
+footer{background:#080d10;color:#e8e8e8;font-size:16px;line-height:1.55;padding:26px 0 40px}
+footer p{max-width:72ch;margin:0 0 10px;font-size:13px;font-style:italic;color:var(--soft)}
+.msg{padding:40px 0;font-size:19px}
+
+footer .logo{font-size:22px;margin:30px auto 0;color:var(--ink)}
+@media(min-width:760px){
+ footer p{margin-inline:auto;text-align:center}
+ .mast h1{font-size:64px;margin-block:12px 32px}.mast h1 span{display:inline;font-size:1em}
+ figure{margin:0}figure img{aspect-ratio:21/9}.graphic img{aspect-ratio:16/9;max-width:820px}figcaption{padding-inline:0}
+ aside{margin-inline:0;padding:24px}
+ .stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+ .stories article:nth-child(2){border-top:0;padding-top:10px}
+ .stories article:last-child:nth-child(odd){grid-column:1/-1}
+}
+@media(min-width:1000px){.stories:has(>:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px}.stories:has(>:nth-child(3):last-child) article{border-top:0;padding-top:10px;grid-column:auto!important}nav div{justify-content:space-between}}
+@media print{nav,select{display:none}}
+
+/* Sign-up and topic picker */
+[hidden]{display:none!important}
+.landing .mast h1{font-size:clamp(23px,6.9vw,34px);margin-bottom:26px}.landing .mast h1 span{display:inline;font-size:1em}.landing .lang{margin-bottom:8px}
+.hero h2{font-size:clamp(38px,10.6vw,64px);line-height:1.04;margin:0 0 14px;text-wrap:balance}
+.hero>div>p{font-size:19px;line-height:1.45;color:var(--soft);margin:0 0 22px;max-width:46ch}
+.hero form .err+.go{margin-top:12px}.hero .free{font:500 15px/1.45 Inter,system-ui,sans-serif;color:var(--ink);margin:0 0 4px}
+.peek{margin:26px -18px 0;background:var(--panel)}
+.peek img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.peek>div{padding:18px 18px 8px}.peek small{display:block;font:500 14px/1.4 Inter,system-ui,sans-serif;color:var(--redtext)}
+.peek h3{font-size:27px;line-height:1.12;margin:4px 0 14px}
+.peek p{margin:0;padding:12px 0;border-top:1px solid var(--rule);font-size:18px;font-weight:600;line-height:1.25}.peek p small{margin-bottom:2px}
+.peek cite{display:block;font:13px/1.4 Inter,system-ui,sans-serif;color:var(--soft);padding:10px 0 8px;border-top:1px solid var(--rule)}
+.why{display:grid;gap:22px;padding:34px 0 10px}.why h3{font-size:25px;margin:0 0 4px}.why p{margin:0;font-size:18px;color:var(--soft)}
+.fine{border-top:1px solid var(--rule);margin-top:24px;padding:18px 0 40px;font:14px/1.5 Inter,system-ui,sans-serif;color:var(--soft)}.fine p{margin:0 0 10px;max-width:72ch}
+@media(min-width:860px){.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center;padding-top:10px}.peek{margin:0}.why{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;padding-top:48px}}
+.link{font:500 15px Inter,system-ui,sans-serif;color:var(--redtext);background:none;border:0;padding:0;min-height:44px;cursor:pointer;text-align:left;text-decoration:underline;text-underline-offset:4px}
+.go.alt{background:none;border:1px solid var(--soft);margin-top:0}.go.alt:hover{background:var(--panel)}
+
+a.link{display:inline-flex;align-items:center}
+.mine{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 16px;margin-top:16px;border-top:1px solid var(--rule)}
+.mine span{font-size:16px;font-weight:600;overflow-wrap:anywhere}
+nav.few div{justify-content:flex-start}
+.setup .dateline,.setup .quote,.setup nav,.setup .mine,.setup footer{display:none}
+.panel{max-width:640px;margin:0 auto;padding:8px 0 40px}
+.panel h2{font-size:clamp(30px,8vw,42px);line-height:1.1;margin:0 0 10px;text-wrap:balance;overflow-wrap:anywhere}
+.panel>p{font-size:18px;color:var(--soft);margin:0 0 22px}
+label{display:block;font:500 15px Inter,system-ui,sans-serif;margin-bottom:8px}
+input{width:100%;height:56px;font:500 20px Inter,system-ui,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--soft);border-radius:0;padding:0 16px}
+input::placeholder{color:var(--soft);font-weight:400;opacity:1}
+input:focus-visible{outline:3px solid var(--red);outline-offset:1px}
+.go{width:100%;min-height:56px;font:600 17px Inter,system-ui,sans-serif;color:#fff;background:var(--red);border:0;padding:8px 18px;margin:12px 0 10px;cursor:pointer}
+.go:hover{background:#c40f09}
+.err{font:500 15px/1.4 Inter,system-ui,sans-serif;color:var(--redtext);margin:8px 0 0!important}
+.panel h3{font-size:20px;margin:26px 0 10px}
+.topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.topics button{min-height:54px;font:500 16px/1.2 Inter,system-ui,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--rule);padding:8px 12px;text-align:left;cursor:pointer;touch-action:manipulation}
+.topics button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.full .live button[aria-pressed=false]{color:var(--soft);background:none}
+.go[disabled]{opacity:.65;cursor:default}
+.asks button{border-style:dashed;background:none}.asks button[aria-pressed=true]{background:var(--panel);border:1px solid var(--ink)}
+.asks button small{display:block;font-size:13px;font-weight:400;color:var(--soft)}
+.late{color:var(--soft);font:14px/1.5 Inter,system-ui,sans-serif;margin:0 0 6px}
+.bar{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--rule);margin-top:28px;padding:10px 0 6px;font:500 15px/1.4 Inter,system-ui,sans-serif}
+.bar .go{margin:8px 0 4px}
+.tag{font:500 14px/1.45 Inter,system-ui,sans-serif;color:var(--soft);margin:0 0 10px}.panel>p.tag{font-size:14px;margin:0 0 10px}
+@media(min-width:760px){.topics{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="wrap mast">
+ <div class="lang ui" role="group" aria-label="Language / Idioma"><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="es" lang="es">Español</button></div>
+ <h1 class="logo">The <b>Martin’s</b> <span>News Selection</span></h1>
+ <div class="dateline ui"><span id="date"></span><select id="archive" aria-label="Choose an edition"></select></div>
+ <blockquote class="quote" id="quote"></blockquote>
+ <div class="mine ui"><span id="whose"></span><button type="button" class="link" id="change"></button><a class="link" id="toSite" href="https://themartinsnews.com" target="_blank" rel="noopener" hidden></a></div>
+ <p class="late" id="pending" hidden></p>
+</header>
+<nav aria-label="Sections"><div class="wrap" id="nav"></div></nav>
+<main class="wrap" id="main"><p class="msg">Loading the edition… / Cargando la edición…</p></main>
+<footer><div class="wrap">
+<div>
+ <p id="note1">The Martin's News Selection is a personal daily briefing on the latest news. Waking up to a cup of coffee and a clear picture of the past 24 hours is a great way to start the day. Made possible by Claude, an AI created by Anthropic.</p>
+ <p id="note2">Summaries are written by AI and may contain errors; every story links to its source.</p>
+</div>
+<div class="logo" aria-hidden="true">The <b>Martin’s</b> <span>News Selection</span></div>
+</div></footer>
+<script>
+{
+const $=id=>document.getElementById(id);
+// All edition text goes in as text nodes, never as markup.
+const el=(tag,props={},...kids)=>{const e=document.createElement(tag);Object.assign(e,props);e.append(...kids.filter(k=>k!=null));return e};
+const safe=u=>/^https?:\/\//.test(u)?u:'#';
+const link=(href,text)=>el('a',{href:safe(href),target:'_blank',rel:'noopener',textContent:text});
+// Where names and topics are kept: Martin's Google Apps Script. Empty means no sign-up: everyone reads the usual sections.
+const API='https://script.google.com/macros/s/AKfycbw5AE-p8nzywtAtW724aQ-66Bt4ptHJrOHlM1pgZ9VmMLlC9XxGN0yrXSdc4nrqyWUd/exec';
+// Sign-up works on the website only; the copy on claude.ai may not call other servers.
+const SIGNUP=API&&/(^|\.)themartinsnews\.com$|\.github\.io$|^localhost$/.test(location.hostname);
+// Topics: [id, group, English, Spanish]. To launch one from ASKS, move it here and let the daily run write it.
+const TOPICS=[
+ ['world',0,'World','Mundo'],['ai',0,'AI','IA'],['medellin',0,'Medellín','Medellín'],['colombia',0,'Colombia','Colombia'],
+ ['politics',0,'Colombian politics','Política colombiana'],['latam',0,'Latin America','América Latina'],['china',0,'China','China'],
+ ['business',1,'Business','Negocios'],['startups',1,'Startups','Startups'],['energy',1,'Renewable energy','Energía renovable'],
+ ['health',2,'Health and wellbeing','Salud y bienestar'],['screen',2,'Film and series','Películas y series'],['football',2,'Colombian football','Fútbol colombiano']];
+const ASKS=[['fashion','Fashion','Moda'],['trends','Social trends','Tendencias sociales'],['travel','Travel','Turismo'],['music','Music','Música'],
+ ['books','Literature','Literatura'],['celebrities','Celebrities','Celebridades'],['games','Video games','Videojuegos']];
+const MAX=7,USUAL=TOPICS.slice(0,7).map(x=>x[0]);
+const X={
+ en:{groups:['Current affairs','Economy','Life and leisure'],soon:'Coming soon',soonP:'Tap the ones you would like. The most requested will come first.',asked:'Requested',wait:'One moment…',bad:'Use only letters, numbers and spaces, up to 24.',
+  pending:'We could not save your topics online yet. They are kept on this device and we will try again next time you open the page.',late:d=>`Today’s are not ready yet. These are from ${d}.`,noTopic:'There is nothing on this topic in this edition.',site:'Choose your topics at themartinsnews.com',
+  taken:n=>`“${n}” is already in use`,takenP:'Is it you? Then your topics are ready. If not, choose another name.',yes:n=>`Yes, I am ${n}`,no:'No, choose another name',
+  notMe:n=>`I am not ${n}`,priv:'We keep only your username and topics, in a private Google sheet. Martin can see them, and anyone who types your name can open them. Ask Martin to delete you at any time.',
+  hi:'Catch up with the world before your coffee gets cold.',hiP:'A free daily briefing, ready by 5:30 every morning (Colombian time), so you start the day knowing what happened and why it matters.',name:'What should we call you?',hint:'A name or nickname',go:'Build my paper',
+  once:'Free. No email, no password, no ads.',from:d=>`From the edition of ${d}`,
+  why:[['Your topics, not everyone’s','Choose up to 7, from politics to football and from startups to series. Change them whenever you like.'],['Context, not noise','Each story in four to six lines: what happened and why it matters. No opinion, and always a link to the source.'],['Sign up once','Your name is enough. Tomorrow your paper opens by itself, and on another phone you just type the same name.']],
+  ready:'I want mine',skip:"Just read Martin's selection",need:'Write a name to continue.',
+  pick:n=>`${n}, what do you want to read?`,pickP:'Choose up to 7 topics. You can change them whenever you like.',count:n=>`${n} of 7 topics chosen`,
+  full:'You have your 7. Remove one to choose another.',see:'See my news',none:"See Martin's 7 usual sections",rename:'Change my name',
+  whose:n=>`${n}’s selection`,change:'Change topics',choose:'Choose my topics',
+  sample:'Sample text, not a real story',body:'The story goes here in four to six lines, with what happened, why it matters and no opinion.',week:' On quiet days it can come from the past week, but it is never repeated.',src:'link to the original article',img:'A photo or chart about the topic goes here'},
+ es:{groups:['Actualidad','Economía','Vida y ocio'],soon:'Próximamente',soonP:'Toca los que te gustaría tener. Los más pedidos llegan primero.',asked:'Pedido',wait:'Un momento…',bad:'Usa solo letras, números y espacios, máximo 24.',
+  pending:'Todavía no pudimos guardar tus temas en línea. Quedan en este dispositivo y lo intentamos de nuevo cuando vuelvas a abrir la página.',late:d=>`Las de hoy aún no están listas. Estas son del ${d}.`,noTopic:'No hay noticias de este tema en esta edición.',site:'Elige tus temas en themartinsnews.com',
+  taken:n=>`“${n}” ya está en uso`,takenP:'¿Eres tú? Entonces tus temas ya están listos. Si no, elige otro nombre.',yes:n=>`Sí, soy ${n}`,no:'No, elegir otro nombre',
+  notMe:n=>`No soy ${n}`,priv:'Guardamos solo tu nombre de usuario y tus temas, en una hoja privada de Google. Martin los ve, y quien escriba tu nombre los puede abrir. Pídele a Martin que te borre cuando quieras.',
+  hi:'El mundo de ayer, con el café de hoy.',hiP:'Un resumen diario y gratuito, listo cada mañana a las 5:30, hora de Colombia, para empezar el día sabiendo qué pasó y por qué importa.',name:'¿Cómo te llamas?',hint:'Un nombre o apodo',go:'Armar mi periódico',
+  once:'Gratis. Sin correo, sin clave y sin publicidad.',from:d=>`De la edición del ${d}`,
+  why:[['Tus temas, no los de todos','Elige hasta 7: de política a fútbol, de startups a series. Los cambias cuando quieras.'],['Contexto, no ruido','Cada noticia en cuatro a seis líneas: qué pasó y por qué importa. Sin opinión y siempre con enlace a la fuente.'],['Te inscribes una sola vez','Con tu nombre basta. Mañana tu periódico se abre solo, y en otro celular solo escribes el mismo nombre.']],
+  ready:'Quiero el mío',skip:'Solo quiero leer la selección de Martin',need:'Escribe un nombre para continuar.',
+  pick:n=>`${n}, ¿qué quieres leer?`,pickP:'Elige hasta 7 temas. Los puedes cambiar cuando quieras.',count:n=>n===1?'1 de 7 temas elegido':`${n} de 7 temas elegidos`,
+  full:'Ya tienes tus 7. Quita uno para elegir otro.',see:'Ver mis noticias',none:'Ver las 7 secciones de Martin',rename:'Cambiar mi nombre',
+  whose:n=>`La selección de ${n}`,change:'Cambiar temas',choose:'Elegir mis temas',
+  sample:'Texto de ejemplo, no es una noticia real',body:'Aquí va la noticia en cuatro a seis líneas: qué pasó, por qué importa y sin opinión.',week:' En días lentos puede ser de la última semana, pero nunca se repite.',src:'enlace al artículo original',img:'Aquí va una foto o gráfica del tema'}};
+const x=k=>X[lang][k];
+// This device remembers the reader, so nobody signs up twice and the page opens even if the list cannot be reached.
+// view: welcome | taken | topics | news. isNew: not in the online list yet. pending: still to be saved there.
+const KEY=location.pathname.startsWith('/prueba')?'reader-test':'reader';
+const store=v=>{try{v?localStorage.setItem(KEY,JSON.stringify(v)):localStorage.removeItem(KEY)}catch{}};
+const only=(a,known)=>Array.isArray(a)?known.map(q=>q[0]).filter(i=>a.includes(i)):[];
+const blank=()=>({view:'welcome',name:'',topics:[],asks:[],isNew:true,pending:false});
+let me=blank(),draft=[],wish=[],typed='',found=null;
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&typeof s.name==='string')me={view:'news',name:s.name,topics:only(s.topics,TOPICS).slice(0,MAX),asks:only(s.asks,ASKS),isNew:!!s.isNew,pending:!!s.pending}}catch{}
+if(!SIGNUP)me={...blank(),view:'news'};
+const save=()=>{if(SIGNUP)store({name:me.name,topics:me.topics,asks:me.asks,isNew:me.isNew,pending:me.pending})};
+// Plain text keeps the request simple, so the browser sends it to Google without asking first.
+async function api(body){
+  const c=new AbortController(),clock=setTimeout(()=>c.abort(),15000);
+  try{const r=await fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},credentials:'omit',body:JSON.stringify(body),signal:c.signal});return await r.json()}
+  catch{return{ok:false,error:'offline'}}finally{clearTimeout(clock)}
+}
+const take=f=>{me={...me,name:f.name,topics:only(f.topics,TOPICS).slice(0,MAX),asks:only(f.asks,ASKS),isNew:false,pending:false}};
+async function send(){
+  const a=await api({action:'save',name:me.name,topics:me.topics,asks:me.asks,isNew:me.isNew});
+  if(a.ok){me.isNew=false;me.pending=false;return'ok'}
+  if(a.error==='gone'||a.error==='taken')return a.error;
+  me.pending=true;return'later';
+}
+// On opening: finish a save that failed, or pick up changes made on another device or by Martin.
+async function sync(){
+  if(!SIGNUP||!me.name||me.view!=='news')return;
+  const who=me.name,was=JSON.stringify([me.topics,me.pending]);
+  if(me.pending){
+    const s=await send();
+    if(s==='taken'){const f=await api({action:'get',name:who});if(f.found&&me.view==='news'){found=f;return go('taken')}}
+    if(s==='gone')return forget();
+  }else{
+    const f=await api({action:'get',name:who});
+    if(me.name!==who||me.view!=='news')return;
+    if(f.ok&&!f.found)return forget();
+    if(f.found)take(f);
+  }
+  if(me.view!=='news')return;
+  save();if(was!==JSON.stringify([me.topics,me.pending]))show(shown,true);
+}
+const forget=()=>{store(null);me=blank();typed='';go('welcome')};
+const UI={
+ en:{locale:'en-GB',photo:' Photo: ',data:' Source: ',source:'Source: ',latest:'Latest edition',pick:'Choose an edition',sections:'Sections',
+  fail:'This edition could not be loaded. Check your connection and reload the page.',
+  note1:"The Martin's News Selection is a personal daily briefing on the latest news. Waking up to a cup of coffee and a clear picture of the past 24 hours is a great way to start the day. Made possible by Claude, an AI created by Anthropic.",
+  note2:"Summaries are written by AI and may contain errors; every story links to its source."},
+ es:{locale:'es-CO',photo:' Foto: ',data:' Fuente: ',source:'Fuente: ',latest:'Última edición',pick:'Elegir una edición',sections:'Secciones',
+  fail:'No se pudo cargar esta edición. Revisa tu conexión y recarga la página.',
+  note1:"The Martin's News Selection es un resumen diario y personal de las últimas noticias. Despertar con una taza de café y una idea clara de lo que pasó en las últimas 24 horas es una gran manera de empezar el día. Hecho posible por Claude, una IA creada por Anthropic.",
+  note2:'Los resúmenes están escritos por IA y pueden contener errores; cada noticia enlaza a su fuente.'}};
+// English unless the reader chose Spanish before on this device.
+let lang='en';try{if(localStorage.getItem('lang')==='es')lang='es'}catch{}
+const t=k=>UI[lang][k];
+const longDate=d=>new Date(d+'T12:00:00').toLocaleDateString(t('locale'),lang==='es'?{weekday:'long',day:'numeric',month:'long'}:{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const shortDate=d=>new Date(d+'T12:00:00').toLocaleDateString(t('locale'),{day:'numeric',month:'short',year:'numeric'});
+const isDate=s=>/^\d{4}-\d{2}-\d{2}$/.test(s);
+let list=[],shown='';
+
+const story=s=>el('article',{},el('h3',{textContent:s.headline}),el('p',{textContent:s.body}),
+  el('p',{className:'src'},t('source'),...s.sources.flatMap((x,i)=>i?[' · ',link(x.url,x.name)]:[link(x.url,x.name)])));
+
+const section=s=>{
+  const im=s.image,out=el('section',{id:s.id});
+  if(im)out.append(el('figure',{className:im.kind||'photo'},el('img',{src:im.src,alt:im.alt,loading:'lazy',width:1200,height:675}),
+    el('figcaption',{},im.caption+(im.kind==='graphic'?t('data'):t('photo')),link(im.page,im.author),im.licence?', '+im.licence:'')));
+  out.append(el('h2',{textContent:s.title}),el('div',{className:'stories'},...s.stories.map(story)));
+  if(s.concept)out.append(el('aside',{},el('h3',{textContent:s.concept.title}),el('p',{textContent:s.concept.body}),
+    el('p',{className:'src'},t('source'),link(s.concept.source.url,s.concept.source.name))));
+  return out;
+};
+
+const missing=q=>el('section',{id:q[0]},el('h2',{textContent:q[lang==='es'?3:2]}),el('p',{className:'late',textContent:x('noTopic')}));
+const edition=async(d,kind='')=>{
+  let r=await fetch('editions/'+d+kind+(lang==='es'?'.es':'')+'.json');
+  if(!r.ok&&lang==='es')r=await fetch('editions/'+d+kind+'.json');
+  if(!r.ok)throw 0;
+  return r.json();
+};
+// The newer sections come in a second file. If the latest edition has none yet, use the one before.
+async function extras(d){
+  const at=list.indexOf(d);
+  for(const day of at===0?list.slice(0,3):[d])try{return{day,sections:(await edition(day,'.more')).sections}}catch{}
+  return{day:d,sections:[]};
+}
+
+function go(view){
+  me.view=view;
+  if(view==='topics'){draft=[...me.topics];wish=[...me.asks]}
+    if(view==='news')save();
+  render();scrollTo(0,0);
+  if(view!=='news'){const h=document.querySelector('main h2');h.tabIndex=-1;h.focus({preventScroll:true})}
+}
+function render(){
+  document.body.classList.toggle('setup',me.view!=='news');document.body.classList.toggle('landing',me.view==='welcome');
+  
+  if(me.view==='welcome')welcome();else if(me.view==='taken')taken();else if(me.view==='topics')topics();else if(list.length)show(shown||list[0],true);
+}
+function welcome(){
+  const input=el('input',{id:'username',value:typed,placeholder:x('hint'),maxLength:24,autocomplete:'off',autocapitalize:'words',spellcheck:false,enterKeyHint:'go',oninput:e=>{typed=e.target.value;err.hidden=true}});
+  const err=el('p',{className:'err',textContent:x('need'),hidden:true});err.setAttribute('role','alert');
+  const form=el('form',{onsubmit:async e=>{
+    e.preventDefault();const n=typed.normalize('NFC').replace(/\s+/g,' ').trim(),b=form.querySelector('.go');
+    if(!/^[\p{L}\p{N}][\p{L}\p{M}\p{N} ._'’-]{0,23}$/u.test(n)){err.textContent=x(n?'bad':'need');err.hidden=false;return input.focus()}
+    b.disabled=true;b.textContent=x('wait');
+    const f=await api({action:'get',name:n});
+    me={...blank(),name:n};
+    if(f.found){found=f;go('taken')}else go('topics')}},
+    el('label',{htmlFor:'username',textContent:x('name')}),input,err,el('button',{className:'go',textContent:x('go')}));
+  const peek=el('div',{className:'peek'});
+  $('main').replaceChildren(
+    el('div',{className:'hero'},el('div',{},el('h2',{textContent:x('hi')}),el('p',{textContent:x('hiP')}),form,el('div',{className:'free',textContent:x('once')}),
+      el('button',{type:'button',className:'link',textContent:x('skip'),onclick:()=>{me=blank();go('news')}})),peek),
+    el('div',{className:'why'},...x('why').map(w=>el('div',{},el('h3',{textContent:w[0]}),el('p',{textContent:w[1]})))),
+    el('button',{type:'button',className:'go',textContent:x('ready'),onclick:()=>{input.scrollIntoView({block:'center'});input.focus({preventScroll:true})}}),
+    el('div',{className:'fine'},el('p',{textContent:x('priv')}),el('p',{textContent:t('note2')})));
+  glimpse(peek);
+}
+// Real headlines from the latest edition, so people see what they would get.
+async function glimpse(box){
+  try{
+    const e=await(await fetch('editions/'+list[0]+(lang==='es'?'.es':'')+'.json')).json(),by=i=>e.sections.find(s=>s.id===i),im=by('medellin').image;
+    box.replaceChildren(el('img',{src:im.src,alt:im.alt,width:1200,height:675}),el('div',{},el('small',{textContent:x('from')(longDate(e.date))}),el('h3',{textContent:e.headline}),
+      ...['medellin','ai','china'].map(i=>el('p',{},el('small',{textContent:by(i).title}),by(i).stories[0].headline)),
+      el('cite',{},im.caption+t('photo'),link(im.page,im.author),im.licence?', '+im.licence:'')));
+  }catch{box.remove()}
+}
+function taken(){
+  $('main').replaceChildren(el('div',{className:'panel'},el('h2',{textContent:x('taken')(found.name)}),el('p',{textContent:x('takenP')}),
+    el('button',{type:'button',className:'go',textContent:x('yes')(found.name),onclick:()=>{take(found);go('news')}}),
+    el('button',{type:'button',className:'go alt',textContent:x('no'),onclick:()=>{store(null);me=blank();typed='';go('welcome')}})));
+}
+function topics(){
+  const count=el('div');count.setAttribute('aria-live','polite');
+  const done=el('button',{type:'button',className:'go',onclick:async()=>{
+    me.topics=only(draft,TOPICS);me.asks=only(wish,ASKS);done.disabled=true;done.textContent=x('wait');
+    const s=await send();
+    if(s==='taken'){const f=await api({action:'get',name:me.name});if(f.found){found=f;return go('taken')}me.pending=true}
+    if(s==='gone')return forget();
+    go('news')}});
+  const btn=(text,click)=>el('button',{type:'button',onclick:()=>{click();paint()}},text);
+  const live=TOPICS.map(q=>btn(q[lang==='es'?3:2],()=>{if(draft.includes(q[0]))draft=draft.filter(i=>i!==q[0]);else if(draft.length<MAX)draft.push(q[0])}));
+  const soon=ASKS.map(q=>btn(q[lang==='es'?2:1],()=>{wish=wish.includes(q[0])?wish.filter(i=>i!==q[0]):[...wish,q[0]]}));
+  const panel=el('div',{className:'panel'},el('h2',{textContent:x('pick')(me.name)}),el('p',{textContent:x('pickP')}),
+    ...x('groups').flatMap((g,i)=>[el('h3',{textContent:g}),el('div',{className:'topics live'},...live.filter((b,k)=>TOPICS[k][1]===i))]),
+    el('h3',{textContent:x('soon')}),el('p',{className:'tag',textContent:x('soonP')}),el('div',{className:'topics asks'},...soon),
+    el('button',{type:'button',className:'link',style:'margin-top:20px',textContent:me.isNew?x('rename'):x('notMe')(me.name),onclick:()=>{typed=me.isNew?me.name:'';store(null);me=blank();go('welcome')}}),
+    el('div',{className:'bar'},count,done));
+  const paint=()=>{const n=draft.length;live.forEach((b,k)=>b.setAttribute('aria-pressed',draft.includes(TOPICS[k][0])));
+    soon.forEach((b,k)=>{const on=wish.includes(ASKS[k][0]);b.setAttribute('aria-pressed',on);b.replaceChildren(ASKS[k][lang==='es'?2:1],...(on?[el('small',{textContent:x('asked')})]:[]))});
+    panel.classList.toggle('full',n===MAX);count.textContent=n===MAX?x('full'):x('count')(n);done.textContent=n?x('see'):x('none')};
+  paint();$('main').replaceChildren(panel);
+}
+
+async function show(d,keepScroll){
+  try{
+    const ids=me.topics.length?me.topics:USUAL,mine=TOPICS.filter(q=>ids.includes(q[0]));
+    const [e,more]=await Promise.all([edition(d),ids.some(i=>!USUAL.includes(i))?extras(d):{day:d,sections:[]}]);
+    if(me.view!=='news')return;shown=d;
+    const real=Object.fromEntries([...more.sections,...e.sections].map(s=>[s.id,s]));
+    const place=q=>{const s=real[q[0]];if(!s)return missing(q);
+      // The newer sections carry the same name here as in the topic picker.
+      const out=section(USUAL.includes(q[0])?s:{...s,title:q[lang==='es'?3:2]});
+      if(more.day!==d&&!USUAL.includes(q[0]))out.querySelector('h2').after(el('p',{className:'late',textContent:x('late')(longDate(more.day))}));return out};
+    $('whose').textContent=x('whose')(me.name&&me.topics.length?me.name:'Martin');
+    $('change').textContent=me.name?x('change'):x('choose');$('change').hidden=!SIGNUP;$('toSite').hidden=!!SIGNUP||!API;$('toSite').textContent=x('site');
+    $('pending').hidden=!me.pending;$('pending').textContent=x('pending');
+    $('date').textContent=longDate(d);$('archive').value=d;
+    $('quote').replaceChildren('“'+e.quote.text+'”',el('cite',{textContent:e.quote.who+', '+e.quote.where}));
+    $('nav').replaceChildren(...mine.map(q=>el('a',{href:'#'+q[0],textContent:q[lang==='es'?3:2]})));$('nav').parentNode.classList.toggle('few',mine.length<5);
+    $('main').replaceChildren(el('div',{className:'lead'},el('h2',{textContent:e.headline}),el('p',{textContent:e.summary})),...mine.map(q=>place(q)));
+    $('main').firstChild.style.paddingTop='26px';
+    if(!keepScroll)scrollTo(0,0);
+  }catch{$('main').replaceChildren(el('p',{className:'msg',textContent:t('fail')}))}
+}
+
+function chrome(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
+  $('note1').textContent=t('note1');$('note2').textContent=t('note2');
+  $('archive').setAttribute('aria-label',t('pick'));$('nav').parentNode.setAttribute('aria-label',t('sections'));
+  $('archive').replaceChildren(...list.map((d,i)=>el('option',{value:d,textContent:i?shortDate(d):t('latest')})));
+}
+document.querySelector('.lang').addEventListener('click',e=>{
+  const l=e.target.dataset.lang;if(!l||l===lang)return;
+  lang=l;try{localStorage.setItem('lang',l)}catch{}
+  chrome();render();
+});
+
+$('change').addEventListener('click',()=>go(me.name?'topics':'welcome'));
+
+
+async function start(d){
+  // On claude.ai a new version reloads the page: put back a sign-up that was under way.
+  if(d&&d.me){me=d.me;typed=d.typed||'';found=d.found||null}
+  try{list=(await(await fetch('editions/index.json',{cache:'no-cache'})).json()).filter(isDate).sort().reverse()}catch{}
+  chrome();
+  const h=location.hash.slice(1);
+  if(!list.length&&me.view==='news')return show('none');
+  if(me.view==='news'){await show(list.includes(h)?h:list[0],true);if(h&&!isDate(h))document.getElementById(h)?.scrollIntoView()}
+  else render();
+  if(d&&d.draft&&me.view==='topics'){draft=d.draft;wish=d.wish||[];render()}
+  sync();
+}
+$('archive').addEventListener('change',e=>{location.hash=e.target.value});
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(me.view==='news'&&isDate(h)&&h!==shown&&list.includes(h))show(h)});
+const hot=window.claude?.hot;hot?.snapshot(()=>({me,draft,wish,typed,found}));
+if(hot?.ready)hot.ready(start);else start(hot?.data);
+}
+</script>
+</body>
+</html>
