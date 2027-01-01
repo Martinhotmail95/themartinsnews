@@ -1,0 +1,281 @@
+{
+ "date": "2027-01-01",
+ "sections": [
+  {
+   "id": "business",
+   "nav": "Business",
+   "title": "Business",
+   "stories": [
+    {
+     "headline": "The telephone company that rang the bell",
+     "body": "Colombia's stock market ended 2026 up by 13.8%, a calmer year than 2025, when it gained almost 50%. That still beat the S&P 500, America's main index, which rose by about 7%. The star was ETB, Bogotá's telecoms firm: its shares went up by 162%, though each costs only 122 pesos. Grupo Sura gained 51% and Nutresa, a food company, 31%. The peso had a good year too. The dollar fell by about 8%, from 3,780 pesos to 3,470.",
+     "sources": [
+      {
+       "name": "Yahoo Noticias",
+       "url": "https://es-us.noticias.yahoo.com/etb-grupo-sura-nutresa-lideraron-140000223.html"
+      }
+     ]
+    },
+    {
+     "headline": "The end of the tax-free parcel",
+     "body": "Buying small things abroad is now dearer for Colombians. The Economic Rescue Law scrapped the zero rate of value-added tax on online purchases worth less than $200, which will now pay the full 19%. Amazon is already charging it, La República reports; the change also reaches Shein and Temu, two Chinese shopping apps. Goods that arrive in January will carry the tax, and some products may owe consumption taxes as well. The final bill depends on where a parcel comes from and the route it takes.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/empresas/aplicacion-de-iva-de-19-a-compras-por-amazon-de-menos-de-us-200-4555942"
+      }
+     ]
+    },
+    {
+     "headline": "Running low on gas, and on cash",
+     "body": "Canacol, a gas producer in insolvency proceedings, says it has money to operate only until late January. It wanted to cancel a contract to supply Cerro Matoso, a nickel mine, until 2029, arguing that a deal worth some $130m depended on it. Colombia's companies regulator has confirmed that it cannot do so alone. Canacol now produces under 45m cubic feet a day, down from over 100m two years ago. The mine has had one production line idle since August, affecting 600 jobs, and offers to accept less than half the agreed gas.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/empresas/canacol-dice-que-tiene-caja-hasta-enero-y-le-urge-cerrar-trato-con-cerro-matoso-4556811"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-business.jpg",
+    "alt": "Bar chart: ETB 162.4%, Grupo Sura 50.6%, Colcap index 13.8%",
+    "caption": "Share-price gains in Colombia in 2026, and the market's main index.",
+    "author": "Yahoo Noticias",
+    "licence": "",
+    "page": "https://es-us.noticias.yahoo.com/etb-grupo-sura-nutresa-lideraron-140000223.html"
+   }
+  },
+  {
+   "id": "startups",
+   "nav": "Startups",
+   "title": "Startups",
+   "stories": [
+    {
+     "headline": "The safety manual learns to fit in a pocket",
+     "body": "RogerThat, an Argentine startup, has raised $1.5m in a round led by SomosUno. Its app turns manuals and procedures into short courses that factory and field workers take on their phones, with a certificate at the end. It says it has certified 150,000 people at 52 companies in seven countries. At Pampa Energía, an energy firm, the yearly cost per worker fell from about $800 to $23, by the startup's own figures. Oil companies account for half of its contracts. It expanded into Brazil and Mexico in 2026.",
+     "sources": [
+      {
+       "name": "Descubre.vc",
+       "url": "https://www.descubre.vc/noticia/rogerthat-levanta-us-1-5-m-y-certifica-a-150000-operarios-en-siete-paises-2026-12-31"
+      }
+     ]
+    },
+    {
+     "headline": "Ualá passes the hat, quietly",
+     "body": "Ualá, an Argentine digital bank, has raised $10m from three investors, according to a document filed with America's markets regulator on December 29th. The company has not had to look far for money lately: it raised $195m in March 2026 and $66m a year before that. Founded in 2017, it offers accounts, a Mastercard, loans, investments and services for shops. Firms file this kind of form when they sell shares privately rather than on an exchange. The seller is a British company in the group.",
+     "sources": [
+      {
+       "name": "Descubre.vc",
+       "url": "https://www.descubre.vc/noticia/uala-capta-al-menos-us-10-m-en-capital-segun-un-registro-ante-la-sec-2026-12-31"
+      }
+     ]
+    },
+    {
+     "headline": "Mercado Pago wants to be your bank, in Chile",
+     "body": "Chile's financial regulator has allowed Mercado Pago, the financial arm of Mercado Libre, to issue credit cards. Until now its licence covered only prepaid ones. The new card will run on Mastercard's network, as the old one does. The company hopes it will become its Chilean customers' main account, alongside the insurance, payments and loans it already sells to people and shops. It has not yet announced a launch date or said who will qualify.",
+     "sources": [
+      {
+       "name": "Descubre.vc",
+       "url": "https://www.descubre.vc/noticia/mercado-pago-obtiene-autorizacion-de-la-cmf-para-emitir-tarjetas-de-credito-2026-12-29"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-startups.jpg",
+    "alt": "Bar chart: $800 before and $23 with the app",
+    "caption": "Yearly cost of certifying a worker at Pampa Energía, according to RogerThat.",
+    "author": "Descubre.vc",
+    "licence": "",
+    "page": "https://www.descubre.vc/noticia/rogerthat-levanta-us-1-5-m-y-certifica-a-150000-operarios-en-siete-paises-2026-12-31"
+   }
+  },
+  {
+   "id": "energy",
+   "nav": "Energy",
+   "title": "Renewable energy",
+   "stories": [
+    {
+     "headline": "Colombia: cheaper panels, before the tax arrives",
+     "body": "President Abelardo de la Espriella has given the energy ministry 15 days to propose simpler rules for importing solar panels, inverters and batteries. The memo, dated December 26th, aims to help homes, farms and small firms. It calls for accepting foreign technical certificates and creating a simplified online procedure. There is a catch further on. A law signed two days earlier ends the general exemption from value-added tax for panels and inverters in 2029, when they will pay 19%. Tax breaks for projects certified by the state planning agency remain.",
+     "sources": [
+      {
+       "name": "Energía Estratégica",
+       "url": "https://www.energiaestrategica.com/es/notes/el-presidente-de-colombia-ordena-simplificar-las-importaciones-y-reducir-los-costos-de-paneles-solares-y-baterias"
+      }
+     ]
+    },
+    {
+     "headline": "Argentina: a tender with batteries included",
+     "body": "Argentina has opened a tender for 2,500 megawatts of power that can be counted on when demand peaks. Most of it, 1,600 megawatts, is for plants that burn fuel. But 300 are reserved for batteries able to run for four hours, and 600 for renewables with six hours of storage. Winners in those two groups will get ten-year contracts. Bids open on April 8th. Batteries must be ready in 18 months, far sooner than the largest gas plants, which have 66. Firms that finish early will earn a bonus.",
+     "sources": [
+      {
+       "name": "Energía Estratégica",
+       "url": "https://www.energiaestrategica.com/es/notes/argentina-lanzo-la-licitacion-serca-para-2500-mw-de-potencia-firme-con-900-mw-para-baterias-y-renovables-hibridas"
+      }
+     ]
+    },
+    {
+     "headline": "Paraguay: a dam country tries the sun",
+     "body": "Paraguay, known for its giant hydroelectric dams, is holding its first big solar tender: 140 megawatts at Loma Plata, in the Chaco, a hot and sparsely populated plain. The contract lasts 28 years, two to build and 26 to operate, and ANDE, the state utility, will buy everything the plant produces. Bids are due on February 10th. Bidders need experience with 140 megawatts of solar plants in the past five years. The tender was first planned for 2023 and was held up by legal changes.",
+     "sources": [
+      {
+       "name": "Energía Estratégica",
+       "url": "https://www.energiaestrategica.com/es/notes/paraguay-rompe-la-espera-y-lanza-su-primera-licitacion-solar-por-140-mw-con-un-contrato-a-28-anos"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-energy.jpg",
+    "alt": "Bar chart: thermal 1,600 MW, renewables with storage 600, batteries 300",
+    "caption": "Power capacity Argentina is seeking in its new tender, in megawatts.",
+    "author": "Energía Estratégica",
+    "licence": "",
+    "page": "https://www.energiaestrategica.com/es/notes/argentina-lanzo-la-licitacion-serca-para-2500-mw-de-potencia-firme-con-900-mw-para-baterias-y-renovables-hibridas"
+   }
+  },
+  {
+   "id": "health",
+   "nav": "Health",
+   "title": "Health and wellbeing",
+   "stories": [
+    {
+     "headline": "Your resolution has better odds than you think",
+     "body": "New-year resolutions are famous for dying young. A Swedish study that followed several hundred people for a year suggests otherwise: 81% were still keeping theirs, fully or partly, at the end of January, and 59% in December. Setting specific, measurable goals with a deadline helped most, with about 70% succeeding. Having a supporter did not improve on getting no advice. Starting a habit worked slightly better than dropping one. Exercise was the favourite promise. Participants judged their own success, and about 18% left before the end.",
+     "sources": [
+      {
+       "name": "ScienceDaily",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+      }
+     ]
+    },
+    {
+     "headline": "A blood test that corrects the doctor",
+     "body": "Alzheimer's is easy to confuse with other ailments. In a study of more than 3,300 people with memory problems in four countries, a blood test gave a clear answer in 81% of cases. Its positives were right 94% of the time and its negatives 92%. Among 1,194 Swedish patients doctors had misjudged 26%, and the test corrected about three in four of those errors. American regulators cleared it in August. It is meant for people who already have symptoms, not for screening the healthy, and most participants were white.",
+     "sources": [
+      {
+       "name": "ScienceDaily",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm"
+      }
+     ]
+    },
+    {
+     "headline": "If the bottle is a bargain, be wary",
+     "body": "The Colombian College of Physicians has warned about fake liquor during the holidays. Counterfeit drinks may contain methanol, an industrial alcohol that the body turns into formic acid; it can cause blindness, convulsions and death. Colombia recorded 89 cases of methanol poisoning in 2025. The National Institute of Health has stepped up surveillance since December 1st, and no deaths had been reported in the month when the warning was published. The advice is simple: buy from established shops, and distrust very low prices and street sellers.",
+     "sources": [
+      {
+       "name": "Telemedellín",
+       "url": "https://telemedellin.tv/intoxicaciones-mayores-peligrosos-estas-fechas/"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-health.jpg",
+    "alt": "Bar chart: 81% in January, 67% in April, 59% in December",
+    "caption": "Share of participants still keeping their resolution, fully or partly.",
+    "author": "ScienceDaily",
+    "licence": "",
+    "page": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+   }
+  },
+  {
+   "id": "football",
+   "nav": "Football",
+   "title": "Colombian football",
+   "stories": [
+    {
+     "headline": "Twenty days to kick-off",
+     "body": "Colombian football returns on January 20th, when Junior receive Santa Fe in Barranquilla in the first leg of the Superliga, the match between last year's champions. The second leg is in Bogotá a week later, at El Campín; Santa Fe finish at home because they placed higher in the 2026 combined table. It repeats last year's final, which Santa Fe won. The league starts in between, on Friday January 22nd. It keeps its semi-final groups of four and brings back the round of derbies.",
+     "sources": [
+      {
+       "name": "El Tiempo",
+       "url": "https://www.eltiempo.com/deportes/futbol-colombiano/dimayor-define-el-arranque-de-2027-liga-betplay-empieza-el-22-de-enero-y-superliga-ya-tiene-fechas-3610563"
+      }
+     ]
+    },
+    {
+     "headline": "Millonarios look to Chile for a playmaker",
+     "body": "Millonarios have agreed to sign Matías Palavecino, an Argentine midfielder aged 28, on a contract until December 2029, according to Pipe Sierra, a journalist. He would take the place of David Mackalister Silva in Alberto Gamero's team. In 2026 he played 47 matches for Universidad Católica of Chile, with four goals and 13 assists. The deal is not finished: the payment that would release him from the Chilean club is pending, and Millonarios had made no announcement when the report was published on Wednesday.",
+     "sources": [
+      {
+       "name": "El Deportivo",
+       "url": "https://eldeportivo.com.co/futbol-colombiano/millonarios/matias-palavecino-nuevo-fichaje-millonarios/"
+      }
+     ]
+    },
+    {
+     "headline": "Wanted: a coach for a hundredth birthday",
+     "body": "América de Cali's search for a manager has a favourite. Reinaldo Rueda, who has coached Colombia's national side, is the board's first choice, says César Augusto Londoño, a journalist, though no agreement has been announced. Another name in the air is Juan Cruz Real, the last man to win the league with the club, in 2020; he now coaches Nicaragua, and no talks are confirmed. David González left of his own accord. Whoever arrives will have a centenary to celebrate and a Copa Libertadores qualifier against Coquimbo Unido of Chile.",
+     "sources": [
+      {
+       "name": "El Deportivo",
+       "url": "https://eldeportivo.com.co/futbol-colombiano/america/america-de-cali-nuevo-tecnico-rueda-cruz-real/"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-football.jpg",
+    "alt": "Map of Colombia with Barranquilla and Bogotá marked",
+    "caption": "The two cities of the 2027 Superliga.",
+    "author": "El Tiempo",
+    "licence": "",
+    "page": "https://www.eltiempo.com/deportes/futbol-colombiano/dimayor-define-el-arranque-de-2027-liga-betplay-empieza-el-22-de-enero-y-superliga-ya-tiene-fechas-3610563"
+   }
+  },
+  {
+   "id": "screen",
+   "nav": "Film and series",
+   "title": "Film and series",
+   "stories": [
+    {
+     "headline": "Homer leads the Golden Globes",
+     "body": "The Golden Globes will be handed out on January 10th, with Nikki Glaser, a comedian, as host for the third time. Christopher Nolan's “The Odyssey” leads with nine nominations, among them best drama, best director and best actor in a drama, for Matt Damon. Two films follow with seven each: “La bola negra”, a Spanish drama, and “The Invite”, directed by Olivia Wilde. In television “Beef”, a Netflix series, is ahead with five. In the United States the ceremony will be shown on CBS and Paramount+.",
+     "sources": [
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/news/2027-golden-globes-what-to-know/"
+      }
+     ]
+    },
+    {
+     "headline": "The long red carpet to March",
+     "body": "The Golden Globes are only the first stop. Hollywood's actors' union announces its nominees on January 6th. Britain's film academy, which awards the BAFTAs, follows on the 19th, and the Oscar nominations come two days later, on January 21st. Then the prizes: the BAFTAs are on February 21st and the Oscars on March 14th. For anyone who likes to see the films before the speeches, that leaves a little over seven weeks between the Oscar list and the ceremony.",
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://editorial.rottentomatoes.com/article/2026-2027-awards-calendar/"
+      }
+     ]
+    },
+    {
+     "headline": "A record year for the sofa",
+     "body": "American television broke plenty of records in 2026, Men's Journal notes. The week of the “Stranger Things” finale brought Netflix 8.65bn minutes of viewing, the highest weekly total measured for streaming. “Widow's Bay”, on Apple TV, won 14 Emmys, a single-year record for a comedy, and Matthew Rhys became the first person to win two lead-acting Emmys in one year. Sport did well too: 38.9m people watched the World Cup final on Fox, the most for any football match on American television.",
+     "sources": [
+      {
+       "name": "Men's Journal",
+       "url": "https://www.mensjournal.com/entertainment/record-breaking-tv-shows-2026"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-screen.jpg",
+    "alt": "Bar chart: The Odyssey 9, La bola negra 7, The Invite 7",
+    "caption": "Golden Globe nominations by film.",
+    "author": "CBS News",
+    "licence": "",
+    "page": "https://www.cbsnews.com/news/2027-golden-globes-what-to-know/"
+   }
+  }
+ ]
+}

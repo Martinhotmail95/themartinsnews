@@ -1,0 +1,281 @@
+{
+ "date": "2027-01-01",
+ "sections": [
+  {
+   "id": "business",
+   "nav": "Negocios",
+   "title": "Negocios",
+   "stories": [
+    {
+     "headline": "La telefónica que dio la campanada",
+     "body": "La bolsa colombiana cerró 2026 con un alza de 13,8%, un año más tranquilo que 2025, cuando subió casi 50%. Aun así le ganó al S&P 500, el principal índice de Estados Unidos, que avanzó cerca de 7%. La estrella fue la ETB, la empresa de telecomunicaciones de Bogotá: su acción subió 162%, aunque cada una vale apenas 122 pesos. Grupo Sura ganó 51% y Nutresa, 31%. El peso también tuvo un buen año. El dólar cayó cerca de 8%, de 3.780 a 3.470 pesos.",
+     "sources": [
+      {
+       "name": "Yahoo Noticias",
+       "url": "https://es-us.noticias.yahoo.com/etb-grupo-sura-nutresa-lideraron-140000223.html"
+      }
+     ]
+    },
+    {
+     "headline": "Se acabó el paquete sin IVA",
+     "body": "Comprar cosas pequeñas en el exterior ya sale más caro. La Ley de Rescate Económico eliminó la tarifa de cero en el IVA para las compras por internet de menos de 200 dólares, que ahora pagarán el 19% completo. Amazon ya lo está cobrando, informa La República; el cambio también cobija a Shein y Temu, las dos aplicaciones chinas de compras. Lo que llegue en enero ya vendrá con el impuesto, y algunos productos podrían pagar además impuesto al consumo. La cuenta final depende del origen del paquete y de la ruta que tome.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/empresas/aplicacion-de-iva-de-19-a-compras-por-amazon-de-menos-de-us-200-4555942"
+      }
+     ]
+    },
+    {
+     "headline": "Poco gas y poca caja",
+     "body": "Canacol, una productora de gas en proceso de insolvencia, dice que solo tiene plata para operar hasta finales de enero. Quería cancelar el contrato con el que le vende gas a la mina de níquel Cerro Matoso hasta 2029, con el argumento de que de eso dependía un negocio de unos 130 millones de dólares. La Superintendencia de Sociedades confirmó que no puede hacerlo por su cuenta. Canacol produce hoy menos de 45 millones de pies cúbicos diarios, frente a más de 100 millones hace dos años. La mina tiene una línea parada desde agosto, con 600 empleos afectados, y ofrece recibir menos de la mitad del gas pactado.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/empresas/canacol-dice-que-tiene-caja-hasta-enero-y-le-urge-cerrar-trato-con-cerro-matoso-4556811"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-business-es.jpg",
+    "alt": "Gráfico de barras: ETB 162,4%, Grupo Sura 50,6%, índice Colcap 13,8%",
+    "caption": "Alza de las acciones en Colombia en 2026, y del índice principal de la bolsa.",
+    "author": "Yahoo Noticias",
+    "licence": "",
+    "page": "https://es-us.noticias.yahoo.com/etb-grupo-sura-nutresa-lideraron-140000223.html"
+   }
+  },
+  {
+   "id": "startups",
+   "nav": "Startups",
+   "title": "Startups",
+   "stories": [
+    {
+     "headline": "El manual de seguridad aprende a caber en el bolsillo",
+     "body": "RogerThat, una startup argentina, levantó 1,5 millones de dólares en una ronda liderada por SomosUno. Su aplicación convierte manuales y procedimientos en cursos cortos que los operarios toman en el celular, con certificado al final. Dice haber certificado a 150.000 personas de 52 empresas en siete países. En Pampa Energía, el costo anual por trabajador bajó de unos 800 dólares a 23, según cifras de la propia startup. La mitad de sus contratos viene del sector petrolero. En 2026 se expandió a Brasil y México.",
+     "sources": [
+      {
+       "name": "Descubre.vc",
+       "url": "https://www.descubre.vc/noticia/rogerthat-levanta-us-1-5-m-y-certifica-a-150000-operarios-en-siete-paises-2026-12-31"
+      }
+     ]
+    },
+    {
+     "headline": "Ualá pasa el sombrero, sin hacer ruido",
+     "body": "Ualá, un banco digital argentino, consiguió 10 millones de dólares de tres inversionistas, según un documento que presentó el 29 de diciembre ante el regulador bursátil de Estados Unidos. No le ha faltado plata últimamente: levantó 195 millones en marzo de 2026 y 66 millones un año antes. Fundada en 2017, ofrece cuentas, una tarjeta Mastercard, créditos, inversiones y servicios para comercios. Este tipo de registro se usa cuando una empresa vende acciones de forma privada, sin pasar por la bolsa. La venta corresponde a una sociedad británica del grupo.",
+     "sources": [
+      {
+       "name": "Descubre.vc",
+       "url": "https://www.descubre.vc/noticia/uala-capta-al-menos-us-10-m-en-capital-segun-un-registro-ante-la-sec-2026-12-31"
+      }
+     ]
+    },
+    {
+     "headline": "Mercado Pago quiere ser el banco de los chilenos",
+     "body": "El regulador financiero de Chile autorizó a Mercado Pago, el brazo financiero de Mercado Libre, a emitir tarjetas de crédito. Hasta ahora su licencia solo cubría las de prepago. La nueva tarjeta funcionará con la red de Mastercard, igual que la anterior. La empresa espera convertirse así en la cuenta principal de sus usuarios chilenos, junto con los seguros, los pagos y los créditos que ya les ofrece a personas y comercios. Todavía no hay fecha de lanzamiento ni se conocen los requisitos para pedirla.",
+     "sources": [
+      {
+       "name": "Descubre.vc",
+       "url": "https://www.descubre.vc/noticia/mercado-pago-obtiene-autorizacion-de-la-cmf-para-emitir-tarjetas-de-credito-2026-12-29"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-startups-es.jpg",
+    "alt": "Gráfico de barras: 800 dólares antes y 23 con la aplicación",
+    "caption": "Costo anual de certificar a un trabajador en Pampa Energía, según RogerThat.",
+    "author": "Descubre.vc",
+    "licence": "",
+    "page": "https://www.descubre.vc/noticia/rogerthat-levanta-us-1-5-m-y-certifica-a-150000-operarios-en-siete-paises-2026-12-31"
+   }
+  },
+  {
+   "id": "energy",
+   "nav": "Energía",
+   "title": "Energías renovables",
+   "stories": [
+    {
+     "headline": "Colombia: paneles más baratos, antes de que llegue el IVA",
+     "body": "El presidente Abelardo de la Espriella le dio 15 días al Ministerio de Minas y Energía para proponer reglas más simples para importar paneles solares, inversores y baterías. El memorando, del 26 de diciembre, busca ayudar a hogares, fincas y pequeñas empresas. Pide reconocer certificados técnicos internacionales y crear un trámite digital simplificado. Más adelante hay un pero. Una ley promulgada dos días antes elimina desde 2029 la exención general del IVA para paneles e inversores, que pagarán 19%. Siguen vigentes los beneficios tributarios para los proyectos que certifique la Upme.",
+     "sources": [
+      {
+       "name": "Energía Estratégica",
+       "url": "https://www.energiaestrategica.com/es/notes/el-presidente-de-colombia-ordena-simplificar-las-importaciones-y-reducir-los-costos-de-paneles-solares-y-baterias"
+      }
+     ]
+    },
+    {
+     "headline": "Argentina: una licitación con baterías incluidas",
+     "body": "Argentina abrió una licitación por 2.500 megavatios de potencia firme, es decir, con la que se pueda contar cuando la demanda llega a su pico. La mayor parte, 1.600 megavatios, es para plantas térmicas. Pero hay 300 reservados para baterías que duren cuatro horas y 600 para renovables con seis horas de almacenamiento. Quienes ganen en esos dos grupos tendrán contratos a diez años. Las ofertas se abren el 8 de abril. Las baterías deben estar listas en 18 meses, mucho antes que las térmicas más grandes, que tienen 66. Terminar antes da derecho a un incentivo.",
+     "sources": [
+      {
+       "name": "Energía Estratégica",
+       "url": "https://www.energiaestrategica.com/es/notes/argentina-lanzo-la-licitacion-serca-para-2500-mw-de-potencia-firme-con-900-mw-para-baterias-y-renovables-hibridas"
+      }
+     ]
+    },
+    {
+     "headline": "Paraguay: un país de represas prueba el sol",
+     "body": "Paraguay, conocido por sus enormes hidroeléctricas, abrió su primera gran licitación solar: 140 megavatios en Loma Plata, en el Chaco, una llanura caliente y poco poblada. El contrato dura 28 años, dos para construir y 26 para operar, y la empresa estatal ANDE comprará todo lo que produzca la planta. Las ofertas se reciben el 10 de febrero. Los interesados deben demostrar experiencia con 140 megavatios solares en los últimos cinco años. La licitación estaba prevista para 2023 y se demoró por ajustes jurídicos.",
+     "sources": [
+      {
+       "name": "Energía Estratégica",
+       "url": "https://www.energiaestrategica.com/es/notes/paraguay-rompe-la-espera-y-lanza-su-primera-licitacion-solar-por-140-mw-con-un-contrato-a-28-anos"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-energy-es.jpg",
+    "alt": "Gráfico de barras: térmica 1.600 MW, renovables con almacenamiento 600, baterías 300",
+    "caption": "Potencia que busca Argentina en su nueva licitación, en megavatios.",
+    "author": "Energía Estratégica",
+    "licence": "",
+    "page": "https://www.energiaestrategica.com/es/notes/argentina-lanzo-la-licitacion-serca-para-2500-mw-de-potencia-firme-con-900-mw-para-baterias-y-renovables-hibridas"
+   }
+  },
+  {
+   "id": "health",
+   "nav": "Salud",
+   "title": "Salud y bienestar",
+   "stories": [
+    {
+     "headline": "Su propósito tiene más futuro del que cree",
+     "body": "Los propósitos de Año Nuevo tienen fama de morir jóvenes. Un estudio sueco que siguió a varios cientos de personas durante un año sugiere otra cosa: 81% todavía cumplía el suyo, del todo o en parte, a finales de enero, y 59% en diciembre. Lo que más ayudó fue fijarse metas concretas, medibles y con plazo: cerca de 70% lo logró. Tener a alguien que apoyara no dio mejores resultados que no recibir consejo. Empezar un hábito funcionó un poco mejor que dejar uno. El ejercicio fue la promesa favorita. Cada quien calificó su propio avance, y cerca de 18% se retiró antes del final.",
+     "sources": [
+      {
+       "name": "ScienceDaily",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Un examen de sangre que corrige al médico",
+     "body": "El alzhéimer se confunde con facilidad con otros males. En un estudio con más de 3.300 personas con problemas de memoria en cuatro países, un examen de sangre dio una respuesta clara en 81% de los casos. Sus positivos acertaron 94% de las veces y sus negativos, 92%. Entre 1.194 pacientes suecos, los médicos se habían equivocado en 26%, y el examen corrigió cerca de tres de cada cuatro errores. El regulador de Estados Unidos lo aprobó en agosto. Es para personas que ya tienen síntomas, no para chequear a gente sana, y la mayoría de los participantes eran blancos.",
+     "sources": [
+      {
+       "name": "ScienceDaily",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Si la botella es una ganga, desconfíe",
+     "body": "El Colegio de Médicos Colombiano alertó sobre el licor adulterado en estas fiestas. Las bebidas falsificadas pueden tener metanol, un alcohol industrial que el cuerpo convierte en ácido fórmico y que puede causar ceguera, convulsiones y hasta la muerte. En 2025 Colombia registró 89 intoxicaciones por metanol. El Instituto Nacional de Salud reforzó la vigilancia desde el 1 de diciembre, y al publicarse la alerta no se reportaban muertes en el mes. El consejo es sencillo: comprar en sitios reconocidos y desconfiar de los precios muy bajos y de las ventas callejeras.",
+     "sources": [
+      {
+       "name": "Telemedellín",
+       "url": "https://telemedellin.tv/intoxicaciones-mayores-peligrosos-estas-fechas/"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-health-es.jpg",
+    "alt": "Gráfico de barras: 81% en enero, 67% en abril, 59% en diciembre",
+    "caption": "Participantes que seguían cumpliendo su propósito, del todo o en parte.",
+    "author": "ScienceDaily",
+    "licence": "",
+    "page": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+   }
+  },
+  {
+   "id": "football",
+   "nav": "Fútbol",
+   "title": "Fútbol colombiano",
+   "stories": [
+    {
+     "headline": "Faltan veinte días para que ruede el balón",
+     "body": "El fútbol colombiano vuelve el 20 de enero, cuando Junior reciba a Santa Fe en Barranquilla en la ida de la Superliga, el duelo entre los campeones del año pasado. La vuelta es una semana después en Bogotá, en El Campín; Santa Fe define en casa porque quedó mejor en la tabla de reclasificación de 2026. Se repite la final del año pasado, que ganó Santa Fe. En el medio arranca la Liga, el viernes 22 de enero. Se mantienen los cuadrangulares semifinales y regresa la fecha de clásicos.",
+     "sources": [
+      {
+       "name": "El Tiempo",
+       "url": "https://www.eltiempo.com/deportes/futbol-colombiano/dimayor-define-el-arranque-de-2027-liga-betplay-empieza-el-22-de-enero-y-superliga-ya-tiene-fechas-3610563"
+      }
+     ]
+    },
+    {
+     "headline": "Millonarios busca en Chile a su creador de juego",
+     "body": "Millonarios llegó a un acuerdo para fichar a Matías Palavecino, volante argentino de 28 años, con contrato hasta diciembre de 2029, según el periodista Pipe Sierra. Ocuparía el lugar de David Mackalister Silva en el equipo de Alberto Gamero. En 2026 jugó 47 partidos con la Universidad Católica de Chile, con cuatro goles y 13 asistencias. Falta cerrar detalles: está pendiente el pago para desvincularlo del club chileno, y Millonarios no había anunciado nada cuando se publicó la noticia, el miércoles.",
+     "sources": [
+      {
+       "name": "El Deportivo",
+       "url": "https://eldeportivo.com.co/futbol-colombiano/millonarios/matias-palavecino-nuevo-fichaje-millonarios/"
+      }
+     ]
+    },
+    {
+     "headline": "Se busca técnico para un centenario",
+     "body": "La búsqueda de entrenador del América de Cali ya tiene favorito. Reinaldo Rueda, exseleccionador de Colombia, es la primera opción de la directiva, según el periodista César Augusto Londoño, aunque no se ha anunciado ningún acuerdo. También suena Juan Cruz Real, el último en ganar la Liga con el club, en 2020; hoy dirige a Nicaragua y no hay negociaciones confirmadas. David González se fue por decisión propia. Quien llegue tendrá un centenario por celebrar y una fase previa de Copa Libertadores ante Coquimbo Unido, de Chile.",
+     "sources": [
+      {
+       "name": "El Deportivo",
+       "url": "https://eldeportivo.com.co/futbol-colombiano/america/america-de-cali-nuevo-tecnico-rueda-cruz-real/"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-football-es.jpg",
+    "alt": "Mapa de Colombia con Barranquilla y Bogotá",
+    "caption": "Las dos ciudades de la Superliga 2027.",
+    "author": "El Tiempo",
+    "licence": "",
+    "page": "https://www.eltiempo.com/deportes/futbol-colombiano/dimayor-define-el-arranque-de-2027-liga-betplay-empieza-el-22-de-enero-y-superliga-ya-tiene-fechas-3610563"
+   }
+  },
+  {
+   "id": "screen",
+   "nav": "Cine y series",
+   "title": "Cine y series",
+   "stories": [
+    {
+     "headline": "Homero manda en los Globos de Oro",
+     "body": "Los Globos de Oro se entregan el 10 de enero, con la comediante Nikki Glaser como presentadora por tercera vez. “La odisea”, de Christopher Nolan, lidera con nueve nominaciones, entre ellas mejor drama, mejor director y mejor actor de drama, para Matt Damon. La siguen dos películas con siete cada una: “La bola negra”, un drama español, y “The Invite”, dirigida por Olivia Wilde. En televisión va adelante “Beef”, la serie de Netflix, con cinco. En Estados Unidos la ceremonia se verá por CBS y Paramount+.",
+     "sources": [
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/news/2027-golden-globes-what-to-know/"
+      }
+     ]
+    },
+    {
+     "headline": "La larga alfombra roja hasta marzo",
+     "body": "Los Globos de Oro son apenas la primera parada. El sindicato de actores de Hollywood anuncia sus nominados el 6 de enero. La academia británica, que entrega los Bafta, lo hace el 19, y las nominaciones al Óscar salen dos días después, el 21. Luego vienen los premios: los Bafta son el 21 de febrero y los Óscar, el 14 de marzo. Para quien quiera ver las películas antes que los discursos, quedan poco más de siete semanas entre la lista del Óscar y la ceremonia.",
+     "sources": [
+      {
+       "name": "Rotten Tomatoes",
+       "url": "https://editorial.rottentomatoes.com/article/2026-2027-awards-calendar/"
+      }
+     ]
+    },
+    {
+     "headline": "Un año de récords para el sofá",
+     "body": "La televisión de Estados Unidos rompió muchas marcas en 2026, según un recuento de Men's Journal. La semana del final de “Stranger Things” le dio a Netflix 8.650 millones de minutos vistos, el total semanal más alto que se ha medido en streaming. “Widow's Bay”, de Apple TV, ganó 14 Emmys, récord para una comedia en un solo año, y Matthew Rhys fue el primero en ganar dos Emmys de actuación protagónica en el mismo año. Al deporte también le fue bien: 38,9 millones de personas vieron por Fox la final del Mundial, la mayor audiencia del fútbol en ese país.",
+     "sources": [
+      {
+       "name": "Men's Journal",
+       "url": "https://www.mensjournal.com/entertainment/record-breaking-tv-shows-2026"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-screen-es.jpg",
+    "alt": "Gráfico de barras: La odisea 9, La bola negra 7, The Invite 7",
+    "caption": "Nominaciones a los Globos de Oro por película.",
+    "author": "CBS News",
+    "licence": "",
+    "page": "https://www.cbsnews.com/news/2027-golden-globes-what-to-know/"
+   }
+  }
+ ]
+}
