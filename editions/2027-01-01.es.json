@@ -1,0 +1,364 @@
+{
+ "date": "2027-01-01",
+ "headline": "Trump recibe 2027 con un arancel y, por ahora, sin atacar a Irán",
+ "summary": "Los carros de Canadá pagarán 35% para entrar a Estados Unidos. Una diplomática de Guyana es la primera mujer al frente de la ONU, así sea por un tiempo. En Colombia los precios suben con el salario mínimo, y la vía de Medellín al mar perfora su último túnel.",
+ "quote": {
+  "text": "Ha llegado el tiempo de sanar las heridas. Ha llegado el momento de tender puentes sobre los abismos que nos separan. El tiempo de construir está aquí.",
+  "who": "Nelson Mandela",
+  "where": "Discurso de posesión, Pretoria, 10 de mayo de 1994"
+ },
+ "sections": [
+  {
+   "id": "world",
+   "nav": "Mundo",
+   "title": "Mundo",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-world-es.jpg",
+    "alt": "Gráfico de barras: 25% hasta ahora, 35% nueva tasa y 50% la amenaza de agosto",
+    "caption": "Aranceles de Estados Unidos a los carros de Canadá.",
+    "author": "Al Jazeera",
+    "licence": "",
+    "page": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+   },
+   "stories": [
+    {
+     "headline": "Una cuenta de Año Nuevo para los carros canadienses",
+     "body": "Donald Trump subió de 25% a 35% los aranceles a los carros y las autopartes principales de Canadá, menos que el 50% con el que amenazó en agosto, cuando se rompieron las negociaciones comerciales. El alza regirá en la semana siguiente a su publicación oficial. Los vehículos que cumplan las reglas del tratado de Norteamérica pagarán solo por el valor de las partes que no sean estadounidenses. Trump acusó a Canadá de ser uno de los países que más abusa de las barreras comerciales. El primer ministro, Mark Carney, calificó la medida de “totalmente injustificada” y dijo que su país podría responder.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+      }
+     ]
+    },
+    {
+     "headline": "La primera mujer al frente de la ONU, por ahora",
+     "body": "Catherine Pollard, de Guyana, asumió la dirección de las Naciones Unidas y es la primera mujer en hacerlo. Es un encargo: António Guterres se fue tras dos periodos de cinco años y el Consejo de Seguridad no se ha puesto de acuerdo en un sucesor, algo que podría tardar al menos hasta el 28 de febrero. La Asamblea General la aprobó por aclamación. La última vez que la ONU tuvo un jefe interino fue en 1961, tras la muerte de Dag Hammarskjöld. Entre los candidatos están la costarricense Rebeca Grynspan y el argentino Rafael Grossi; quien gane necesita nueve votos en el Consejo y ningún veto.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/globoeconomia/onu-tendra-su-primer-secretario-general-encargado-en-los-ultimos-65-anos-4556868"
+      }
+     ]
+    },
+    {
+     "headline": "Nada inminente, dice quien tiene el botón",
+     "body": "Trump dijo en la noche de Año Nuevo que no hay “nada inminente” contra Irán, un día después de que se supiera que evaluaba nuevos ataques. Acusó al país de “portarse mal”. El ejército iraní prometió una respuesta sin límites ante cualquier agresión y descartó la idea de una guerra limitada. El mar sigue siendo peligroso: un petrolero explotó frente a Sohar, en Omán, sin víctimas reportadas, y la coalición que lidera Arabia Saudita dijo haber retirado 26 minas a la deriva en el sur del mar Rojo. Estados Unidos afirma haber protegido más de 4.500 barcos mercantes en el estrecho de Ormuz.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+      },
+      {
+       "name": "Gulf News",
+       "url": "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nav": "IA",
+   "title": "Inteligencia artificial",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-ai-es.jpg",
+    "alt": "Gráfico de barras: hasta 88.000 para Starcloud y hasta un millón para SpaceX",
+    "caption": "Satélites de cómputo autorizados por el regulador de Estados Unidos, por empresa.",
+    "author": "Al Jazeera",
+    "licence": "",
+    "page": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space"
+   },
+   "stories": [
+    {
+     "headline": "Diecisiete estados escriben sus propias reglas de IA",
+     "body": "Cerca de 17 estados de Estados Unidos tienen nuevas leyes sobre inteligencia artificial que empiezan a regir el 1 de enero. Las más exigentes son las de Nueva York e Illinois. Quienes desarrollan los modelos más potentes deberán avisar en 72 horas a las autoridades estatales de ciertos incidentes de seguridad, como un modelo que se sale del control de sus creadores y causa heridos, o uno que burla con engaños sus protecciones fuera de una prueba y aumenta el riesgo de una catástrofe. Otros estados regulan asuntos más puntuales, como las conversaciones con chatbots y las decisiones automatizadas.",
+     "sources": [
+      {
+       "name": "Broadband Breakfast",
+       "url": "https://broadbandbreakfast.com/new-year-new-ai-rules-states-target-lab-safety-chatbots-and-automated-health-decisions/"
+      }
+     ]
+    },
+    {
+     "headline": "La nube se muda encima de las nubes",
+     "body": "El regulador de comunicaciones de Estados Unidos aprobó el plan de Starcloud, una startup de dos años respaldada por Nvidia, para poner en órbita hasta 88.000 satélites que funcionen como centros de datos. Los lanzamientos empezarían en 2028. SpaceX recibió en noviembre un permiso parecido para hasta un millón de módulos de cómputo. Los astrónomos están inquietos. Calculan que cada satélite duraría unos cinco años, así que habría que reemplazar cerca de 17.600 al año, y los que se queman al reingresar dejan partículas metálicas en la alta atmósfera.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space"
+      }
+     ]
+    },
+    {
+     "headline": "El detector que cambia de opinión por una coma",
+     "body": "Pangram, una herramienta para detectar textos escritos con IA, dictaminó que una publicación era 100% artificial. Luego un usuario cambió la palabra “Claude” por “Chrome” y el programa dijo que el mismo texto era 100% humano. Borrar una coma también invirtió el veredicto. Era una disculpa de Addy Osmani, ingeniero de Anthropic, quien asegura que la escribió él mismo. Max Spero, director de Pangram, dijo que vienen mejoras. El medio The Decoder considera que la herramienta no es confiable para usos académicos ni legales y que, a lo sumo, debería complementar otros métodos.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medellin",
+   "nav": "Medellín",
+   "title": "Medellín",
+   "image": {
+    "kind": "photo",
+    "src": "img/medellin-centre.jpg",
+    "alt": "Vista aérea del centro de Medellín con las montañas al fondo",
+    "caption": "El centro de Medellín desde el aire.",
+    "author": "Juan Gómez",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centro_de_Medell%C3%ADn_en_dron_04.jpg"
+   },
+   "stories": [
+    {
+     "headline": "Luz al final del túnel dieciocho",
+     "body": "Los obreros terminaron de perforar el último de los 18 túneles de la vía del Toyo, que conectará a Medellín con el mar en Urabá. El túnel 10, de 402 metros, queda entre Giraldo y Santa Fe de Antioquia y se empezó a excavar en mayo. El segundo tramo del proyecto va en 87% y sus obras de ingeniería deben terminar en el primer trimestre de 2027; la vía entraría en servicio en el segundo semestre. El viaje entre Medellín y Urabá quedaría en unas cuatro horas.",
+     "sources": [
+      {
+       "name": "El Colombiano",
+       "url": "https://www.elcolombiano.com/antioquia/cale-tunel-10-del-toyo-nueva-via-al-mar-EE45367425"
+      }
+     ]
+    },
+    {
+     "headline": "La ciudad saca cuentas",
+     "body": "El alcalde Federico Gutiérrez cerró el año con un video de resultados. El Distrito cuenta 1.800 obras, con una inversión de 8 billones de pesos. Según sus cifras, la deserción escolar bajó de 5,4% en 2023 a 1,9% en 2026, y los homicidios, 25% hasta el 11 de diciembre. Falta mucho por entregar: los nuevos trenes del metro llegarían a operar entre julio y diciembre, hay nueve megacolegios en obra y el metrocable de San Antonio de Prado costará más de 1,3 billones. Los datos son de la propia administración.",
+     "sources": [
+      {
+       "name": "Minuto30",
+       "url": "https://www.minuto30.com/asi-cerro-medellin-el-ano-balance-fico-1800-obras/2467355/"
+      }
+     ]
+    },
+    {
+     "headline": "La suerte se viste de amarillo",
+     "body": "Muchos colombianos reciben el año con calzones amarillos, para la buena suerte, y en Medellín el agüero es buen negocio. Fenalco Antioquia esperaba ventas de más de 250.000 prendas esta temporada, frente a 215.000 en 2025. Solo Kukos, una cadena local cuya empresa matriz nació en un garaje hace unos 52 años, vendió cerca de 75.000 unidades en 2010 y esperaba pasar de 250.000 esta vez. Bóxeres y cacheteros son 70% de la demanda. Los precios arrancan en 10.000 pesos en las cadenas y en 2.000 en los puestos informales del Centro.",
+     "sources": [
+      {
+       "name": "Telemedellín",
+       "url": "https://telemedellin.tv/aguero-fin-ano-dispara-venta-cucos-amarillos-med/"
+      },
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/empresas/de-75-000-a-250-000-unidades-al-ano-asi-ha-crecido-el-negocio-de-los-calzones-amarillos-4555981"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "colombia",
+   "nav": "Colombia",
+   "title": "Colombia",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-colombia-es.jpg",
+    "alt": "Gráfico de barras: 1,75 millones de pesos en 2026 y 1,92 millones en 2027",
+    "caption": "Salario mínimo mensual en Colombia, en millones de pesos.",
+    "author": "La República",
+    "licence": "",
+    "page": "https://www.larepublica.co/economia/precios-y-tarifas-que-suben-desde-el-1-de-enero-con-el-alza-del-minimo-y-la-ley-de-rescate-4556700"
+   },
+   "stories": [
+    {
+     "headline": "Lo que cuesta más desde hoy",
+     "body": "El salario mínimo sube 10,1%, a 1,92 millones de pesos mensuales, y con él suben muchas otras cosas: al menos 50 tarifas públicas están atadas al mínimo. Anif calcula que la inflación de los servicios pasará de 5,7% a 7,3%. La Ley de Rescate Económico pone su parte. El impuesto al consumo de la mayoría de los carros sube de 8% a 10%, y el de los que valen 30.000 dólares o más, de 16% a 18%. Las bebidas azucaradas pagarán hasta 72 pesos por cada 100 mililitros. El cambio para la cerveza empieza en mayo, y el de los cigarrillos, en julio.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/economia/precios-y-tarifas-que-suben-desde-el-1-de-enero-con-el-alza-del-minimo-y-la-ley-de-rescate-4556700"
+      }
+     ]
+    },
+    {
+     "headline": "La guerra desde arriba",
+     "body": "Explosivos lanzados desde un dron mataron a dos soldados en el nordeste de Antioquia. El presidente Abelardo de la Espriella responsabilizó a una facción de las disidencias de las Farc que dirige alias Calarcá y ordenó una “ofensiva intensificada”. Un día antes habían muerto tres soldados en ataques parecidos que las autoridades le atribuyen al ELN. Los drones cambiaron el conflicto: de los 46 soldados muertos entre el 7 de agosto y el 23 de diciembre, la mitad murió así, según cifras militares. La Fundación Ideas para la Paz contó más de 400 ataques de este tipo en 2026.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack"
+      }
+     ]
+    },
+    {
+     "headline": "El aeropuerto de Cartagena tendrá espacio para crecer",
+     "body": "La Anla autorizó la ampliación del aeropuerto Rafael Núñez, en Cartagena. Las obras incluyen una calle de rodaje paralela a la pista, una plataforma más grande para los aviones, un nuevo sistema de combustible y un muelle en la zona norte con cinco posiciones y tres pasarelas de embarque. Como la intervención afectará manglares cerca de la Ciénaga de la Virgen, el operador debe compensar 78,5 hectáreas y reponer 4.464 árboles y plantas, con tres años de mantenimiento. El trámite tardó 18 meses, de los cuales casi 11 estuvo suspendido.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/economia/la-anla-dio-luz-verde-a-la-ampliacion-del-aeropuerto-rafael-nunez-de-cartagena-4556551"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "nav": "Política",
+   "title": "Política colombiana",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-politics-es.jpg",
+    "alt": "Mapa con Colombia, y en rojo Cuba, Nicaragua e Irán",
+    "caption": "Países con los que Colombia rompió relaciones en el gobierno actual.",
+    "author": "El Espectador",
+    "licence": "",
+    "page": "https://www.elespectador.com/politica/de-la-espriella-dio-un-timonazo-en-politica-exterior-rompio-relaciones-y-reforzo-alianzas/"
+   },
+   "stories": [
+    {
+     "headline": "La revocatoria presidencial empieza a recoger firmas",
+     "body": "La Registraduría inscribió un comité que quiere que los ciudadanos puedan revocar a un presidente en pleno mandato, como ya pueden hacerlo con alcaldes y gobernadores. Tiene seis meses para reunir 2.096.960 firmas; después, el Congreso tendría que reformar la Constitución. La revocatoria podría hacerse una sola vez por periodo, pasado el segundo año, con un respaldo igual a 30% de los votos del presidente. La vocera, Angélica Monsalve, está detenida desde el 9 de diciembre por una solicitud de extradición de Venezuela en un caso de estafa. Ella niega los cargos.",
+     "sources": [
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/registraduria-aprobo-recoleccion-de-firmas-para-proyecto-de-revocatoria-presidencial/"
+      }
+     ]
+    },
+    {
+     "headline": "El juego de las sillas en los ministerios",
+     "body": "El Gobierno estudia qué ministerios fusionar, informa El Espectador. Una idea es unir Educación con Ciencia; otra, Cultura con Deporte. Un borrador de octubre va más lejos: propone un ministerio de la Presidencia y la Democracia, y otro de Desarrollo Social que absorbería al ICBF y a Prosperidad Social. La Ley de Rescate Económico le permite al presidente suprimir, fusionar o dividir ministerios durante seis meses, con una comisión del Congreso que recibirá informes. La oposición advierte que entidades como el SENA, la ESAP o la Unidad para las Víctimas quedan en riesgo.",
+     "sources": [
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/de-la-espriella-fusionara-ministerios-estas-facultades-extraordinarias-se-lo-permiten/"
+      }
+     ]
+    },
+    {
+     "headline": "Cinco meses, tres rupturas",
+     "body": "En cinco meses, el presidente De la Espriella rediseñó la política exterior de Colombia, según un balance de El Espectador. El país rompió relaciones con Cuba, Irán y Nicaragua, respalda por completo la política internacional de Donald Trump y abrió una embajada en Jerusalén. También se acercó a los gobiernos de la región con ideas afines. Su canciller, Omar Bula, repitió el jueves que “Cuba merece su libertad”. Aun así, dijo, el consulado colombiano en La Habana funciona con normalidad.",
+     "sources": [
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/de-la-espriella-dio-un-timonazo-en-politica-exterior-rompio-relaciones-y-reforzo-alianzas/"
+      },
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/cuba-merece-su-libertad-canciller-bula-ratifica-postura-tras-acciones-de-estados-unidos/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "latam",
+   "nav": "Latinoamérica",
+   "title": "Latinoamérica",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-latam-es.jpg",
+    "alt": "Gráfico de barras: 69.000 hectáreas afectadas, de las cuales 40.000 se perdieron",
+    "caption": "Cultivos golpeados por las inundaciones en la costa de Ecuador, en hectáreas.",
+    "author": "La República",
+    "licence": "",
+    "page": "https://www.larepublica.co/globoeconomia/el-nino-arrasa-40-000-hectareas-de-cultivos-de-cacao-arroz-y-maiz-ecuatorianos-4556770"
+   },
+   "stories": [
+    {
+     "headline": "Panamá: diez años más, a distancia",
+     "body": "Ricardo Martinelli, presidente de Panamá entre 2009 y 2014, fue condenado a diez años de cárcel y a una multa de 11,2 millones de dólares por lavar sobornos de la constructora brasileña Odebrecht. Hubo otros diez condenados, cuatro de ellos exministros. El caso abarca unos 59 millones pagados para ganar contratos públicos. Es poco probable que vaya pronto a una celda: en 2025 se acogió al asilo en Colombia, cuando ya tenía otra condena de diez años. Él se declara inocente. Juan Carlos Varela, que gobernó después, espera un juicio aparte.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering"
+      }
+     ]
+    },
+    {
+     "headline": "México: un barco de buena voluntad para La Habana",
+     "body": "La presidenta de México, Claudia Sheinbaum, quiere volver a enviar petróleo a Cuba como ayuda humanitaria, pese al riesgo de aranceles o sanciones de Estados Unidos. México suspendió los envíos en enero, después de que Donald Trump amenazara a los proveedores de la isla. El bombardeo del lunes en La Habana hizo más urgente el asunto. Pemex le mandó a Cuba unos 18 millones de barriles entre mediados de 2023 y enero de 2026. Sheinbaum dice que habló del tema con Trump por teléfono. Un experto de la Universidad de Texas calcula que México podría entregar en cinco días.",
+     "sources": [
+      {
+       "name": "La República, with Bloomberg",
+       "url": "https://www.larepublica.co/globoeconomia/sheinbaum-busca-enviar-petroleo-a-cuba-pese-a-riesgo-de-sanciones-de-ee-uu-4556854"
+      }
+     ]
+    },
+    {
+     "headline": "Brasil: la guardiana de la Amazonia queda por fuera",
+     "body": "Luiz Inácio Lula da Silva anunció el gabinete de su nuevo mandato, que empieza el 5 de enero, sin Marina Silva, la ministra que lideró la lucha contra la deforestación en la Amazonia. Lula dijo que estaba demasiado cansada para el cargo; ella lo rechazó en redes sociales. Sectores del agro y la energía se oponían a su regreso. La reemplaza Jorge Viana, ingeniero forestal y exgobernador de Acre, un estado amazónico. Algunos observadores ven un guiño a los empresarios de un presidente que tendrá un Congreso hostil y de derecha.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet"
+      }
+     ]
+    },
+    {
+     "headline": "Ecuador: El Niño se lleva el cacao",
+     "body": "Las lluvias e inundaciones asociadas a El Niño dejan 111 muertos en Ecuador y más de 384.000 damnificados. En la costa hay 69.000 hectáreas de cultivos afectadas, de las cuales 40.000 se perdieron, según el ministerio de Agricultura. El cacao, una de las grandes exportaciones del país, lo va a sentir: el gremio exportador prevé que la producción caiga 24% en 2027, a unas 500.000 toneladas. Hay unas 30.000 familias arroceras perjudicadas, y de mango solo se cosechó 30% de lo previsto. El gobierno prometió bombas de agua, insumos y créditos.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/globoeconomia/el-nino-arrasa-40-000-hectareas-de-cultivos-de-cacao-arroz-y-maiz-ecuatorianos-4556770"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "nav": "China",
+   "title": "China",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-china-es.jpg",
+    "alt": "Gráfico de barras: 10% antes y 5% desde 2027",
+    "caption": "Arancel chino a la importación de aceite de oliva y whisky, en porcentaje.",
+    "author": "China Briefing",
+    "licence": "",
+    "page": "https://www.china-briefing.com/news/china-adjusts-2027-tariff-schedule/"
+   },
+   "stories": [
+    {
+     "headline": "Xi mira hacia un año de aniversarios",
+     "body": "En su mensaje de Año Nuevo, Xi Jinping dijo que la economía china llegaría a unos 148 billones de yuanes en 2026 y que el nuevo plan quinquenal arrancó bien. Presentó la inteligencia artificial, los robots y los medicamentos innovadores como las nuevas cartas de presentación del país, y prometió avances en empleo, educación y cuidado de niños y mayores. Dijo esperar que más gente en Taiwán se sume a la “reunificación”. El año que empieza está cargado de símbolos: el Partido Comunista celebra su 21.º congreso y el ejército cumple 100 años.",
+     "sources": [
+      {
+       "name": "People's Daily",
+       "url": "https://en.people.cn/n3/2026/1231/c90000-20535493.html"
+      }
+     ]
+    },
+    {
+     "headline": "Estados Unidos cierra la puerta del garaje",
+     "body": "Trump firmó una ley que, en la práctica, deja a los carros chinos fuera de Estados Unidos durante 15 años. Apunta a la tecnología y no solo al lugar de ensamblaje: un carro hecho en otro país queda vetado si su software o sus equipos de conexión vienen de China, Rusia, Irán o Corea del Norte. Las empresas con más de 25% de capital chino no podrán vender vehículos allí, un límite que baja a 20% en 2030. La Cámara la aprobó por 405 votos contra siete. Sus defensores hablan del riesgo de espionaje; la cancillería china la llama proteccionismo.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears"
+      }
+     ]
+    },
+    {
+     "headline": "Más barato el aceite de la ensalada, y el trago de la noche",
+     "body": "Hoy entra en vigor la nueva tabla de aranceles de China. Para 936 tipos de productos, el impuesto será menor que la tarifa normal, muchas veces para asegurar lo que necesitan la industria y los hospitales: algunos medicamentos bajan a cero, igual que las aleaciones de niobio que usa el acero. También ganan los consumidores. El arancel del aceite de oliva baja a la mitad, a 5%, tras un acuerdo con la Unión Europea, y el del whisky hace lo mismo tras otro con el Reino Unido. Diecinueve productos pierden el descuento, entre ellos ciertos tipos de salmón y atún.",
+     "sources": [
+      {
+       "name": "China Briefing",
+       "url": "https://www.china-briefing.com/news/china-adjusts-2027-tariff-schedule/"
+      }
+     ]
+    }
+   ],
+   "concept": {
+    "title": "Cómo funciona China: el hukou",
+    "body": "Cada ciudadano chino tiene un hukou, un registro de hogar atado a un lugar, con frecuencia el de nacimiento. Nació en la economía planificada, cuando el Estado lo usaba para racionar el grano y asignar trabajadores. Todavía define dónde puede una persona usar con facilidad los colegios, los hospitales y la vivienda pública. Unos 357 millones de personas viven lejos del lugar que dice su registro; en Dongguan, una ciudad de fábricas, son dos tercios de los habitantes. Desde 2014 las reformas facilitaron cambiarlo. En mayo de 2026 el gobierno fue más lejos y pidió a las ciudades prestar los servicios básicos según la residencia, empezando por los cupos escolares para los hijos de migrantes. No fijó plazos ni dijo quién paga, así que mucho depende de cada ciudad.",
+    "source": {
+     "name": "MERICS",
+     "url": "https://merics.org/en/comment/hukou-reform-historic-shift-china-creates-huge-challenge-its-cities"
+    }
+   }
+  }
+ ]
+}

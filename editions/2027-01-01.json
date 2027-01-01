@@ -1,0 +1,364 @@
+{
+ "date": "2027-01-01",
+ "headline": "Trump greets 2027 with a tariff, and holds his fire on Iran",
+ "summary": "Canada's cars will pay 35% to enter the United States. A Guyanese diplomat becomes the first woman to run the UN, if only for a while. In Colombia prices rise with the minimum wage, and Medellín's road to the sea breaks through its last tunnel.",
+ "quote": {
+  "text": "The time for the healing of the wounds has come. The moment to bridge the chasms that divide us has come. The time to build is upon us.",
+  "who": "Nelson Mandela",
+  "where": "Inaugural address, Pretoria, 10 May 1994"
+ },
+ "sections": [
+  {
+   "id": "world",
+   "nav": "World",
+   "title": "World",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-world.jpg",
+    "alt": "Bar chart: 25% until now, 35% new rate, 50% threatened in August",
+    "caption": "American tariffs on cars from Canada.",
+    "author": "Al Jazeera",
+    "licence": "",
+    "page": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+   },
+   "stories": [
+    {
+     "headline": "A new-year bill for Canada's carmakers",
+     "body": "Donald Trump has raised tariffs on Canadian cars and core parts from 25% to 35%, less than the 50% he threatened in August, when trade talks collapsed. The increase takes effect within a week of its official publication. Vehicles that meet the rules of the North American trade pact will pay only on the value of their non-American parts. Mr Trump called Canada one of the worst abusers of trade barriers. Mark Carney, its prime minister, called the move “entirely unjustified” and said Canada may retaliate.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+      }
+     ]
+    },
+    {
+     "headline": "The UN's first woman at the top, for now",
+     "body": "Catherine Pollard of Guyana has taken charge of the United Nations, the first woman to do so. She is a stand-in: António Guterres left after two five-year terms and the Security Council has not agreed on a successor, which may take until at least February 28th. The General Assembly approved her by acclamation. The UN last had an acting chief in 1961, after Dag Hammarskjöld died. The candidates include Rebeca Grynspan of Costa Rica and Rafael Grossi of Argentina; the winner needs nine votes in the council and no veto.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/globoeconomia/onu-tendra-su-primer-secretario-general-encargado-en-los-ultimos-65-anos-4556868"
+      }
+     ]
+    },
+    {
+     "headline": "Nothing imminent, says the man with the button",
+     "body": "Mr Trump said on New Year's Eve that there was “nothing imminent” planned against Iran, a day after reports that he was weighing new strikes. He accused the country of “misbehaving”. Iran's army promised an unlimited response to any attack and dismissed the idea of a limited war. The sea remains dangerous: a tanker exploded off Sohar, in Oman, without reported casualties, and the Saudi-led coalition said it had cleared 26 drifting mines from the southern Red Sea. America says it has protected over 4,500 merchant ships in the Strait of Hormuz.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+      },
+      {
+       "name": "Gulf News",
+       "url": "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nav": "AI",
+   "title": "Artificial intelligence",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-ai.jpg",
+    "alt": "Bar chart: up to 88,000 for Starcloud and up to 1m for SpaceX",
+    "caption": "Computing satellites authorised by America's regulator, by company.",
+    "author": "Al Jazeera",
+    "licence": "",
+    "page": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space"
+   },
+   "stories": [
+    {
+     "headline": "Seventeen states write their own AI rules",
+     "body": "About 17 American states have new laws on artificial intelligence that take effect on January 1st. The strictest are in New York and Illinois. Developers of the most powerful models must tell state officials within 72 hours about certain safety incidents, such as a model that escapes its makers' control and causes injury, or one that deceives its way around its safeguards outside a test and raises the risk of a catastrophe. Other states chose narrower targets, among them chatbot conversations and decisions made by machines.",
+     "sources": [
+      {
+       "name": "Broadband Breakfast",
+       "url": "https://broadbandbreakfast.com/new-year-new-ai-rules-states-target-lab-safety-chatbots-and-automated-health-decisions/"
+      }
+     ]
+    },
+    {
+     "headline": "The cloud moves above the clouds",
+     "body": "America's communications regulator has approved a plan by Starcloud, a two-year-old startup backed by Nvidia, to put up to 88,000 satellites in orbit to work as data centres. Launches are due to start in 2028. SpaceX won a similar permit in November for up to 1m computing modules. Astronomers are uneasy. Each satellite would last about five years, they estimate, so some 17,600 would need replacing annually, and those that burn up on re-entry leave metal particles in the upper atmosphere.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space"
+      }
+     ]
+    },
+    {
+     "headline": "The detector that changes its mind over a comma",
+     "body": "Pangram, a tool for spotting text written by AI, declared a post entirely machine-made. Then a user swapped the word “Claude” for “Chrome” and it declared the same post entirely human. Deleting a comma also flipped the verdict. The text was an apology by Addy Osmani, an engineer at Anthropic, who said he had written it himself. Max Spero, Pangram's boss, said improvements are on the way. The Decoder, a news site, considers the tool unreliable for academic or legal use, and at most a complement to other methods.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medellin",
+   "nav": "Medellín",
+   "title": "Medellín",
+   "image": {
+    "kind": "photo",
+    "src": "img/medellin-centre.jpg",
+    "alt": "Aerial view of central Medellín with hills behind",
+    "caption": "The centre of Medellín from the air.",
+    "author": "Juan Gómez",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centro_de_Medell%C3%ADn_en_dron_04.jpg"
+   },
+   "stories": [
+    {
+     "headline": "Light at the end of the eighteenth tunnel",
+     "body": "Workers have broken through the last of the 18 tunnels on the Toyo road, which will link Medellín with the Caribbean coast at Urabá. Tunnel 10, 402 metres long, lies between Giraldo and Santa Fe de Antioquia and was begun in May. The second section of the project is 87% complete and its civil works should end in the first quarter of 2027; the road is due to open in the second half of the year. The trip to Urabá would then take about four hours.",
+     "sources": [
+      {
+       "name": "El Colombiano",
+       "url": "https://www.elcolombiano.com/antioquia/cale-tunel-10-del-toyo-nueva-via-al-mar-EE45367425"
+      }
+     ]
+    },
+    {
+     "headline": "The city does its sums",
+     "body": "Mayor Federico Gutiérrez closed the year with a video of results. The city counts 1,800 public works, with investment of 8trn pesos. By its figures, school drop-out fell from 5.4% in 2023 to 1.9% in 2026, and murders by 25% up to December 11th. Much is still to come: new metro trains are expected between July and December, nine large schools are being built and the cable car to San Antonio de Prado will cost over 1.3trn. The numbers are the administration's own.",
+     "sources": [
+      {
+       "name": "Minuto30",
+       "url": "https://www.minuto30.com/asi-cerro-medellin-el-ano-balance-fico-1800-obras/2467355/"
+      }
+     ]
+    },
+    {
+     "headline": "Fortune favours the yellow",
+     "body": "Many Colombians greet the new year in yellow underwear, for luck, and in Medellín the superstition is good business. Fenalco, the shopkeepers' guild, expected sales of over 250,000 garments this season, up from 215,000 in 2025. Solo Kukos, a local chain whose parent company began in a garage some 52 years ago, sold about 75,000 pieces in 2010 and hoped to pass 250,000 this time. Boxers and full briefs make up 70% of demand. Prices start at 10,000 pesos in the chains and 2,000 on the street.",
+     "sources": [
+      {
+       "name": "Telemedellín",
+       "url": "https://telemedellin.tv/aguero-fin-ano-dispara-venta-cucos-amarillos-med/"
+      },
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/empresas/de-75-000-a-250-000-unidades-al-ano-asi-ha-crecido-el-negocio-de-los-calzones-amarillos-4555981"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "colombia",
+   "nav": "Colombia",
+   "title": "Colombia",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-colombia.jpg",
+    "alt": "Bar chart: 1.75m pesos in 2026 and 1.92m in 2027",
+    "caption": "Colombia's monthly minimum wage, in millions of pesos.",
+    "author": "La República",
+    "licence": "",
+    "page": "https://www.larepublica.co/economia/precios-y-tarifas-que-suben-desde-el-1-de-enero-con-el-alza-del-minimo-y-la-ley-de-rescate-4556700"
+   },
+   "stories": [
+    {
+     "headline": "What costs more from today",
+     "body": "Colombia's minimum wage rises by 10.1% to 1.92m pesos a month, and much else climbs with it: at least 50 public fees are tied to it. Anif, a think-tank, expects inflation in services to go from 5.7% to 7.3%. The Economic Rescue Law adds its share. The tax on most cars goes up from 8% to 10%, and on those worth $30,000 or more, from 16% to 18%. Sugary drinks will pay up to 72 pesos per 100ml. Higher levies on beer begin in May, and on cigarettes in July.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/economia/precios-y-tarifas-que-suben-desde-el-1-de-enero-con-el-alza-del-minimo-y-la-ley-de-rescate-4556700"
+      }
+     ]
+    },
+    {
+     "headline": "The war from above",
+     "body": "Explosives dropped by a drone killed two soldiers in north-eastern Antioquia. President Abelardo de la Espriella blamed a faction of FARC dissidents led by alias Calarcá and ordered an “intensified offensive”. A day earlier three soldiers had died in similar attacks that the authorities attribute to the ELN. Drones have changed the conflict: of 46 soldiers killed between August 7th and December 23rd, half died this way, according to military figures. The Ideas for Peace Foundation, a think-tank, counted more than 400 such attacks in 2026.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack"
+      }
+     ]
+    },
+    {
+     "headline": "Cartagena's airport gets room to grow",
+     "body": "Colombia's environmental licensing agency has cleared the expansion of Rafael Núñez airport in Cartagena. The plans include a taxiway alongside the runway, a larger apron, a new fuel system and a northern pier with five aircraft positions and three boarding bridges. Because the works will affect mangroves near the Ciénaga de la Virgen, a coastal lagoon, the operator must offset the damage with 78.5 hectares elsewhere and plant 4,464 trees and other plants, then look after them for three years. The permit took 18 months, 11 of them on hold.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/economia/la-anla-dio-luz-verde-a-la-ampliacion-del-aeropuerto-rafael-nunez-de-cartagena-4556551"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "nav": "Politics",
+   "title": "Colombian politics",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-politics.jpg",
+    "alt": "Map marking Colombia, and Cuba, Nicaragua and Iran in red",
+    "caption": "Countries with which Colombia has broken relations under the current government.",
+    "author": "El Espectador",
+    "licence": "",
+    "page": "https://www.elespectador.com/politica/de-la-espriella-dio-un-timonazo-en-politica-exterior-rompio-relaciones-y-reforzo-alianzas/"
+   },
+   "stories": [
+    {
+     "headline": "A recall for presidents starts collecting names",
+     "body": "Colombia's election authority has registered a committee that wants voters to be able to remove a president mid-term, as they already can mayors and governors. It has six months to gather 2,096,960 signatures; then Congress would have to change the constitution. A recall could be held once per term, after the second year, if backed by signatures equal to 30% of the president's vote. The spokeswoman, Angélica Monsalve, has been in custody since December 9th over a Venezuelan extradition request in a fraud case. She denies the charges.",
+     "sources": [
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/registraduria-aprobo-recoleccion-de-firmas-para-proyecto-de-revocatoria-presidencial/"
+      }
+     ]
+    },
+    {
+     "headline": "Musical chairs for the ministries",
+     "body": "The government is studying which ministries to merge, El Espectador reports. One idea would join education with science, another culture with sport. A draft from October goes further: a ministry of the presidency and democracy, and another for social development that would absorb the family-welfare institute and the anti-poverty agency. The Economic Rescue Law lets the president merge, split or abolish ministries for six months, with a committee of Congress looking on. The opposition says bodies such as the SENA, which trains workers, are at risk.",
+     "sources": [
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/de-la-espriella-fusionara-ministerios-estas-facultades-extraordinarias-se-lo-permiten/"
+      }
+     ]
+    },
+    {
+     "headline": "Five months, three break-ups",
+     "body": "In five months President De la Espriella has redrawn Colombia's foreign policy, El Espectador notes in a year-end review. The country has broken relations with Cuba, Iran and Nicaragua, backs Donald Trump's international policy in full and has opened an embassy in Jerusalem. He has also drawn closer to like-minded governments in the region. His foreign minister, Omar Bula, repeated on Thursday that “Cuba deserves its freedom”. Even so, he said, Colombia's consulate in Havana is working normally.",
+     "sources": [
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/de-la-espriella-dio-un-timonazo-en-politica-exterior-rompio-relaciones-y-reforzo-alianzas/"
+      },
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/cuba-merece-su-libertad-canciller-bula-ratifica-postura-tras-acciones-de-estados-unidos/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "latam",
+   "nav": "Latin America",
+   "title": "Latin America",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-latam.jpg",
+    "alt": "Bar chart: 69,000 hectares affected, of which 40,000 lost",
+    "caption": "Farmland hit by floods on Ecuador's coast, in hectares.",
+    "author": "La República",
+    "licence": "",
+    "page": "https://www.larepublica.co/globoeconomia/el-nino-arrasa-40-000-hectareas-de-cultivos-de-cacao-arroz-y-maiz-ecuatorianos-4556770"
+   },
+   "stories": [
+    {
+     "headline": "Panama: ten more years, from a distance",
+     "body": "Ricardo Martinelli, Panama's president from 2009 to 2014, has been sentenced to ten years in prison and fined $11.2m for laundering bribes from Odebrecht, a Brazilian builder. Ten others were convicted, four of them former ministers. The case covers about $59m paid to win public contracts. He is unlikely to see a cell soon: he took asylum in Colombia in 2025, with an earlier ten-year sentence already on his record. He says he is innocent. Juan Carlos Varela, who governed after him, awaits a separate trial.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering"
+      }
+     ]
+    },
+    {
+     "headline": "Mexico: a tanker of goodwill for Havana",
+     "body": "Claudia Sheinbaum, Mexico's president, wants to resume oil shipments to Cuba as humanitarian aid, despite the risk of American tariffs or sanctions. Mexico stopped them in January, after Donald Trump threatened the island's suppliers. Monday's air strike on Havana has made the matter more urgent. Pemex, the state oil firm, sent Cuba about 18m barrels between mid-2023 and January 2026. Ms Sheinbaum says she has raised the subject with Mr Trump by phone. An expert at the University of Texas says Mexico could deliver within five days.",
+     "sources": [
+      {
+       "name": "La República, with Bloomberg",
+       "url": "https://www.larepublica.co/globoeconomia/sheinbaum-busca-enviar-petroleo-a-cuba-pese-a-riesgo-de-sanciones-de-ee-uu-4556854"
+      }
+     ]
+    },
+    {
+     "headline": "Brazil: the Amazon's guardian is left out",
+     "body": "Luiz Inácio Lula da Silva has named the cabinet for his new term, which begins on January 5th, without Marina Silva, the minister who led the fight against deforestation in the Amazon. Lula said she was too tired to serve; she rejected that on social media. Farming and energy interests had opposed her return. Her successor is Jorge Viana, a forestry engineer and former governor of Acre, an Amazonian state. Some observers see an overture to business from a president who faces a hostile, right-wing Congress.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet"
+      }
+     ]
+    },
+    {
+     "headline": "Ecuador: El Niño takes the cocoa",
+     "body": "Rains and floods linked to El Niño have killed 111 people in Ecuador and affected more than 384,000. On the coast 69,000 hectares of crops have been hit and 40,000 of them lost, the farm ministry says. Cocoa, a leading export, will suffer: the exporters' association expects output to fall by 24% in 2027, to about 500,000 tonnes. Some 30,000 rice-growing families have been hurt, and mango growers picked only 30% of what they had planned. The government has promised pumps, supplies and fresh credit.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/globoeconomia/el-nino-arrasa-40-000-hectareas-de-cultivos-de-cacao-arroz-y-maiz-ecuatorianos-4556770"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "nav": "China",
+   "title": "China",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-01-china.jpg",
+    "alt": "Bar chart: 10% before and 5% from 2027",
+    "caption": "China's import duty on olive oil and whisky, in per cent.",
+    "author": "China Briefing",
+    "licence": "",
+    "page": "https://www.china-briefing.com/news/china-adjusts-2027-tariff-schedule/"
+   },
+   "stories": [
+    {
+     "headline": "Xi looks ahead to a year of anniversaries",
+     "body": "In his new-year message Xi Jinping said China's economy would reach about 148trn yuan in 2026 and that its new five-year plan was off to a good start. He praised artificial intelligence, robots and new medicines as the country's latest calling cards, and promised progress on jobs, schools and care for the old and the young. He hoped that more people in Taiwan would join the cause of “reunification”. The year ahead is heavy with symbolism: the Communist Party holds its 21st congress and the army turns 100.",
+     "sources": [
+      {
+       "name": "People's Daily",
+       "url": "https://en.people.cn/n3/2026/1231/c90000-20535493.html"
+      }
+     ]
+    },
+    {
+     "headline": "America shuts the garage door",
+     "body": "Mr Trump has signed a law that in effect keeps Chinese cars out of the United States for 15 years. It targets the technology, not just the place of assembly: a car built elsewhere is barred if its software or connected hardware comes from China, Russia, Iran or North Korea. Firms more than 25% Chinese-owned cannot sell vehicles there, a limit that tightens to 20% in 2030. The House approved it by 405 votes to seven. Supporters cite the risk of spying; China's foreign ministry calls it protectionism.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears"
+      }
+     ]
+    },
+    {
+     "headline": "Cheaper oil for the salad, and for the evening",
+     "body": "China's new tariff schedule takes effect today. For 936 kinds of goods, duties will be lower than the standard rate, often to secure what local industry and hospitals need: some medicines fall to zero, as do niobium alloys used in steel. Consumers gain too. The duty on olive oil halves to 5% after a deal with the European Union, and that on whisky does the same after one with Britain. Nineteen products lose their discount, among them some salmon and tuna. Zero tariffs continue for the poorest countries.",
+     "sources": [
+      {
+       "name": "China Briefing",
+       "url": "https://www.china-briefing.com/news/china-adjusts-2027-tariff-schedule/"
+      }
+     ]
+    }
+   ],
+   "concept": {
+    "title": "How China works: the hukou",
+    "body": "Every Chinese citizen has a hukou, a household registration tied to a place, often that of birth. It grew out of the planned economy, when the state used it to ration grain and assign workers. It still decides where people can easily use public schools, clinics and housing. About 357m people live away from the place on their papers; in Dongguan, a factory city, they are two-thirds of residents. Reforms since 2014 made it easier to change registration. In May 2026 the government went further and told cities to offer basic services by residence, starting with school places for migrants' children. It set no timetable and did not say who pays, so much depends on each city.",
+    "source": {
+     "name": "MERICS",
+     "url": "https://merics.org/en/comment/hukou-reform-historic-shift-china-creates-huge-challenge-its-cities"
+    }
+   }
+  }
+ ]
+}
