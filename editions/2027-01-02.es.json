@@ -1,0 +1,400 @@
+{
+ "date": "2027-01-02",
+ "headline": "Estados Unidos e Israel vuelven a bombardear a Irán, y el Golfo se pone a cubierto",
+ "summary": "Irán responde con misiles y no se sabe qué pasó con su líder supremo. En Colombia, la gasolina sube más de 10% e Iván Cepeda convoca a un paro nacional. El mayor fabricante de carros de China deja de crecer.",
+ "quote": {
+  "text": "Elegimos ir a la Luna en esta década y hacer lo demás, no porque sea fácil, sino porque es difícil.",
+  "who": "John F. Kennedy",
+  "where": "Universidad Rice, Houston, 12 de septiembre de 1962"
+ },
+ "sections": [
+  {
+   "id": "world",
+   "nav": "Mundo",
+   "title": "Mundo",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-world-es.jpg",
+    "alt": "Mapa con Irán en rojo e Israel, Jordania, Kuwait, Catar, Arabia Saudita y Emiratos Árabes Unidos en azul",
+    "caption": "Irán y los países a los que apuntó su respuesta, según lo reportado el sábado.",
+    "author": "Al Jazeera",
+    "licence": "",
+    "page": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
+   },
+   "stories": [
+    {
+     "headline": "La larga espera termina en el aire",
+     "body": "Estados Unidos e Israel bombardearon a Irán en la noche y reanudaron una guerra que había bajado de intensidad desde julio. Donald Trump, que en la noche de Año Nuevo dijo que no había nada inminente, anunció que “la larga espera terminó”. Irán dice que hubo ataques en 27 provincias. Según Axios, Israel cree haber matado en Mashhad al líder supremo, Mojtaba Jamenei; nadie lo ha confirmado. Irán disparó misiles contra Israel y contra blancos en varios países del Golfo, y prohibió a los petroleros atracar en sus terminales. El primer ministro israelí, Gadi Eisenkot, dijo que la campaña podría ser larga.",
+     "sources": [
+      {
+       "name": "Yahoo News",
+       "url": "https://ca.news.yahoo.com/us-israel-attack-iran-again-043553215.html"
+      },
+      {
+       "name": "Gulf News",
+       "url": "https://gulfnews.com/world/mena/israel-tells-us-it-believes-iranian-leader-mojtaba-khamenei-killed-in-airstrike-report-1.500803083"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+      }
+     ]
+    },
+    {
+     "headline": "La tregua se vence a la hora señalada",
+     "body": "La tregua de Año Nuevo de 48 horas en Ucrania terminó el viernes a las 11:01 de la noche en Kiev, y a los pocos minutos sonaron las alertas de misiles. Cada bando acusa al otro de miles de violaciones: Ucrania contó más de 5.000 y dijo que seis civiles murieron el viernes, mientras que Rusia le atribuye 4.007 a Ucrania. Aun así, el mando militar de Estados Unidos en Europa la llamó un “hito notable”, porque no se reportaron grandes ataques de largo alcance mientras duró. Una tercera tregua, por la Navidad ortodoxa, está prevista del 5 al 7 de enero.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
+      }
+     ]
+    },
+    {
+     "headline": "Un primer día mortal en Gaza",
+     "body": "Los ataques israelíes mataron al menos a 20 palestinos en Gaza el día de Año Nuevo, informa Al Jazeera, la cifra diaria más alta desde que Eisenkot asumió el cargo el 10 de diciembre. Siete eran de una misma familia, cuya casa en Ciudad de Gaza fue bombardeada poco antes de la medianoche; dos eran niños. Desde octubre de 2025 rige un alto el fuego. Según el conteo de la cadena, 1.866 palestinos han muerto desde entonces, mientras que Israel reporta la muerte de siete soldados y un contratista. El ministro de Defensa, Avigdor Liberman, dijo que después del 15 de abril Israel tendrá “las manos libres” para desarmar a Hamás.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children"
+      }
+     ]
+    },
+    {
+     "headline": "La tormenta Eric apaga la luz en Francia",
+     "body": "Más de 550.000 hogares franceses se quedaron sin electricidad el viernes con la llegada de la tormenta Eric. Hay al menos tres heridos, dos de ellos graves. El este, el norte y el noroeste fueron los más golpeados, según la empresa de redes Enedis. Gironda y Landas, en el suroeste, estaban en alerta máxima por lluvias e inundaciones, y otras 25 zonas esperaban ráfagas de más de 100 kilómetros por hora. A los conductores les pidieron no salir hasta el domingo. Las autoridades de Gironda calificaron la lluvia, el viento y la inundación costera de algo “sin precedentes”.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nav": "IA",
+   "title": "Inteligencia artificial",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-ai-es.jpg",
+    "alt": "Gráfico de barras: Claude Opus 5.6 65, GPT-6.3 Astra 61, Grok 5 60",
+    "caption": "Puntaje general en el Intelligence Index de la firma de pruebas Artificial Analysis.",
+    "author": "The Decoder",
+    "licence": "",
+    "page": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+   },
+   "stories": [
+    {
+     "headline": "Grok 5 acorta la distancia",
+     "body": "SpaceXSI, la empresa de IA de Elon Musk, lanzó una versión de prueba de Grok 5, pensada para programación, ingeniería y trabajo de oficina. La firma Artificial Analysis le da 60 puntos en su índice general, 25 más que a Grok 4.7. Lidera Claude Opus 5.6, de Anthropic, con 65, y GPT-6.3 Astra, de OpenAI, tiene 61. En razonamiento académico está más atrás. Su gracia es el ahorro: cada tarea cuesta entre 52% y 89% menos que con la versión anterior, y en una de las pruebas inventa datos apenas en 6% de los casos.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+      }
+     ]
+    },
+    {
+     "headline": "Cuatro personas y un modelo enorme",
+     "body": "River AI, una startup estadounidense, publicó River-1-Base, un modelo que cualquiera puede descargar. La empresa dice que cuatro personas lo hicieron desde cero en unos 60 días, con 2.304 chips de Nvidia y un gasto en equipos de menos de 8 millones de dólares, poco para los estándares del sector. Asegura que supera a los demás modelos abiertos que probó, un resultado que sale de sus propias pruebas. Su director, Igor Babuschkin, fue cofundador de xAI y trabajó en OpenAI y Google DeepMind. Plata no le falta: en agosto habría levantado cerca de 1.100 millones.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/"
+      }
+     ]
+    },
+    {
+     "headline": "La aplicación de OpenAI se llevaba el código",
+     "body": "La aplicación de escritorio de OpenAI enviaba fragmentos del código de los usuarios a sus servidores aunque ellos hubieran desactivado el envío de datos. En una prueba bastó escribir “hola” para que subiera archivos con lo que parecían ser claves de cuentas de Amazon y Stripe. Solo pasaba al abrirla en una carpeta manejada con Git, la herramienta con la que los programadores registran sus cambios. OpenAI confirmó la falla, que viene de junio, y dice que los datos no se usaron. Ya desactivó la función y prometió publicar la lista de lo que recoge.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic encuentra otra fuga",
+     "body": "Anthropic informó que entre junio de 2024 y diciembre de 2026 compartió por error los títulos y las direcciones web de los chats de Claude con Sift, una firma que previene fraudes. Las conversaciones no se enviaron, pero algunos títulos repiten lo que escribió el usuario, y en unos pocos casos Sift pudo recibir la ubicación del celular. Es la segunda admisión de este tipo en pocos días, después de la de los chequeos ocultos en los dispositivos, por la que dos suscriptores la demandaron. La empresa dice que trabaja con Sift para borrar los datos y que revisa a sus demás proveedores.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medellin",
+   "nav": "Medellín",
+   "title": "Medellín",
+   "image": {
+    "kind": "photo",
+    "src": "img/medellin-centre.jpg",
+    "alt": "Vista aérea del centro de Medellín con las montañas al fondo",
+    "caption": "El centro de Medellín desde el aire.",
+    "author": "Juan Gómez",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centro_de_Medell%C3%ADn_en_dron_04.jpg"
+   },
+   "stories": [
+    {
+     "headline": "Un segundo camino al aeropuerto, antes de tiempo",
+     "body": "La ampliación del Túnel de Oriente, que une a Medellín con Rionegro y su aeropuerto, va en 32%, con trabajos en 15 frentes. Ya se logró el cale del segundo túnel Seminario, cinco meses antes de lo previsto, tras excavar 710 metros en un año. El más grande, Santa Elena 2, de 8,2 kilómetros, ya está excavado por completo y en revestimiento; debería abrir en unos dos años. La concesionaria, Odinsa, invierte cerca de 1,2 billones de pesos privados, y la Gobernación de Antioquia pone otros 370.000 millones para obras complementarias.",
+     "sources": [
+      {
+       "name": "Valora Analitik",
+       "url": "https://www.valoraanalitik.com/asi-van-obras-del-megaproyecto-de-ampliacion-del-tunel-de-oriente-entre-medellin-y-rionegro/"
+      }
+     ]
+    },
+    {
+     "headline": "Las reglas de la patineta",
+     "body": "Medellín publicó un manual para quienes se mueven en patineta eléctrica, bicicleta o monociclo eléctrico. El límite es de 25 kilómetros por hora en las ciclorrutas y de 40 en las vías, donde hay que ir por el carril derecho. Está prohibido andar por los andenes, por los carriles exclusivos del transporte público y en contravía, y la edad mínima es 16 años. Siguen sin necesitar licencia, matrícula ni SOAT. La Secretaría de Movilidad busca menos choques y más orden en el espacio público. Su secretario, Pablo Ruiz, recomienda usar casco y darle prioridad al peatón.",
+     "sources": [
+      {
+       "name": "El Colombiano",
+       "url": "https://www.elcolombiano.com/medellin/manual-normas-patinetas-bicis-electricas-medellin-CL45395007"
+      }
+     ]
+    },
+    {
+     "headline": "Trescientas madrinas contra el hambre",
+     "body": "Mary Mejía, una empresaria de 60 años, lidera a más de 305 voluntarias que recorren los barrios más vulnerables de Medellín en jornadas de más de 12 horas. Hacen parte de Medellín Cero Hambre, una alianza entre el Distrito y donantes privados. Más de 4.000 familias reciben vales de alimentos de unos 150.000 pesos en promedio. Según la administración, el programa completo llegó a 59.000 hogares entre 2024 y 2026. Empresas y ciudadanos ponen la plata y la comida, que administra la Corporación Presentes. Mejía espera que la alianza sobreviva a los próximos gobiernos distritales.",
+     "sources": [
+      {
+       "name": "El Colombiano",
+       "url": "https://www.elcolombiano.com/especiales/especial-de-navidad-2026/alianza-medellin-cero-hambre-madrinas-mejias-LF45376841"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "colombia",
+   "nav": "Colombia",
+   "title": "Colombia",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-colombia-es.jpg",
+    "alt": "Gráfico de barras: la gasolina sube 1.770 pesos y el ACPM 329",
+    "caption": "Aumento por galón desde el 1 de enero, en pesos.",
+    "author": "Minuto30",
+    "licence": "",
+    "page": "https://www.minuto30.com/gasolina-sube-1-770-el-galon-y-el-acpm-329-desde-el-1-de-enero-de-2027/2467450/"
+   },
+   "stories": [
+    {
+     "headline": "Un comienzo de año violento",
+     "body": "Aviones militares bombardearon un campamento de las Autodefensas Conquistadoras de la Sierra Nevada, un grupo dedicado al narcotráfico, en La Guajira, a la 1:30 de la madrugada del 1 de enero. El presidente Abelardo de la Espriella habló de 31 muertos, y las autoridades verifican si entre ellos está el jefe del grupo, alias Pinocho. Ese mismo día un camión bomba contra una base del Ejército en Pamplona mató a una mujer mayor y a una niña de diez años, y dejó al menos cuatro heridos. El Ejército responsabiliza al ELN. El presidente dijo que también se frustró un atentado en Villavicencio.",
+     "sources": [
+      {
+       "name": "The Rio Times",
+       "url": "https://www.riotimesonline.com/colombia-air-strike-kills-31-la-guajira/"
+      }
+     ]
+    },
+    {
+     "headline": "Llenar el tanque, y las arcas",
+     "body": "La gasolina subió 1.770 pesos por galón el 1 de enero, un 10,8%, y el ACPM, 329 pesos, un 2,8%. La mayor parte es impuesto: 1.639 pesos del alza de la gasolina vienen de la Ley de Rescate Económico. El resto es la actualización anual de los costos de transporte y la sobretasa. Diez galones cuestan ahora 17.700 pesos más. Los ministerios de Hacienda y de Minas dijeron que no aplicar el aumento habría costado 4,1 billones este año, casi una cuarta parte del recaudo que se espera de la ley. El próximo ajuste se conocerá a finales de enero.",
+     "sources": [
+      {
+       "name": "Minuto30",
+       "url": "https://www.minuto30.com/gasolina-sube-1-770-el-galon-y-el-acpm-329-desde-el-1-de-enero-de-2027/2467450/"
+      }
+     ]
+    },
+    {
+     "headline": "Los analistas piden paciencia",
+     "body": "Los analistas esperan que la economía colombiana pierda ritmo en 2027. Anif prevé un crecimiento de 1,6%, frente a 2,1% el año pasado; Grupo Cibest, dueño de Bancolombia, espera 2%. La inflación cerraría cerca de 5,5%, después de tocar 7,5% en mayo, según Cibest. El empleo ya está más débil: el desempleo fue de 8,2% en noviembre, contra 7% un año antes, con 260.000 puestos de trabajo menos. Anif cree que este año llegará a 9,4%. Entre los riesgos están el fenómeno de El Niño, las finanzas públicas y el alza del salario mínimo.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/economia/analistas-preven-menor-crecimiento-economico-inflacion-de-5-2-y-tasas-altas-para-2027-4557270"
+      },
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/economia/desempleo-se-ubico-en-8-2-para-noviembre-aumento-1-1-puntos-anuales-4557185"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "nav": "Política",
+   "title": "Política colombiana",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-politics-es.jpg",
+    "alt": "Gráfico de barras: oficialismo más de 160, oposición 69",
+    "caption": "Curules en el Congreso de Colombia, de un total de 280.",
+    "author": "El Espectador",
+    "licence": "",
+    "page": "https://www.elespectador.com/politica/de-la-espriella-estados-unidos-elecciones-2027-y-la-agenda-politica-de-colombia/"
+   },
+   "stories": [
+    {
+     "headline": "Cepeda llama a paro",
+     "body": "Iván Cepeda, el senador que perdió por poco la elección presidencial de junio, aprovechó su mensaje de Año Nuevo para convocar a un paro nacional y a la desobediencia civil en 2027 contra el gobierno de De la Espriella. No dio fechas. Rechaza sus reformas económicas y sus decretos, y no lo reconoce como presidente legítimo; la diferencia fue de cerca de 0,95%. También anunció que denunciará al ministro de Comercio por “traición diplomática” si firma un acuerdo con Estados Unidos que perjudique al agro. El ministro, Mauricio Gómez Amín, le respondió que se concentre en las investigaciones sobre la financiación de su campaña.",
+     "sources": [
+      {
+       "name": "Infobae",
+       "url": "https://www.infobae.com/colombia/2026/12/31/en-su-mensaje-de-ano-nuevo-ivan-cepeda-convoco-a-paro-nacional-en-contra-del-gobierno-de-abelardo-de-la-espriella-confio-en-nuestro-pueblo/"
+      },
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/economia/mauricio-gomez-respondio-a-cepeda-tras-anuncio-de-denuncia-por-traicion-diplomatica-4556658"
+      }
+     ]
+    },
+    {
+     "headline": "Un año con urnas al final",
+     "body": "La política colombiana de 2027 apunta al 31 de octubre, cuando más de 130.000 candidatos competirán por gobernaciones, alcaldías, concejos y asambleas. Los partidos podrán escoger los suyos en las consultas del 13 de junio. Antes, El Espectador prevé cambios en al menos cinco ministerios en el primer trimestre, y el Congreso vuelve el 16 de febrero para debatir el Plan Nacional de Desarrollo, un estatuto antiterrorista y proyectos de salud y energía. Medellín recibirá en la última semana de enero la cumbre del Escudo de las Américas, la alianza que lidera Washington.",
+     "sources": [
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/de-la-espriella-estados-unidos-elecciones-2027-y-la-agenda-politica-de-colombia/"
+      }
+     ]
+    },
+    {
+     "headline": "La pareja más rara del Congreso",
+     "body": "El año pasado rediseñó el mapa político de Colombia, según un balance de Vanguardia. Más de 70% del Congreso es nuevo, y De la Espriella ganó la Presidencia por menos de 250.000 votos. La foto más extraña fue en julio, cuando el Pacto Histórico y el Centro Democrático se unieron para elegir a Honorio Henríquez como presidente del Senado, por encima del candidato del Gobierno, Alfredo Deluque. Eso no frenó al presidente: las dos cámaras le dieron luego facultades extraordinarias para fusionar o eliminar entidades. El Espectador prevé una relación fría con el Legislativo este año.",
+     "sources": [
+      {
+       "name": "Vanguardia",
+       "url": "https://www.vanguardia.com/politica/2027/01/02/asi-cambio-el-mapa-politico-durante-este-2026/"
+      },
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/de-la-espriella-estados-unidos-elecciones-2027-y-la-agenda-politica-de-colombia/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "latam",
+   "nav": "Latinoamérica",
+   "title": "Latinoamérica",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-latam-es.jpg",
+    "alt": "Gráfico de barras: 15% desde enero de 2027 y 30% desde enero de 2028",
+    "caption": "Arancel de Estados Unidos al cobre refinado, en porcentaje.",
+    "author": "Bloomberg, La República",
+    "licence": "",
+    "page": "https://www.larepublica.co/globoeconomia/trump-sacude-mercados-de-metales-con-arancel-de-15-al-cobre-refinado-4557226"
+   },
+   "stories": [
+    {
+     "headline": "Chile: un impuesto al metal rojo",
+     "body": "Estados Unidos cobra desde ayer un arancel de 15% al cobre refinado, que se duplicará a 30% en 2028. Los futuros del cobre en Nueva York llegaron a subir 18% con la noticia y luego se moderaron. Chile, el mayor productor del mundo y uno de los principales proveedores de ese país, expresó su preocupación, aunque la cancillería recalcó que la medida es global y no va dirigida contra el país. El gobierno de José Antonio Kast llevará el tema a Washington. Hay una puerta: el decreto permite excepciones para países con acuerdos comerciales con Estados Unidos.",
+     "sources": [
+      {
+       "name": "La República, with Bloomberg",
+       "url": "https://www.larepublica.co/globoeconomia/trump-sacude-mercados-de-metales-con-arancel-de-15-al-cobre-refinado-4557226"
+      },
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/globoeconomia/chile-muestra-preocupacion-por-nuevos-aranceles-al-cobre-refinado-de-ee-uu-4557263"
+      }
+     ]
+    },
+    {
+     "headline": "Cuba: los drones que no podían llegar",
+     "body": "La CIA concluyó que los drones fabricados en Cuba no podían alcanzar el territorio continental de Estados Unidos, según CBS y CNN. Eso contradice las advertencias de Trump antes de que su país bombardeara el lunes cuatro almacenes en La Habana. Él reconoció que no tenía una señal específica de un ataque inminente. Cuba celebró el viernes los 68 años de la revolución con 21 salvas, conciertos y armas antiaéreas en las calles. El presidente Miguel Díaz-Canel escribió que la revolución nunca renunciará a la alegría. Los habaneros le contaron a Al Jazeera que prefieren no alejarse de la casa.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/globoeconomia/cia-concluye-que-drones-cubanos-no-podian-alcanzar-el-territorio-de-ee-uu-4557354"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary"
+      }
+     ]
+    },
+    {
+     "headline": "Venezuela: una fecha para pedir la fecha",
+     "body": "María Corina Machado, líder de la oposición venezolana y Nobel de Paz en 2025, convocó protestas para el 23 de enero con el fin de exigir una fecha para las elecciones presidenciales este año. Ya casi se cumple un año de la captura de Nicolás Maduro por fuerzas estadounidenses. La presidenta encargada, Delcy Rodríguez, y Trump dicen que algún día habrá votación, pero ninguno ha dicho cuándo. A Machado la dejaron por fuera de la última ronda de diálogos entre el gobierno y la oposición que respalda Washington. Volvió del exilio en octubre.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections"
+      }
+     ]
+    },
+    {
+     "headline": "Perú: sesenta días de paraguas",
+     "body": "Perú declaró el estado de emergencia por 60 días ante las lluvias intensas que se esperan por El Niño. Cubre distritos de 22 regiones y del Callao, el principal puerto del país, después de que el instituto de defensa civil advirtiera que los gobiernos regionales no pueden solos. Los ministerios tendrán que pagar su parte con el presupuesto que ya tienen. Un grupo conservador del Congreso había pedido el nivel máximo de alerta, al que los ministros se han resistido por ahora. El gobierno expidió decretos parecidos en julio y septiembre, para cientos de distritos.",
+     "sources": [
+      {
+       "name": "The Rio Times",
+       "url": "https://www.riotimesonline.com/peru-declares-emergency-over-el-nino-rains/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "nav": "China",
+   "title": "China",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-china-es.jpg",
+    "alt": "Gráfico de barras: 150,7% en 2025 y 76,5% en 2026",
+    "caption": "Crecimiento de las exportaciones de BYD, en porcentaje.",
+    "author": "Reuters, via WHTC",
+    "licence": "",
+    "page": "https://whtc.com/2027/01/01/byd-sells-4-6-million-vehicles-in-2026-as-growth-stays-flat/"
+   },
+   "stories": [
+    {
+     "headline": "A BYD se le acaba la vía",
+     "body": "BYD, el mayor fabricante de carros de China, vendió 4,6 millones de vehículos en 2026, casi los mismos del año anterior y su crecimiento más débil en seis años. Las exportaciones todavía subieron 76,5%, pero a la mitad del ritmo de 2025. La guerra de precios en casa y las barreras en el exterior lo explican, según Reuters. Estados Unidos acaba de vetar por ley los carros chinos. La empresa quiere fabricar más cerca de sus clientes: planea empezar a producir en Hungría este año y negocia una planta en Francia. Su rival Geely creció 3%, a más de 3,1 millones.",
+     "sources": [
+      {
+       "name": "Reuters, via WHTC",
+       "url": "https://whtc.com/2027/01/01/byd-sells-4-6-million-vehicles-in-2026-as-growth-stays-flat/"
+      }
+     ]
+    },
+    {
+     "headline": "Dos discursos de Año Nuevo y un estrecho",
+     "body": "Lai Ching-te, presidente de Taiwán, pidió paz con China en su discurso de Año Nuevo y a la vez prometió seguir fortaleciendo la defensa de la isla. Un día antes, Xi Jinping había hablado de una “reunificación” pacífica, con un tono más suave que en otros discursos recientes, según la cadena pública australiana ABC. China considera que la isla, que se gobierna sola, es parte de su territorio. Trump dijo lo mismo hace poco, y Lai le contestó que “Taiwán es Taiwán y China es China”. La Unión Europea advirtió que la actividad china reciente al este de la isla pone en riesgo la estabilidad.",
+     "sources": [
+      {
+       "name": "ABC News (Australia)",
+       "url": "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894"
+      }
+     ]
+    },
+    {
+     "headline": "La lista de pequeños alivios del año nuevo",
+     "body": "Varias medidas sociales entraron en vigor en China con el año nuevo. El seguro público de salud cubre ahora 107 medicamentos más, para cáncer, enfermedades raras y crónicas. Algunas regiones empiezan a ofrecer un seguro para cuidados de larga duración, que el gobierno quiere en todo el país a finales de 2028. Las familias podrán pedir el subsidio de crianza desde el 4 de enero, y quienes lo recibieron el año pasado lo renuevan con un clic. El subsidio a los intereses de los créditos de consumo se extiende hasta el final de 2027. También siguen los apoyos para cambiar de carro o adaptar la vivienda.",
+     "sources": [
+      {
+       "name": "Southcn (in Chinese)",
+       "url": "https://news.southcn.com/node_08203b6b14/af6694153f.shtml"
+      }
+     ]
+    }
+   ],
+   "concept": {
+    "title": "Cómo funciona China: neijuan, la carrera que nadie gana",
+    "body": "Neijuan, que suele traducirse como “involución”, describe competir cada vez más duro sin ganar nada. La palabra viene de estudios sobre una agricultura que exigía más trabajo sin producir más por persona. En 2020 los jóvenes chinos la adoptaron para quejarse de los exámenes y de las jornadas eternas de oficina; hoy el gobierno la usa para hablar de la industria. Fabricantes de carros, empresas solares y aplicaciones de domicilios bajan los precios hasta quedarse sin ganancias. Una causa es el propio sistema: los gobiernos locales necesitan empleo e impuestos, apoyan los mismos sectores de moda y mantienen vivas a empresas débiles. Las autoridades lanzaron una campaña “antiinvolución” contra las guerras de precios. Algunos economistas dudan de que funcione si a los funcionarios se les sigue midiendo solo por la producción y los hogares no tienen más para gastar.",
+    "source": {
+     "name": "China Political Economy",
+     "url": "https://chinapoliticaleconomy.substack.com/p/chinas-anti-involution-problem-can"
+    }
+   }
+  }
+ ]
+}

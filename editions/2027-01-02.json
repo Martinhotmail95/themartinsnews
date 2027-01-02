@@ -1,0 +1,400 @@
+{
+ "date": "2027-01-02",
+ "headline": "America and Israel bomb Iran again, and the Gulf takes cover",
+ "summary": "Iran answers with missiles, and the fate of its supreme leader is unknown. In Colombia petrol jumps by a tenth and Iván Cepeda calls a national strike. China's biggest carmaker stops growing.",
+ "quote": {
+  "text": "We choose to go to the moon in this decade and do the other things, not because they are easy, but because they are hard.",
+  "who": "John F. Kennedy",
+  "where": "Rice University, Houston, 12 September 1962"
+ },
+ "sections": [
+  {
+   "id": "world",
+   "nav": "World",
+   "title": "World",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-world.jpg",
+    "alt": "Map with Iran in red and Israel, Jordan, Kuwait, Qatar, Saudi Arabia and the United Arab Emirates in blue",
+    "caption": "Iran, and the countries where it aimed its reply, as reported on Saturday.",
+    "author": "Al Jazeera",
+    "licence": "",
+    "page": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
+   },
+   "stories": [
+    {
+     "headline": "The long wait ends in the air",
+     "body": "America and Israel bombed Iran overnight, resuming a war that had slowed since July. Donald Trump, who had said on New Year's Eve that nothing was imminent, declared that “the long wait is over”. Iran says 27 provinces were hit. American officials told Axios that Israel believes it killed the supreme leader, Mojtaba Khamenei, in Mashhad; nobody has confirmed it. Iran fired missiles at Israel and at targets in several Gulf states, and barred tankers from Gulf terminals. Gadi Eisenkot, Israel's prime minister, said the campaign could be long.",
+     "sources": [
+      {
+       "name": "Yahoo News",
+       "url": "https://ca.news.yahoo.com/us-israel-attack-iran-again-043553215.html"
+      },
+      {
+       "name": "Gulf News",
+       "url": "https://gulfnews.com/world/mena/israel-tells-us-it-believes-iranian-leader-mojtaba-khamenei-killed-in-airstrike-report-1.500803083"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+      }
+     ]
+    },
+    {
+     "headline": "The truce expires on schedule",
+     "body": "The 48-hour new-year truce in Ukraine ended at 11.01pm on Friday in Kyiv, and missile alerts sounded within minutes. Each side accuses the other of thousands of breaches: Ukraine counted more than 5,000 and said six civilians were killed on Friday, while Russia put Ukraine's at 4,007. Even so, America's European Command called it a “notable milestone”, since no big long-range strikes had been reported while it lasted. A third holiday truce, for Orthodox Christmas, is due from January 5th to 7th.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
+      }
+     ]
+    },
+    {
+     "headline": "A deadly first day in Gaza",
+     "body": "Israeli attacks killed at least 20 Palestinians in Gaza on New Year's Day, Al Jazeera reports, the highest daily toll since Mr Eisenkot took office on December 10th. Seven belonged to one family, whose house in Gaza City was shelled just before midnight; two were children. A ceasefire has been in force since October 2025. By the broadcaster's count 1,866 Palestinians have been killed since then, while Israel reports the deaths of seven soldiers and a contractor. Avigdor Liberman, its defence minister, said Israel would have “a free hand” to disarm Hamas after April 15th.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children"
+      }
+     ]
+    },
+    {
+     "headline": "Storm Eric turns off the lights in France",
+     "body": "More than 550,000 French households lost power as Storm Eric swept in on Friday. At least three people were injured, two of them seriously. The east, north and north-west suffered most, according to Enedis, the grid operator. Gironde and Landes, in the south-west, were under the highest alert for rain and floods, and 25 other areas were warned of gusts above 100kph. Drivers were told to stay at home until Sunday. Officials in Gironde called the rain, wind and coastal flooding “unprecedented”.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nav": "AI",
+   "title": "Artificial intelligence",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-ai.jpg",
+    "alt": "Bar chart: Claude Opus 5.6 65, GPT-6.3 Astra 61, Grok 5 60",
+    "caption": "Overall score in the Intelligence Index by Artificial Analysis, a testing firm.",
+    "author": "The Decoder",
+    "licence": "",
+    "page": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+   },
+   "stories": [
+    {
+     "headline": "Grok 5 closes the gap",
+     "body": "SpaceXSI, Elon Musk's AI company, has released a test version of Grok 5, aimed at programming, engineering and office work. Artificial Analysis, a testing firm, gives it 60 points in its general index, 25 more than Grok 4.7. Anthropic's Claude Opus 5.6 leads with 65 and OpenAI's GPT-6.3 Astra has 61. It trails further behind in academic reasoning. Its appeal is thrift: a task costs between 52% and 89% less than with the previous version, and it makes things up in only 6% of cases in one test.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+      }
+     ]
+    },
+    {
+     "headline": "Four people and a very large model",
+     "body": "River AI, an American startup, has published River-1-Base, a model that anyone can download. The company says four people built it from scratch in about 60 days, with 2,304 Nvidia chips and under $8m in hardware costs, a small sum by the industry's standards. It claims to beat every other open model it tested, a result that comes from its own trials. Igor Babuschkin, its boss, helped found xAI and worked at OpenAI and Google DeepMind. Money is not lacking: the firm reportedly raised about $1.1bn in August.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI's app took the code home",
+     "body": "OpenAI's desktop app was sending pieces of users' code to its servers even when they had turned off data sharing. In one test, typing “hi” was enough to upload files containing what looked like passwords for Amazon and Stripe accounts. It happened only when the app was opened in a folder managed with Git, a tool programmers use to track changes. OpenAI confirmed the fault, which it dates to June, and says the data was not used. It has switched the function off and promises to publish a list of what it collects.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic finds another leak",
+     "body": "Anthropic says it shared the titles and web addresses of users' Claude chats with Sift, a fraud-prevention firm, by mistake, from June 2024 to December 2026. The conversations themselves were not sent, but some titles repeat what users wrote, and in a few cases Sift may have received a phone's location. It is the second such admission in days, after one about hidden checks on users' devices, over which two subscribers are suing. Anthropic says it is working with Sift to delete the data and is reviewing its other suppliers.",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medellin",
+   "nav": "Medellín",
+   "title": "Medellín",
+   "image": {
+    "kind": "photo",
+    "src": "img/medellin-centre.jpg",
+    "alt": "Aerial view of central Medellín with hills behind",
+    "caption": "The centre of Medellín from the air.",
+    "author": "Juan Gómez",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centro_de_Medell%C3%ADn_en_dron_04.jpg"
+   },
+   "stories": [
+    {
+     "headline": "A second way to the airport, ahead of time",
+     "body": "The expansion of the Oriente tunnel, which links Medellín with Rionegro and its airport, is 32% complete, with work on 15 fronts. Miners have broken through the second Seminario tunnel five months early, after digging 710 metres in a year. The big one, the 8.2km Santa Elena 2, is fully excavated and is being lined; it should open in about two years. The concession-holder, Odinsa, is investing some 1.2trn pesos of private money, and the government of Antioquia adds 370bn for related works.",
+     "sources": [
+      {
+       "name": "Valora Analitik",
+       "url": "https://www.valoraanalitik.com/asi-van-obras-del-megaproyecto-de-ampliacion-del-tunel-de-oriente-entre-medellin-y-rionegro/"
+      }
+     ]
+    },
+    {
+     "headline": "The rules of the scooter",
+     "body": "Medellín has published a handbook for those who get about on electric scooters, bicycles and electric unicycles. The limit is 25kph on cycle lanes and 40kph on streets, where riders must keep to the right-hand lane. Pavements, bus lanes and riding against the traffic are forbidden, and the minimum age is 16. Riders still need no licence, registration or compulsory insurance. The mobility department wants fewer crashes and tidier pavements. Pablo Ruiz, who runs it, recommends a helmet and giving way to pedestrians.",
+     "sources": [
+      {
+       "name": "El Colombiano",
+       "url": "https://www.elcolombiano.com/medellin/manual-normas-patinetas-bicis-electricas-medellin-CL45395007"
+      }
+     ]
+    },
+    {
+     "headline": "Three hundred godmothers against hunger",
+     "body": "Mary Mejía, a businesswoman aged 60, leads more than 305 volunteers who spend days of 12 hours or more visiting Medellín's poorest neighbourhoods. They belong to Medellín Cero Hambre, an alliance between the city and private donors. Over 4,000 families receive food vouchers worth about 150,000 pesos on average. The city says the programme as a whole reached 59,000 households between 2024 and 2026. Firms and citizens give the money and food, which a non-profit body manages. Ms Mejía hopes it will outlast the current administration.",
+     "sources": [
+      {
+       "name": "El Colombiano",
+       "url": "https://www.elcolombiano.com/especiales/especial-de-navidad-2026/alianza-medellin-cero-hambre-madrinas-mejias-LF45376841"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "colombia",
+   "nav": "Colombia",
+   "title": "Colombia",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-colombia.jpg",
+    "alt": "Bar chart: petrol up 1,770 pesos, diesel up 329",
+    "caption": "Price increase per gallon from January 1st, in pesos.",
+    "author": "Minuto30",
+    "licence": "",
+    "page": "https://www.minuto30.com/gasolina-sube-1-770-el-galon-y-el-acpm-329-desde-el-1-de-enero-de-2027/2467450/"
+   },
+   "stories": [
+    {
+     "headline": "A violent start to the year",
+     "body": "Military aircraft bombed a camp of the Conquistadoras de la Sierra Nevada, a drug-trafficking group, in La Guajira at 1.30am on January 1st. President Abelardo de la Espriella put the dead at 31 and is checking whether the group's leader, alias Pinocho, is among them. The same day a truck bomb against an army base in Pamplona, near Venezuela, killed an elderly woman and a girl of ten and wounded at least four. The army blames the ELN. The president said that a further attack had been foiled in Villavicencio.",
+     "sources": [
+      {
+       "name": "The Rio Times",
+       "url": "https://www.riotimesonline.com/colombia-air-strike-kills-31-la-guajira/"
+      }
+     ]
+    },
+    {
+     "headline": "Filling the tank, and the treasury",
+     "body": "Petrol in Colombia rose by 1,770 pesos a gallon on January 1st, or 10.8%, and diesel by 329, or 2.8%. Most of it is tax: 1,639 pesos of the petrol increase comes from the Economic Rescue Law. The rest is the yearly update of transport costs and surcharges. Ten gallons now cost 17,700 pesos more. The finance and energy ministries said that holding prices down would have cost 4.1trn pesos this year, almost a quarter of what the law is meant to raise. The next adjustment will be announced in late January.",
+     "sources": [
+      {
+       "name": "Minuto30",
+       "url": "https://www.minuto30.com/gasolina-sube-1-770-el-galon-y-el-acpm-329-desde-el-1-de-enero-de-2027/2467450/"
+      }
+     ]
+    },
+    {
+     "headline": "The forecasters ask for patience",
+     "body": "Analysts expect Colombia's economy to lose pace in 2027. Anif, a think-tank, sees growth of 1.6%, down from 2.1% last year; Grupo Cibest, owner of Bancolombia, expects 2%. Inflation would end the year at about 5.5%, after touching 7.5% in May, by Cibest's estimate. The jobs market is already weaker: unemployment was 8.2% in November, against 7% a year before, with 260,000 fewer people in work. Anif expects it to reach 9.4%. The risks include El Niño, the public finances and the rise in the minimum wage.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/economia/analistas-preven-menor-crecimiento-economico-inflacion-de-5-2-y-tasas-altas-para-2027-4557270"
+      },
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/economia/desempleo-se-ubico-en-8-2-para-noviembre-aumento-1-1-puntos-anuales-4557185"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "nav": "Politics",
+   "title": "Colombian politics",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-politics.jpg",
+    "alt": "Bar chart: government's allies more than 160, opposition 69",
+    "caption": "Seats in Colombia's Congress, out of 280.",
+    "author": "El Espectador",
+    "licence": "",
+    "page": "https://www.elespectador.com/politica/de-la-espriella-estados-unidos-elecciones-2027-y-la-agenda-politica-de-colombia/"
+   },
+   "stories": [
+    {
+     "headline": "Cepeda calls the country out on strike",
+     "body": "Iván Cepeda, the senator who narrowly lost the presidential election in June, used his new-year message to call for a national strike and civil disobedience in 2027 against Mr De la Espriella's government. He gave no date. He rejects its economic reforms and decrees, and does not recognise the president as legitimate; the margin was about 0.95%. He also plans to sue the trade minister for “diplomatic treason” if he signs a trade deal with America that hurts farmers. The minister, Mauricio Gómez Amín, told him to concentrate on the inquiry into his campaign's finances.",
+     "sources": [
+      {
+       "name": "Infobae",
+       "url": "https://www.infobae.com/colombia/2026/12/31/en-su-mensaje-de-ano-nuevo-ivan-cepeda-convoco-a-paro-nacional-en-contra-del-gobierno-de-abelardo-de-la-espriella-confio-en-nuestro-pueblo/"
+      },
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/economia/mauricio-gomez-respondio-a-cepeda-tras-anuncio-de-denuncia-por-traicion-diplomatica-4556658"
+      }
+     ]
+    },
+    {
+     "headline": "A year with a ballot at the end",
+     "body": "Colombian politics in 2027 points to October 31st, when more than 130,000 candidates will compete for governorships, town halls and councils. Parties may choose theirs in primaries on June 13th. Before that, El Espectador expects changes in at least five ministries in the first quarter, and Congress returns on February 16th to debate the national development plan, an anti-terrorism statute and bills on health and energy. Medellín hosts a summit of the Shield of the Americas, an alliance led by Washington, in the last week of January.",
+     "sources": [
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/de-la-espriella-estados-unidos-elecciones-2027-y-la-agenda-politica-de-colombia/"
+      }
+     ]
+    },
+    {
+     "headline": "The odd couple of Congress",
+     "body": "Last year redrew Colombia's political map, notes Vanguardia, a newspaper. More than 70% of Congress is new, and Mr De la Espriella won the presidency by fewer than 250,000 votes. The strangest picture came in July, when the left-wing Pacto Histórico and the right-wing Centro Democrático joined forces to make Honorio Henríquez president of the Senate, beating the government's candidate, Alfredo Deluque. That did not stop the president: both chambers later gave him special powers to merge or abolish public bodies. El Espectador foresees cool relations with Congress this year.",
+     "sources": [
+      {
+       "name": "Vanguardia",
+       "url": "https://www.vanguardia.com/politica/2027/01/02/asi-cambio-el-mapa-politico-durante-este-2026/"
+      },
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/politica/de-la-espriella-estados-unidos-elecciones-2027-y-la-agenda-politica-de-colombia/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "latam",
+   "nav": "Latin America",
+   "title": "Latin America",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-latam.jpg",
+    "alt": "Bar chart: 15% from January 2027 and 30% from January 2028",
+    "caption": "American tariff on refined copper, in per cent.",
+    "author": "Bloomberg, La República",
+    "licence": "",
+    "page": "https://www.larepublica.co/globoeconomia/trump-sacude-mercados-de-metales-con-arancel-de-15-al-cobre-refinado-4557226"
+   },
+   "stories": [
+    {
+     "headline": "Chile: a tax on the red metal",
+     "body": "America now charges a 15% tariff on refined copper, which will double to 30% in 2028. Copper futures in New York jumped by as much as 18% on the news before easing. Chile, the world's largest producer and one of America's main suppliers, expressed concern, though its foreign ministry stressed that the measure is global and not aimed at the country. José Antonio Kast's government will take it up with Washington. There is a door: the decree allows exemptions for countries that have trade agreements with the United States.",
+     "sources": [
+      {
+       "name": "La República, with Bloomberg",
+       "url": "https://www.larepublica.co/globoeconomia/trump-sacude-mercados-de-metales-con-arancel-de-15-al-cobre-refinado-4557226"
+      },
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/globoeconomia/chile-muestra-preocupacion-por-nuevos-aranceles-al-cobre-refinado-de-ee-uu-4557263"
+      }
+     ]
+    },
+    {
+     "headline": "Cuba: the drones that could not arrive",
+     "body": "The CIA concluded that Cuban-made drones could not reach the mainland United States, CBS and CNN report. That contradicts Mr Trump's warnings before America bombed four warehouses in Havana on Monday. He has admitted that he had no specific sign of an imminent attack. Cuba marked the 68th anniversary of its revolution on Friday with a 21-gun salute, concerts and anti-aircraft guns in the streets. Its president, Miguel Díaz-Canel, wrote that the revolution “will never renounce joy”. Residents told Al Jazeera that they are staying close to home.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/globoeconomia/cia-concluye-que-drones-cubanos-no-podian-alcanzar-el-territorio-de-ee-uu-4557354"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary"
+      }
+     ]
+    },
+    {
+     "headline": "Venezuela: a date for the date",
+     "body": "María Corina Machado, Venezuela's opposition leader and winner of the 2025 Nobel peace prize, has called protests for January 23rd to demand a date for presidential elections this year. It is almost a year since American forces captured Nicolás Maduro. Delcy Rodríguez, the interim president, and Mr Trump both say that there will be a vote at some point, but neither has said when. Ms Machado was left out of the latest round of American-backed talks between the government and the opposition. She returned from exile in October.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections"
+      }
+     ]
+    },
+    {
+     "headline": "Peru: sixty days of umbrellas",
+     "body": "Peru has declared a 60-day state of emergency over the heavy rains that El Niño is expected to bring. It covers districts in 22 regions and in Callao, the country's main port, after the civil-defence institute warned that regional governments could not cope alone. Ministries must pay for their part out of their existing budgets. A conservative group in Congress had asked for the highest level of alert, which ministers have resisted so far. The government issued similar decrees in July and September, covering hundreds of districts.",
+     "sources": [
+      {
+       "name": "The Rio Times",
+       "url": "https://www.riotimesonline.com/peru-declares-emergency-over-el-nino-rains/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "nav": "China",
+   "title": "China",
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-china.jpg",
+    "alt": "Bar chart: 150.7% in 2025 and 76.5% in 2026",
+    "caption": "Growth in BYD's exports, in per cent.",
+    "author": "Reuters, via WHTC",
+    "licence": "",
+    "page": "https://whtc.com/2027/01/01/byd-sells-4-6-million-vehicles-in-2026-as-growth-stays-flat/"
+   },
+   "stories": [
+    {
+     "headline": "BYD runs out of road",
+     "body": "BYD, China's biggest carmaker, sold 4.6m vehicles in 2026, about as many as the year before and its weakest growth in six years. Exports still rose by 76.5%, but that was half the pace of 2025. A price war at home and barriers abroad are to blame, Reuters reports. America has just barred Chinese cars by law. The company wants to build closer to its buyers: it plans to start production in Hungary this year and is negotiating for a factory in France. Geely, a rival, grew by 3%, to over 3.1m.",
+     "sources": [
+      {
+       "name": "Reuters, via WHTC",
+       "url": "https://whtc.com/2027/01/01/byd-sells-4-6-million-vehicles-in-2026-as-growth-stays-flat/"
+      }
+     ]
+    },
+    {
+     "headline": "Two new-year speeches, one strait",
+     "body": "Lai Ching-te, Taiwan's president, used his new-year address to ask for peace with China while promising to keep building up the island's defences. A day earlier Xi Jinping had called for peaceful “reunification”, in a softer tone than in other recent speeches, according to ABC, Australia's public broadcaster. China regards the self-governed island as part of its territory. Mr Trump recently said the same, to which Mr Lai replied that “Taiwan is Taiwan, and China is China”. The European Union said that recent Chinese activity east of the island puts stability at risk.",
+     "sources": [
+      {
+       "name": "ABC News (Australia)",
+       "url": "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894"
+      }
+     ]
+    },
+    {
+     "headline": "A new year's list of small mercies",
+     "body": "Several social measures took effect in China with the new year. Public health insurance now covers 107 more drugs, for cancer, rare diseases and chronic conditions. Some regions are starting insurance for long-term care, which the government wants nationwide by the end of 2028. Families can apply for childcare subsidies from January 4th, and those who received them last year can renew with one click. Subsidised interest on consumer loans is extended to the end of 2027. All of it aims to ease household bills and encourage spending.",
+     "sources": [
+      {
+       "name": "Southcn (in Chinese)",
+       "url": "https://news.southcn.com/node_08203b6b14/af6694153f.shtml"
+      }
+     ]
+    }
+   ],
+   "concept": {
+    "title": "How China works: neijuan, or the race nobody wins",
+    "body": "Neijuan, usually translated as “involution”, describes competing ever harder for no gain. The word comes from studies of farming that demanded more work without producing more per person. In 2020 young Chinese adopted it to complain about exams and long office hours; now the government uses it about industry. Carmakers, solar firms and delivery apps cut prices until profits vanish. One cause is the system itself: local governments need jobs and tax revenue, back the same fashionable sectors and keep weak firms alive. Officials have launched an “anti-involution” campaign against price wars. Some economists doubt it will work unless officials are judged on more than output and households have more to spend.",
+    "source": {
+     "name": "China Political Economy",
+     "url": "https://chinapoliticaleconomy.substack.com/p/chinas-anti-involution-problem-can"
+    }
+   }
+  }
+ ]
+}
