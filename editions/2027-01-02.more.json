@@ -1,0 +1,293 @@
+{
+ "date": "2027-01-02",
+ "sections": [
+  {
+   "id": "business",
+   "nav": "Business",
+   "title": "Business",
+   "stories": [
+    {
+     "headline": "Oil, coal, gold, and then coffee",
+     "body": "Colombia exported goods worth $47.4bn between January and October 2026, 13.9% more than a year earlier. The list of sellers shows what it still lives on. Ecopetrol, the state oil firm, comes first with $8.8bn, followed by Drummond, a coal miner, with $2.1bn, and CI Eslop, which trades gold and platinum, with $1.6bn. The National Federation of Coffee Growers is fourth, with $1.2bn. Of the top ten it is the only one that does not sell oil, coal or precious metals. The ranking counts individual companies, not groups.",
+     "sources": [
+      {
+       "name": "Valora Analitik",
+       "url": "https://www.valoraanalitik.com/estas-son-las-empresas-que-mas-exportan-en-colombia/"
+      }
+     ]
+    },
+    {
+     "headline": "Airbnb meets the taxman",
+     "body": "Renting a flat for a holiday in Colombia will cost more from July. The Economic Rescue Law creates a 16% consumption tax on tourist lodging booked through platforms such as Airbnb and Booking. It applies to the full price, cleaning fees included, and targets hosts who are individuals and too small to charge value-added tax. The platforms will collect it on each booking and pass it to the DIAN, the tax office. The separate service fee that they charge guests is left out of the sum. Valora Analitik expects prices to rise as a result.",
+     "sources": [
+      {
+       "name": "Valora Analitik",
+       "url": "https://www.valoraanalitik.com/arriendos-de-airbnb-en-colombia-subiran-con-fuerza-por-nuevo-impuesto-desde-esta-fecha-aplicara/"
+      }
+     ]
+    },
+    {
+     "headline": "Hauliers and ministers share a table",
+     "body": "The government, Ecopetrol and the hauliers are discussing a new formula for the price of diesel. The group was set up on December 10th and has up to 90 days to propose how much the price might change, when, and how much of it the state would pay. Elsa Noguera, the transport minister, has not said how far it could fall. The issue is delicate: a hauliers' strike in 2024 forced a compromise, and a plan to end the subsidy over 18 months was disowned by the president after they protested.",
+     "sources": [
+      {
+       "name": "Valora Analitik",
+       "url": "https://www.valoraanalitik.com/gobierno-avanza-en-discusion-para-cambiar-formula-del-diesel-y-reducir-precio-gradualmente/"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-business.jpg",
+    "alt": "Bar chart: Ecopetrol $8.8bn, Drummond $2.1bn, Coffee Federation $1.2bn",
+    "caption": "Exports by company, January to October 2026, in billions of dollars.",
+    "author": "Valora Analitik, with DIAN data",
+    "licence": "",
+    "page": "https://www.valoraanalitik.com/estas-son-las-empresas-que-mas-exportan-en-colombia/"
+   }
+  },
+  {
+   "id": "startups",
+   "nav": "Startups",
+   "title": "Startups",
+   "stories": [
+    {
+     "headline": "Ecuador sells by WhatsApp",
+     "body": "Mercately, an Ecuadorean startup founded in 2021, ended 2026 with revenue of $3m, up from about $1.3m in 2023. It helps firms to sell and answer customers on WhatsApp and social media, with the aid of AI agents. It has some 1,500 clients in 20 countries, four in five of them online shops, and a staff of 48. It has raised $2.6m from investors, in 2024. Next on the list is the United States: this year it will open a marketing office in Miami to court Hispanic businesses.",
+     "sources": [
+      {
+       "name": "Descubre.vc",
+       "url": "https://www.descubre.vc/noticia/mercately-cierra-2026-con-us-3-m-en-ingresos-y-1500-clientes-en-20-paises-2027-01-01"
+      }
+     ]
+    },
+    {
+     "headline": "Chilean eyes on the pipeline",
+     "body": "Kauel, a Chilean company that uses artificial intelligence to inspect power lines, pipelines and mines, has raised $28m at a valuation of $350m. An American fund that specialises in Latin American founders led the round. Founded in 2007, it is old for a startup, and its founders still own 70%. It says that it has monitored more than 40,000km of lines and pipes and has over 25,000 AI models at work. It aims for yearly recurring revenue of $200m by 2031 and a value of more than $1bn.",
+     "sources": [
+      {
+       "name": "Ecosistema Startup",
+       "url": "https://ecosistemastartup.com/startup-chilena-de-ia-industrial-cierra-serie-b-de-us28m/"
+      },
+      {
+       "name": "Descubre.vc",
+       "url": "https://www.descubre.vc/noticia/kauel-cierra-una-serie-b-de-us-28-m-y-se-valora-en-us-350-m-2026-12-30"
+      }
+     ]
+    },
+    {
+     "headline": "Brazil tells lenders to sleep on it",
+     "body": "Brazil's central bank has set rules for apps that offer loans at the moment of paying with Pix, the country's instant-payment system. From July 1st they will need the customer's permission before making any offer, and must then wait at least 24 hours to send the first one. They must also show the full cost of the debt and keep it clearly apart from the customer's own money. Apps will have to let users check and manage their loans. They also cover some payments that combine Pix with the older bank slip.",
+     "sources": [
+      {
+       "name": "Descubre.vc",
+       "url": "https://www.descubre.vc/noticia/brasil-fija-reglas-para-ofrecer-prestamos-durante-pagos-con-pix-2026-12-29"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-startups.jpg",
+    "alt": "Bar chart: $1.3m in 2023 and $3m in 2026",
+    "caption": "Mercately's yearly revenue, in millions of dollars.",
+    "author": "Descubre.vc",
+    "licence": "",
+    "page": "https://www.descubre.vc/noticia/mercately-cierra-2026-con-us-3-m-en-ingresos-y-1500-clientes-en-20-paises-2027-01-01"
+   }
+  },
+  {
+   "id": "energy",
+   "nav": "Energy",
+   "title": "Renewable energy",
+   "stories": [
+    {
+     "headline": "Colombia: the small panels win",
+     "body": "Colombia added 736 megawatts of solar power in 2026, with an investment of $545m, according to SER Colombia, the industry's association. For the first time the small projects beat the big ones: some 6,000 roofs, farms and firms installed 418 megawatts, against 318 from 12 large plants. Solar now makes up 15% of the country's generating capacity, up from about 1% in 2021. Atlántico leads, ahead of Cesar and Tolima. Another 25 projects are being built. Slow permits and a shortage of batteries remain in the way, the group says.",
+     "sources": [
+      {
+       "name": "El Oriente",
+       "url": "https://www.eloriente.com/articulo/colombia-invirtio-usd-545-millones-en-energia-solar-durante-2026/60615"
+      }
+     ]
+    },
+    {
+     "headline": "Mexico: the sun gets a date, 2029",
+     "body": "Mexico is lining up a new wave of solar plants, most of them expected to start up in 2028 and 2029. A first round of joint projects with CFE, the state power company, chose more than 6,700 megawatts of solar; for comparison, the country had 13,579 installed at the end of 2025. A second round drew 64 proposals from about 40 groups. Among the largest plans is La Alegría, of 694 megawatts, in Campeche. Chinese makers of panels such as Tongwei, which claims 15% of the Mexican market, are positioning themselves.",
+     "sources": [
+      {
+       "name": "Energía Estratégica",
+       "url": "https://www.energiaestrategica.com/es/notes/mexico-moviliza-miles-de-mw-solares-rumbo-a-2029-y-tongwei-busca-dar-el-salto-hacia-las-grandes-centrales"
+      }
+     ]
+    },
+    {
+     "headline": "Peru: plenty of plans, fewer permits",
+     "body": "Peru has 115 solar and wind projects with approved grid studies, for 23.8 gigawatts, but only 4.1 of those have a final concession. The need is plain. A gas crisis in March pushed the spot price of electricity above $250 per megawatt-hour, from about $30 the month before, and the government announced an emergency in the power system from January 1st because of rising demand. New rules in December opened the door to small generators of up to 200 kilowatts. The next big tenders are expected between 2027 and 2028.",
+     "sources": [
+      {
+       "name": "Energía Estratégica",
+       "url": "https://www.energiaestrategica.com/es/notes/asi-fue-el-2026-energetico-en-peru-elecciones-nuevos-reglamentos-23-gw-en-cartera-y-la-espera-por-licitaciones"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-energy.jpg",
+    "alt": "Bar chart: small projects 418 MW, large plants 318 MW",
+    "caption": "Solar capacity added in Colombia in 2026, in megawatts.",
+    "author": "SER Colombia, via El Oriente",
+    "licence": "",
+    "page": "https://www.eloriente.com/articulo/colombia-invirtio-usd-545-millones-en-energia-solar-durante-2026/60615"
+   }
+  },
+  {
+   "id": "health",
+   "nav": "Health",
+   "title": "Health and wellbeing",
+   "stories": [
+    {
+     "headline": "A month off the bottle",
+     "body": "Dry January has begun, and doctors see something in it. In a small study published in BMJ Open, people who averaged about 18 drinks a week lost weight, lowered their blood pressure and responded better to insulin after a month without alcohol. Another review found that two drinks before bed cut into REM sleep, one of the stages of rest. America's surgeon-general links alcohol to at least seven types of cancer. Fashion helps: only 54% of American adults said they drank in 2026, Gallup reports, equalling the lowest figure on record.",
+     "sources": [
+      {
+       "name": "ABC News",
+       "url": "https://abc7.com/story/what-happens-body-mind-during-dry-january/20218182/"
+      }
+     ]
+    },
+    {
+     "headline": "Colombia pays more for each patient",
+     "body": "Colombia's health system will receive 12.1% more this year for each person it covers. The payment, known as the UPC, is what the state gives insurers for a year of appointments, treatment and medicines, and it rises equally for those who contribute and those who are subsidised. The method has changed too. Ages are now split into 25 groups instead of 14, and for the first time insurers will get extra for patients with certain cancers. Ana María Vesga, the health minister, asked in return for orderly accounts and more efficient spending.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/economia/la-upc-para-2027-subira-12-10-en-los-regimenes-subsidiado-y-contributivo-4557113"
+      }
+     ]
+    },
+    {
+     "headline": "A rare virus turns up at home",
+     "body": "The World Health Organisation says that a relative or housemate of a MERS patient in Urumqi, in north-west China, has tested positive. The person has no symptoms, had not travelled and had no contact with animals. That matters because the virus, a dangerous coronavirus, usually jumps from camels to people. China confirmed three cases in the city in December, its first since 2015; an elderly woman died. The WHO says more tests are needed to know whether this is a true infection and whether it passed between people.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/globoeconomia/oms-dice-que-persona-del-hogar-de-paciente-con-mers-en-china-dio-positivo-4557236"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-health.jpg",
+    "alt": "Map of China with Urumqi marked in the north-west",
+    "caption": "Urumqi, the Chinese city with the MERS cases.",
+    "author": "La República",
+    "licence": "",
+    "page": "https://www.larepublica.co/globoeconomia/oms-dice-que-persona-del-hogar-de-paciente-con-mers-en-china-dio-positivo-4557236"
+   }
+  },
+  {
+   "id": "football",
+   "nav": "Football",
+   "title": "Colombian football",
+   "stories": [
+    {
+     "headline": "América look for goals before a coach",
+     "body": "América de Cali are close to signing Francisco Fydriszewski, an Argentine striker without a club, according to Carlos Arturo Arango, a journalist; the contract is not yet settled. He scored 26 goals in 79 matches with Independiente Medellín, with whom he was runner-up in the league and the cup in 2025. His time at Junior was less happy: two goals in 14 games. América still lack a manager and a first-choice goalkeeper, and the season starts soon, against Deportivo Pereira on the weekend of January 23rd.",
+     "sources": [
+      {
+       "name": "Infobae",
+       "url": "https://www.infobae.com/colombia/deportes/2027/01/01/america-de-cali-ficharia-a-un-delantero-goleador-esta-es-la-reconocida-figura-que-llegaria-al-cuadro-rojo/"
+      }
+     ]
+    },
+    {
+     "headline": "Junior change their skin",
+     "body": "Junior will start the year with a new coach and a rebuilt team. Jorge Bava has arrived on the bench and asked for a left-footed centre-back: Francisco Calvo, aged 34, who played for Costa Rica at a World Cup and comes from Nacional of Uruguay. Juan Pablo Torres joins on loan from Necaxa of Mexico, with an option to buy, along with Ewil Murillo and Juan David Cuesta. Two idols, Teófilo Gutiérrez and Yimmi Chará, have gone. Their first test is the Superliga against Santa Fe on January 20th.",
+     "sources": [
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/deportes/futbol-colombiano/mercado-de-fichajes-en-colombia-altas-y-bajas-de-los-equipos-del-fpc-para-2027/"
+      },
+      {
+       "name": "Primer Tiempo",
+       "url": "https://primertiempo.co/futbol/junior-confirma-a-francisco-calvo-como-refuerzo-para-2027/"
+      },
+      {
+       "name": "La Nación",
+       "url": "https://www.lanacion.com.co/altas-y-bajas-de-la-liga-colombiana-2027-asi-va-el-mercado-de-fichajes/"
+      }
+     ]
+    },
+    {
+     "headline": "A World Cup year, with old acquaintances",
+     "body": "This is a World Cup year for Colombia's women. They open on Friday June 25th in São Paulo and share Group B with England, Denmark and Morocco. Two of the three bring back memories. England beat them 2-1 in 2015 and again in the quarter-finals in 2023. Morocco won 1-0 in that same tournament. Brazil is hosting, which makes for a shorter trip than in 2023, when the tournament was in Australia and New Zealand.",
+     "sources": [
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/deportes/seleccion-colombia/mundial-femenino-asi-quedo-el-grupo-de-la-seleccion-de-colombia-para-brasil-2027/"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-football.jpg",
+    "alt": "Map with Colombia in red and the United Kingdom, Denmark and Morocco in blue",
+    "caption": "Group B of the 2027 Women's World Cup.",
+    "author": "El Espectador",
+    "licence": "",
+    "page": "https://www.elespectador.com/deportes/seleccion-colombia/mundial-femenino-asi-quedo-el-grupo-de-la-seleccion-de-colombia-para-brasil-2027/"
+   }
+  },
+  {
+   "id": "screen",
+   "nav": "Film and series",
+   "title": "Film and series",
+   "stories": [
+    {
+     "headline": "Cinemas have their best year since 2019",
+     "body": "Cinemas in the United States and Canada took an estimated $10.6bn in 2026, 17% more than in 2025 and the most since 2019, when they made about $11.4bn. Deadline, a trade publication, had forecast $9bn. Disney led the studios with $2.42bn, ahead of Universal and Sony. “Avengers: Doomsday” has now reached $1.71bn worldwide. “The Odyssey” became the highest-grossing film ever to carry an R rating in America, and “Michael”, about Michael Jackson, the first biographical film to pass $1bn.",
+     "sources": [
+      {
+       "name": "Complex",
+       "url": "https://www.complex.com/pop-culture/a/treyalston/2026-box-office-10-6-billion-disney-best-since-2019"
+      }
+     ]
+    },
+    {
+     "headline": "More films, fewer tickets",
+     "body": "Hollywood expects to come down a little in 2027. Sources consulted by the trade press forecast about $9.5bn in ticket sales in North America, below last year's total but the second-best since the pandemic. It will not be for lack of films: 148 wide releases have dates, up from 111. One worry is Paramount's purchase of Warner Bros. A settlement led by California's attorney-general requires them to release 30 films a year between them, and they plan 31. Warner had a hard 2026, with sales down by 61%.",
+     "sources": [
+      {
+       "name": "All County Gazette",
+       "url": "https://allcountygazette.com/box-office-in-2027-will-ease-from-this-years-post-covid-high-but-dont-blame-it-all-on-the-paramount-wb-merger/"
+      }
+     ]
+    },
+    {
+     "headline": "Mark the calendar in pencil",
+     "body": "The big films of 2027 already have American release dates. “Narnia: The Magician's Nephew” arrives on February 12th and “The Legend of Zelda” on April 30th. “Star Wars: Starfighter” follows on May 28th. June belongs to animation, with “Spider-Man: Beyond the Spider-Verse” on the 18th and “Shrek 5” on the 30th. Superman returns in “Man of Tomorrow” on July 9th and “Frozen III” opens on November 24th. December 17th brings a collision: “Avengers: Secret Wars” and a new “Lord of the Rings” film. Dates can move, and may differ in Colombia.",
+     "sources": [
+      {
+       "name": "The Wrap",
+       "url": "https://www.thewrap.com/creative-content/what-to-watch/2027-movie-release-dates-schedule/"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-screen.jpg",
+    "alt": "Bar chart: Disney $2.42bn, Universal $2bn, Sony $1.55bn",
+    "caption": "Box office in the United States and Canada in 2026, by studio, in billions of dollars.",
+    "author": "Complex",
+    "licence": "",
+    "page": "https://www.complex.com/pop-culture/a/treyalston/2026-box-office-10-6-billion-disney-best-since-2019"
+   }
+  }
+ ]
+}

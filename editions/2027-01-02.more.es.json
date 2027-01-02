@@ -1,0 +1,293 @@
+{
+ "date": "2027-01-02",
+ "sections": [
+  {
+   "id": "business",
+   "nav": "Negocios",
+   "title": "Negocios",
+   "stories": [
+    {
+     "headline": "Petróleo, carbón, oro y después café",
+     "body": "Colombia exportó 47.400 millones de dólares entre enero y octubre de 2026, 13,9% más que un año antes. La lista de vendedores muestra de qué vive todavía el país. Ecopetrol va primero, con 8.800 millones, seguido de Drummond, que vende carbón, con 2.100 millones, y de la comercializadora Eslop, de oro y platino, con 1.600 millones. La Federación Nacional de Cafeteros es cuarta, con 1.200 millones. De las diez primeras es la única que no vende petróleo, carbón ni metales preciosos. El ranking cuenta empresas individuales, no grupos.",
+     "sources": [
+      {
+       "name": "Valora Analitik",
+       "url": "https://www.valoraanalitik.com/estas-son-las-empresas-que-mas-exportan-en-colombia/"
+      }
+     ]
+    },
+    {
+     "headline": "Airbnb conoce a la DIAN",
+     "body": "Alquilar un apartamento para vacaciones en Colombia costará más desde julio. La Ley de Rescate Económico crea un impuesto al consumo de 16% para el alojamiento turístico que se reserva por plataformas como Airbnb y Booking. Se cobra sobre el precio total, incluida la limpieza, y apunta a los anfitriones que son personas naturales y no responsables de IVA. Las plataformas lo recaudarán en cada reserva y se lo girarán a la DIAN. La tarifa de servicio que le cobran aparte al huésped no entra en la cuenta. Valora Analitik anticipa que los precios subirán.",
+     "sources": [
+      {
+       "name": "Valora Analitik",
+       "url": "https://www.valoraanalitik.com/arriendos-de-airbnb-en-colombia-subiran-con-fuerza-por-nuevo-impuesto-desde-esta-fecha-aplicara/"
+      }
+     ]
+    },
+    {
+     "headline": "Camioneros y ministros comparten mesa",
+     "body": "El Gobierno, Ecopetrol y los transportadores discuten una nueva fórmula para el precio del ACPM. La mesa se instaló el 10 de diciembre y tiene hasta 90 días para proponer de cuánto sería el ajuste, desde cuándo y qué parte pagaría la Nación. La ministra de Transporte, Elsa Noguera, no ha dicho cuánto podría bajar. El tema es delicado: el paro camionero de 2024 terminó en un acuerdo sobre el precio, y el presidente descartó un plan para desmontar el subsidio en 18 meses después del rechazo del gremio.",
+     "sources": [
+      {
+       "name": "Valora Analitik",
+       "url": "https://www.valoraanalitik.com/gobierno-avanza-en-discusion-para-cambiar-formula-del-diesel-y-reducir-precio-gradualmente/"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-business-es.jpg",
+    "alt": "Gráfico de barras: Ecopetrol 8,8, Drummond 2,1, Federación de Cafeteros 1,2",
+    "caption": "Exportaciones por empresa, enero a octubre de 2026, en miles de millones de dólares.",
+    "author": "Valora Analitik, with DIAN data",
+    "licence": "",
+    "page": "https://www.valoraanalitik.com/estas-son-las-empresas-que-mas-exportan-en-colombia/"
+   }
+  },
+  {
+   "id": "startups",
+   "nav": "Startups",
+   "title": "Startups",
+   "stories": [
+    {
+     "headline": "Ecuador vende por WhatsApp",
+     "body": "Mercately, una startup ecuatoriana fundada en 2021, cerró 2026 con ingresos de 3 millones de dólares, frente a cerca de 1,3 millones en 2023. Ayuda a las empresas a vender y atender clientes por WhatsApp y redes sociales, con apoyo de agentes de IA. Tiene unos 1.500 clientes en 20 países, cuatro de cada cinco son tiendas en línea, y un equipo de 48 personas. En 2024 levantó 2,6 millones de inversionistas. El siguiente paso es Estados Unidos: este año abrirá operaciones de mercadeo en Miami para buscar al público hispano.",
+     "sources": [
+      {
+       "name": "Descubre.vc",
+       "url": "https://www.descubre.vc/noticia/mercately-cierra-2026-con-us-3-m-en-ingresos-y-1500-clientes-en-20-paises-2027-01-01"
+      }
+     ]
+    },
+    {
+     "headline": "Ojos chilenos sobre el oleoducto",
+     "body": "Kauel, una empresa chilena que usa inteligencia artificial para inspeccionar líneas eléctricas, oleoductos y minas, levantó 28 millones de dólares con una valoración de 350 millones. Lideró la ronda un fondo estadounidense especializado en emprendedores latinoamericanos. Fundada en 2007, es veterana para ser startup, y sus fundadores conservan 70%. Dice haber monitoreado más de 40.000 kilómetros de líneas y ductos y tener más de 25.000 modelos de IA en operación. Su meta es llegar a 200 millones de ingresos recurrentes al año en 2031 y valer más de 1.000 millones.",
+     "sources": [
+      {
+       "name": "Ecosistema Startup",
+       "url": "https://ecosistemastartup.com/startup-chilena-de-ia-industrial-cierra-serie-b-de-us28m/"
+      },
+      {
+       "name": "Descubre.vc",
+       "url": "https://www.descubre.vc/noticia/kauel-cierra-una-serie-b-de-us-28-m-y-se-valora-en-us-350-m-2026-12-30"
+      }
+     ]
+    },
+    {
+     "headline": "Brasil les pide a los prestamistas consultarlo con la almohada",
+     "body": "El Banco Central de Brasil fijó reglas para las aplicaciones que ofrecen créditos en el momento de pagar con Pix, el sistema de pagos inmediatos del país. Desde el 1 de julio necesitarán permiso del cliente antes de hacerle una oferta, y después deberán esperar al menos 24 horas para enviar la primera. También tendrán que mostrar el costo total de la deuda y separarla con claridad del dinero propio. Las aplicaciones deberán permitir que cada usuario consulte y maneje sus préstamos.",
+     "sources": [
+      {
+       "name": "Descubre.vc",
+       "url": "https://www.descubre.vc/noticia/brasil-fija-reglas-para-ofrecer-prestamos-durante-pagos-con-pix-2026-12-29"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-startups-es.jpg",
+    "alt": "Gráfico de barras: 1,3 millones en 2023 y 3 millones en 2026",
+    "caption": "Ingresos anuales de Mercately, en millones de dólares.",
+    "author": "Descubre.vc",
+    "licence": "",
+    "page": "https://www.descubre.vc/noticia/mercately-cierra-2026-con-us-3-m-en-ingresos-y-1500-clientes-en-20-paises-2027-01-01"
+   }
+  },
+  {
+   "id": "energy",
+   "nav": "Energía",
+   "title": "Energías renovables",
+   "stories": [
+    {
+     "headline": "Colombia: ganan los paneles pequeños",
+     "body": "Colombia sumó 736 megavatios de energía solar en 2026, con una inversión de 545 millones de dólares, según el gremio SER Colombia. Por primera vez los proyectos pequeños les ganaron a los grandes: unas 6.000 iniciativas de autogeneración y generación distribuida instalaron 418 megavatios, frente a 318 de 12 plantas de gran escala. La solar ya es 15% de la capacidad de generación del país, cuando en 2021 era cerca de 1%. Atlántico lidera, por delante de Cesar y Tolima. Hay otros 25 proyectos en construcción. Los trámites lentos y la falta de baterías siguen siendo obstáculos, dice el gremio.",
+     "sources": [
+      {
+       "name": "El Oriente",
+       "url": "https://www.eloriente.com/articulo/colombia-invirtio-usd-545-millones-en-energia-solar-durante-2026/60615"
+      }
+     ]
+    },
+    {
+     "headline": "México: el sol tiene fecha, 2029",
+     "body": "México prepara una nueva ola de plantas solares, la mayoría con entrada en operación prevista para 2028 y 2029. Una primera ronda de proyectos mixtos con la CFE, la eléctrica estatal, seleccionó más de 6.700 megavatios solares; para comparar, el país tenía 13.579 instalados al cierre de 2025. La segunda recibió 64 propuestas de unos 40 grupos. Entre los planes más grandes está La Alegría, de 694 megavatios, en Campeche. Los fabricantes chinos de paneles, como Tongwei, que dice tener 15% del mercado mexicano, ya se están acomodando.",
+     "sources": [
+      {
+       "name": "Energía Estratégica",
+       "url": "https://www.energiaestrategica.com/es/notes/mexico-moviliza-miles-de-mw-solares-rumbo-a-2029-y-tongwei-busca-dar-el-salto-hacia-las-grandes-centrales"
+      }
+     ]
+    },
+    {
+     "headline": "Perú: muchos planes, menos permisos",
+     "body": "Perú tiene 115 proyectos solares y eólicos con estudios de conexión aprobados, por 23,8 gigavatios, pero solo 4,1 cuentan con concesión definitiva. La necesidad es clara. En marzo, una crisis del gas disparó el precio de la electricidad en bolsa a más de 250 dólares por megavatio hora, desde unos 30 el mes anterior, y el gobierno anunció una emergencia del sistema eléctrico desde el 1 de enero por el aumento de la demanda. En diciembre se reglamentó la generación distribuida, con un límite de 200 kilovatios. Las próximas licitaciones se esperan entre 2027 y 2028.",
+     "sources": [
+      {
+       "name": "Energía Estratégica",
+       "url": "https://www.energiaestrategica.com/es/notes/asi-fue-el-2026-energetico-en-peru-elecciones-nuevos-reglamentos-23-gw-en-cartera-y-la-espera-por-licitaciones"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-energy-es.jpg",
+    "alt": "Gráfico de barras: proyectos pequeños 418 MW, grandes plantas 318 MW",
+    "caption": "Capacidad solar que sumó Colombia en 2026, en megavatios.",
+    "author": "SER Colombia, via El Oriente",
+    "licence": "",
+    "page": "https://www.eloriente.com/articulo/colombia-invirtio-usd-545-millones-en-energia-solar-durante-2026/60615"
+   }
+  },
+  {
+   "id": "health",
+   "nav": "Salud",
+   "title": "Salud y bienestar",
+   "stories": [
+    {
+     "headline": "Un mes sin botella",
+     "body": "Empezó el “enero seco”, el reto de pasar un mes sin alcohol, y los médicos le ven beneficios. En un estudio pequeño publicado en BMJ Open, personas que tomaban unos 18 tragos por semana bajaron de peso, redujeron la presión arterial y mejoraron su respuesta a la insulina después de un mes. Otra revisión encontró que dos tragos antes de dormir recortan el sueño REM, una de las fases del descanso. La autoridad sanitaria de Estados Unidos vincula el alcohol con al menos siete tipos de cáncer. La moda ayuda: solo 54% de los adultos de ese país dijo que bebía en 2026, según Gallup, el mínimo histórico.",
+     "sources": [
+      {
+       "name": "ABC News",
+       "url": "https://abc7.com/story/what-happens-body-mind-during-dry-january/20218182/"
+      }
+     ]
+    },
+    {
+     "headline": "Colombia paga más por cada paciente",
+     "body": "El sistema de salud colombiano recibirá este año 12,1% más por cada afiliado. Ese pago, la UPC, es lo que se les reconoce a las EPS por un año de citas, tratamientos y medicamentos, y sube igual en el régimen contributivo y en el subsidiado. También cambió la forma de calcularlo. Las edades se dividen ahora en 25 grupos, en lugar de 14, y por primera vez habrá un ajuste por pacientes con ciertos tipos de cáncer. La ministra de Salud, Ana María Vesga, pidió a cambio cuentas en orden y un gasto más eficiente.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/economia/la-upc-para-2027-subira-12-10-en-los-regimenes-subsidiado-y-contributivo-4557113"
+      }
+     ]
+    },
+    {
+     "headline": "Un virus raro aparece en casa",
+     "body": "La Organización Mundial de la Salud informó que una persona que vive con un paciente de MERS en Urumqi, en el noroeste de China, dio positivo. No tiene síntomas, no había viajado y no tuvo contacto con animales. Eso importa porque el virus, un coronavirus peligroso, suele pasar de los camellos a la gente. China confirmó en diciembre tres casos en la ciudad, los primeros desde 2015; una mujer mayor murió. La OMS dice que faltan pruebas para saber si es una infección real y si hubo contagio entre personas.",
+     "sources": [
+      {
+       "name": "La República",
+       "url": "https://www.larepublica.co/globoeconomia/oms-dice-que-persona-del-hogar-de-paciente-con-mers-en-china-dio-positivo-4557236"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-health-es.jpg",
+    "alt": "Mapa de China con Urumqi señalada en el noroeste",
+    "caption": "Urumqi, la ciudad china donde están los casos de MERS.",
+    "author": "La República",
+    "licence": "",
+    "page": "https://www.larepublica.co/globoeconomia/oms-dice-que-persona-del-hogar-de-paciente-con-mers-en-china-dio-positivo-4557236"
+   }
+  },
+  {
+   "id": "football",
+   "nav": "Fútbol",
+   "title": "Fútbol colombiano",
+   "stories": [
+    {
+     "headline": "El América busca goles antes que técnico",
+     "body": "El América de Cali estaría cerca de fichar a Francisco Fydriszewski, delantero argentino que está libre, según el periodista Carlos Arturo Arango; el contrato todavía no se conoce. Hizo 26 goles en 79 partidos con el Independiente Medellín, con el que fue subcampeón de Liga y Copa en 2025. En Junior le fue peor: dos goles en 14 partidos. Al equipo todavía le faltan técnico y arquero titular, y la temporada empieza pronto, contra el Deportivo Pereira, el fin de semana del 23 de enero.",
+     "sources": [
+      {
+       "name": "Infobae",
+       "url": "https://www.infobae.com/colombia/deportes/2027/01/01/america-de-cali-ficharia-a-un-delantero-goleador-esta-es-la-reconocida-figura-que-llegaria-al-cuadro-rojo/"
+      }
+     ]
+    },
+    {
+     "headline": "Junior cambia de piel",
+     "body": "Junior empieza el año con técnico nuevo y equipo renovado. Jorge Bava llegó al banco y pidió un central zurdo: Francisco Calvo, de 34 años, que jugó un Mundial con Costa Rica y viene de Nacional de Uruguay. Juan Pablo Torres llega a préstamo desde el Necaxa mexicano, con opción de compra, junto con Ewil Murillo y Juan David Cuesta. Se fueron dos referentes, Teófilo Gutiérrez y Yimmi Chará. La primera prueba es la Superliga contra Santa Fe, el 20 de enero.",
+     "sources": [
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/deportes/futbol-colombiano/mercado-de-fichajes-en-colombia-altas-y-bajas-de-los-equipos-del-fpc-para-2027/"
+      },
+      {
+       "name": "Primer Tiempo",
+       "url": "https://primertiempo.co/futbol/junior-confirma-a-francisco-calvo-como-refuerzo-para-2027/"
+      },
+      {
+       "name": "La Nación",
+       "url": "https://www.lanacion.com.co/altas-y-bajas-de-la-liga-colombiana-2027-asi-va-el-mercado-de-fichajes/"
+      }
+     ]
+    },
+    {
+     "headline": "Año de Mundial, con viejas conocidas",
+     "body": "Este es año de Mundial para la Selección Colombia femenina. Debuta el viernes 25 de junio en São Paulo y comparte el Grupo B con Inglaterra, Dinamarca y Marruecos. Dos de las tres traen recuerdos. Inglaterra le ganó 2-1 en 2015 y otra vez en los cuartos de final de 2023. Marruecos la venció 1-0 en ese mismo torneo. El anfitrión es Brasil, un viaje más corto que el de 2023, cuando el torneo fue en Australia y Nueva Zelanda.",
+     "sources": [
+      {
+       "name": "El Espectador",
+       "url": "https://www.elespectador.com/deportes/seleccion-colombia/mundial-femenino-asi-quedo-el-grupo-de-la-seleccion-de-colombia-para-brasil-2027/"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-football-es.jpg",
+    "alt": "Mapa con Colombia en rojo y el Reino Unido, Dinamarca y Marruecos en azul",
+    "caption": "Grupo B del Mundial Femenino 2027.",
+    "author": "El Espectador",
+    "licence": "",
+    "page": "https://www.elespectador.com/deportes/seleccion-colombia/mundial-femenino-asi-quedo-el-grupo-de-la-seleccion-de-colombia-para-brasil-2027/"
+   }
+  },
+  {
+   "id": "screen",
+   "nav": "Cine y series",
+   "title": "Cine y series",
+   "stories": [
+    {
+     "headline": "El mejor año de los cines desde 2019",
+     "body": "Los cines de Estados Unidos y Canadá recaudaron unos 10.600 millones de dólares en 2026, 17% más que en 2025 y la cifra más alta desde 2019, cuando sumaron cerca de 11.400 millones. El medio especializado Deadline había previsto 9.000 millones. Disney lideró entre los estudios, con 2.420 millones, por delante de Universal y Sony. “Avengers: Doomsday” ya va en 1.709 millones en el mundo. “La odisea” es ahora la película con clasificación R más taquillera de la historia, y “Michael”, la primera biográfica que pasa de 1.000 millones.",
+     "sources": [
+      {
+       "name": "Complex",
+       "url": "https://www.complex.com/pop-culture/a/treyalston/2026-box-office-10-6-billion-disney-best-since-2019"
+      }
+     ]
+    },
+    {
+     "headline": "Más películas, menos boletas",
+     "body": "Hollywood espera bajar un poco en 2027. Fuentes consultadas por la prensa especializada calculan unos 9.500 millones de dólares en taquilla en Norteamérica, menos que el año pasado pero el segundo mejor resultado desde la pandemia. No será por falta de películas: hay 148 grandes estrenos con fecha, frente a 111. Una inquietud es la compra de Warner Bros. por parte de Paramount. Un acuerdo que lideró el fiscal general de California las obliga a estrenar 30 películas al año entre las dos, y planean 31. Warner tuvo un 2026 difícil, con una caída de 61%.",
+     "sources": [
+      {
+       "name": "All County Gazette",
+       "url": "https://allcountygazette.com/box-office-in-2027-will-ease-from-this-years-post-covid-high-but-dont-blame-it-all-on-the-paramount-wb-merger/"
+      }
+     ]
+    },
+    {
+     "headline": "Para anotar en la agenda, con lápiz",
+     "body": "Las grandes películas de 2027 ya tienen fecha de estreno en Estados Unidos. “Narnia: El sobrino del mago” llega el 12 de febrero y “La leyenda de Zelda”, el 30 de abril. “Star Wars: Starfighter” sigue el 28 de mayo. Junio es de la animación, con “Spider-Man: Beyond the Spider-Verse” el 18 y “Shrek 5” el 30. Superman vuelve en “Man of Tomorrow” el 9 de julio y “Frozen III” se estrena el 24 de noviembre. El 17 de diciembre hay choque: “Avengers: Secret Wars” y una nueva película de “El señor de los anillos”. Las fechas pueden moverse y cambiar en Colombia.",
+     "sources": [
+      {
+       "name": "The Wrap",
+       "url": "https://www.thewrap.com/creative-content/what-to-watch/2027-movie-release-dates-schedule/"
+      }
+     ]
+    }
+   ],
+   "image": {
+    "kind": "graphic",
+    "src": "img/2027-01-02-screen-es.jpg",
+    "alt": "Gráfico de barras: Disney 2,42, Universal 2, Sony 1,55",
+    "caption": "Taquilla en Estados Unidos y Canadá en 2026, por estudio, en miles de millones de dólares.",
+    "author": "Complex",
+    "licence": "",
+    "page": "https://www.complex.com/pop-culture/a/treyalston/2026-box-office-10-6-billion-disney-best-since-2019"
+   }
+  }
+ ]
+}
